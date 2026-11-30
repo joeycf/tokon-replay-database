@@ -1,36 +1,36 @@
 {
   "totals": {
-    "replays": 1614,
+    "replays": 1627,
     "characters": 22,
-    "players": 792,
+    "players": 795,
     "byPatch": {
       "S0": 28,
-      "S1": 1586
+      "S1": 1599
     }
   },
   "characterUsage": {
-    "black-panther": 652,
-    "blade": 1316,
-    "captain-america": 360,
-    "carnage": 648,
+    "black-panther": 657,
+    "blade": 1322,
+    "captain-america": 361,
+    "carnage": 649,
     "champion": 373,
     "danger": 145,
-    "deadpool": 527,
-    "doctor-doom": 706,
-    "ghost-rider": 308,
-    "green-goblin": 669,
-    "hulk": 439,
-    "iron-man": 437,
-    "loki": 536,
-    "magik": 1091,
-    "magneto": 1130,
-    "ms-marvel": 233,
-    "peni-parker": 211,
-    "phoenix-cyclops": 367,
-    "spider-man": 1236,
-    "star-lord": 426,
-    "storm": 573,
-    "wolverine": 290
+    "deadpool": 532,
+    "doctor-doom": 710,
+    "ghost-rider": 310,
+    "green-goblin": 676,
+    "hulk": 441,
+    "iron-man": 438,
+    "loki": 538,
+    "magik": 1093,
+    "magneto": 1134,
+    "ms-marvel": 234,
+    "peni-parker": 213,
+    "phoenix-cyclops": 375,
+    "spider-man": 1238,
+    "star-lord": 427,
+    "storm": 577,
+    "wolverine": 292
   },
   "byPatchUsage": {
     "S0": {
@@ -52,28 +52,28 @@
       "wolverine": 4
     },
     "S1": {
-      "black-panther": 634,
-      "blade": 1304,
-      "captain-america": 356,
-      "carnage": 648,
+      "black-panther": 639,
+      "blade": 1310,
+      "captain-america": 357,
+      "carnage": 649,
       "champion": 373,
       "danger": 130,
-      "deadpool": 527,
-      "doctor-doom": 694,
-      "ghost-rider": 295,
-      "green-goblin": 651,
-      "hulk": 439,
-      "iron-man": 428,
-      "loki": 536,
-      "magik": 1061,
-      "magneto": 1112,
-      "ms-marvel": 220,
-      "peni-parker": 196,
-      "phoenix-cyclops": 367,
-      "spider-man": 1224,
-      "star-lord": 413,
-      "storm": 555,
-      "wolverine": 286
+      "deadpool": 532,
+      "doctor-doom": 698,
+      "ghost-rider": 297,
+      "green-goblin": 658,
+      "hulk": 441,
+      "iron-man": 429,
+      "loki": 538,
+      "magik": 1063,
+      "magneto": 1116,
+      "ms-marvel": 221,
+      "peni-parker": 198,
+      "phoenix-cyclops": 375,
+      "spider-man": 1226,
+      "star-lord": 414,
+      "storm": 559,
+      "wolverine": 288
     }
   },
   "playerCharacters": {
@@ -437,16 +437,16 @@
       "wolverine": 1
     },
     "bleed": {
-      "black-panther": 30,
+      "black-panther": 31,
       "blade": 12,
       "danger": 3,
       "deadpool": 1,
-      "green-goblin": 5,
+      "green-goblin": 6,
       "loki": 1,
-      "magik": 31,
+      "magik": 32,
       "spider-man": 11,
       "star-lord": 1,
-      "storm": 31
+      "storm": 32
     },
     "bleu": {
       "black-panther": 1,
@@ -1012,12 +1012,12 @@
       "carnage": 2,
       "danger": 2,
       "doctor-doom": 1,
-      "green-goblin": 24,
-      "iron-man": 31,
+      "green-goblin": 25,
+      "iron-man": 32,
       "magik": 3,
       "magneto": 6,
-      "phoenix-cyclops": 25,
-      "storm": 27,
+      "phoenix-cyclops": 26,
+      "storm": 28,
       "wolverine": 1
     },
     "dragon-von-doom": {
@@ -1150,13 +1150,13 @@
       "star-lord": 1
     },
     "f-champ": {
-      "black-panther": 15,
+      "black-panther": 17,
       "blade": 13,
       "champion": 1,
-      "green-goblin": 8,
+      "green-goblin": 10,
       "iron-man": 1,
-      "magneto": 11,
-      "phoenix-cyclops": 10,
+      "magneto": 13,
+      "phoenix-cyclops": 12,
       "star-lord": 1
     },
     "faketriz": {
@@ -1190,7 +1190,7 @@
       "spider-man": 1
     },
     "fchampryan": {
-      "black-panther": 18,
+      "black-panther": 19,
       "blade": 17,
       "doctor-doom": 1,
       "ghost-rider": 2,
@@ -1310,7 +1310,7 @@
       "storm": 1
     },
     "g-1ds": {
-      "phoenix-cyclops": 1
+      "phoenix-cyclops": 2
     },
     "gale-fwq": {
       "blade": 1,
@@ -1374,7 +1374,7 @@
       "blade": 25,
       "hulk": 23,
       "phoenix-cyclops": 2,
-      "storm": 26
+      "storm": 27
     },
     "gibby": {
       "iron-man": 1,
@@ -1522,7 +1522,7 @@
     "gropis": {
       "black-panther": 4,
       "blade": 3,
-      "carnage": 28,
+      "carnage": 29,
       "champion": 2,
       "doctor-doom": 23,
       "green-goblin": 26,
@@ -1621,6 +1621,9 @@
       "magneto": 1,
       "phoenix-cyclops": 1,
       "spider-man": 1
+    },
+    "hansen": {
+      "ghost-rider": 1
     },
     "hanzo": {
       "carnage": 1,
@@ -1809,7 +1812,7 @@
     },
     "htokon": {
       "carnage": 1,
-      "hulk": 1,
+      "hulk": 2,
       "ms-marvel": 2,
       "phoenix-cyclops": 1
     },
@@ -2124,10 +2127,10 @@
       "peni-parker": 1
     },
     "juanigod": {
-      "deadpool": 4,
-      "doctor-doom": 4,
-      "green-goblin": 4,
-      "peni-parker": 5
+      "deadpool": 5,
+      "doctor-doom": 5,
+      "green-goblin": 5,
+      "peni-parker": 7
     },
     "jugador": {
       "magik": 1,
@@ -2737,7 +2740,7 @@
     "lucky": {
       "black-panther": 23,
       "blade": 23,
-      "captain-america": 7,
+      "captain-america": 8,
       "green-goblin": 8,
       "hulk": 1,
       "magik": 27,
@@ -2779,11 +2782,14 @@
       "magneto": 1
     },
     "lyragoon": {
-      "blade": 19,
-      "deadpool": 22,
-      "doctor-doom": 19,
+      "blade": 21,
+      "deadpool": 24,
+      "doctor-doom": 21,
       "magneto": 5,
-      "phoenix-cyclops": 14
+      "phoenix-cyclops": 16
+    },
+    "lyrangoon": {
+      "deadpool": 1
     },
     "macho": {
       "green-goblin": 1,
@@ -2923,6 +2929,9 @@
       "ghost-rider": 1,
       "loki": 1
     },
+    "masterofreaper": {
+      "ghost-rider": 1
+    },
     "matau": {
       "magik": 1,
       "ms-marvel": 1,
@@ -3057,10 +3066,10 @@
       "phoenix-cyclops": 2
     },
     "mkeezy": {
-      "blade": 2,
-      "loki": 4,
-      "magneto": 2,
-      "spider-man": 2
+      "blade": 3,
+      "loki": 5,
+      "magneto": 3,
+      "spider-man": 3
     },
     "mo-and-krill": {
       "carnage": 2,
@@ -3255,15 +3264,16 @@
       "wolverine": 1
     },
     "neosoul": {
-      "blade": 13,
+      "blade": 14,
       "champion": 2,
       "doctor-doom": 17,
+      "green-goblin": 1,
       "loki": 2,
       "magneto": 1,
-      "phoenix-cyclops": 25,
+      "phoenix-cyclops": 26,
       "spider-man": 1,
       "star-lord": 16,
-      "wolverine": 2
+      "wolverine": 3
     },
     "nerdjosh": {
       "danger": 3,
@@ -3487,7 +3497,7 @@
       "black-panther": 2,
       "blade": 1,
       "green-goblin": 1,
-      "magik": 19,
+      "magik": 20,
       "magneto": 9,
       "phoenix-cyclops": 3,
       "spider-man": 12,
@@ -3687,7 +3697,7 @@
       "hulk": 1,
       "magik": 43,
       "magneto": 47,
-      "spider-man": 47,
+      "spider-man": 48,
       "storm": 1
     },
     "puns": {
@@ -3718,7 +3728,7 @@
       "black-panther": 1
     },
     "queenkoa": {
-      "black-panther": 4,
+      "black-panther": 5,
       "blade": 2,
       "green-goblin": 3,
       "magik": 3,
@@ -4089,13 +4099,13 @@
     "shiesty": {
       "blade": 17,
       "champion": 80,
-      "doctor-doom": 92,
+      "doctor-doom": 93,
       "ghost-rider": 1,
-      "hulk": 102,
+      "hulk": 103,
       "iron-man": 1,
       "magik": 1,
-      "magneto": 75,
-      "ms-marvel": 15,
+      "magneto": 76,
+      "ms-marvel": 16,
       "phoenix-cyclops": 2,
       "spider-man": 1,
       "storm": 1
@@ -4124,7 +4134,7 @@
       "deadpool": 19,
       "phoenix-cyclops": 5,
       "spider-man": 19,
-      "wolverine": 21
+      "wolverine": 22
     },
     "shinyespeon": {
       "green-goblin": 5,
@@ -4593,11 +4603,11 @@
     },
     "tiempogris": {
       "black-panther": 7,
-      "blade": 19,
+      "blade": 20,
       "doctor-doom": 3,
-      "green-goblin": 19,
-      "phoenix-cyclops": 12,
-      "storm": 16
+      "green-goblin": 20,
+      "phoenix-cyclops": 13,
+      "storm": 17
     },
     "tio": {
       "magik": 3,
@@ -4837,11 +4847,11 @@
       "spider-man": 1
     },
     "un0koa": {
-      "blade": 29,
-      "deadpool": 28,
-      "loki": 30,
+      "blade": 30,
+      "deadpool": 29,
+      "loki": 31,
       "magik": 2,
-      "star-lord": 29
+      "star-lord": 30
     },
     "unokoa": {
       "blade": 4,
