@@ -7,21 +7,21 @@
 - **patch-table** (stale-patch-table, due 2026-11-16)
   The newest patch in scripts/patches.ts is 2026-11-02, and the feed was last confirmed quiet 2026-11-16, 17 days ago. Run `npm run data:patch-check` against the vendor's news feed. If a patch shipped and is not in the table, every replay since is filed under the previous token — silently wrong. If genuinely nothing shipped, run it as `npm run data:patch-check -- --confirm-quiet` and commit scripts/patches.ts: that records today and quiets this alarm for 10 days.
 
-_Generated 2026-12-03T09:27:56.619Z_
+_Generated 2026-12-03T19:42:39.752Z_
 
 ## Coverage
 
 | channel | uploads | parsed | share |
 | --- | ---: | ---: | ---: |
-| highLevelReplays | 419 | 419 | 100.0% |
+| highLevelReplays | 420 | 420 | 100.0% |
 | proReplays | 14 | 13 | 92.9% |
 | hadoukenReplays | 902 | 203 | 22.5% |
-| replaysHub | 661 | 651 | 98.5% |
-| fightingStationX | 3690 | 224 | 6.1% |
+| replaysHub | 662 | 652 | 98.5% |
+| fightingStationX | 3691 | 224 | 6.1% |
 | fgcReplaysHub | 2972 | 41 | 1.4% |
 | marvelTokonYT _(events only)_ | 46 | 11 | 23.9% |
 | replayTheater _(carried)_ | — | 92 | — |
-| **total** | | **1654** | |
+| **total** | | **1656** | |
 
 ## Index intakes
 
@@ -36,28 +36,28 @@ the committed records are carried, and the run stays green.
 
 _The pull ran and found no new tournament entries, so the committed catalogue_
 _was carried unchanged._
-_The cursor still advanced — a quiet day is the ordinary case here, not a_
-_failed one._
+_The cursor did not move: the catalogue has taken no new Tōkon entry since_
+_the last pull — quieter still, and equally ordinary._
 
 _Entries skipped as already-known: **0** — this pull carried no tagged rows to check._
 
 ## Character provenance
 
-How every one of the 3308 sides got its characters.
+How every one of the 3312 sides got its characters.
 
 | tier | sides | share |
 | --- | ---: | ---: |
-| title | 134 | 4.1% |
+| title | 54 | 1.6% |
 | description | 926 | 28.0% |
 | index | 184 | 5.6% |
-| footage | 188 | 5.7% |
-| human | 1845 | 55.8% |
+| footage | 272 | 8.2% |
+| human | 1845 | 55.7% |
 | review | 31 | 0.9% |
 
-- complete (4/4): **3173/3308** (95.9%)
-- oversize (>4, mid-set team change): **13** — counted in usage, excluded from pairing
-- bench alignment: handle 1066 · character-subset 41 · ambiguous 13
-- title slot order: handle-first 2646 · chars-first 200 · parallel-lists 244
+- complete (4/4): **3200/3312** (96.6%)
+- oversize (>4, mid-set team change): **14** — counted in usage, excluded from pairing
+- bench alignment: handle 1068 · character-subset 41 · ambiguous 13
+- title slot order: handle-first 2650 · chars-first 200 · parallel-lists 244
 - tier conflicts (queued for review): 1
 - title refutations (a person ruled the title wrong): **13** side(s) — named, with their evidence, by `npm run test:e2e`
 - decomposed-Ō titles seen: 0
@@ -66,24 +66,24 @@ How every one of the 3308 sides got its characters.
 
 | fighters on a side | sides | share |
 | --- | ---: | ---: |
-| 1 | 121 | 3.7% |
-| 2 | 13 | 0.4% |
-| 3 | 1 | 0.0% |
-| 4 | 3160 | 95.5% |
-| 5 _(mid-set change)_ | 10 | 0.3% |
+| 1 | 68 | 2.1% |
+| 2 | 22 | 0.7% |
+| 3 | 22 | 0.7% |
+| 4 | 3186 | 96.2% |
+| 5 _(mid-set change)_ | 11 | 0.3% |
 | 6 _(mid-set change)_ | 2 | 0.1% |
 | 7 _(mid-set change)_ | 1 | 0.0% |
 
-- **135 side(s) awaiting a drain** across 68 record(s) — oldest published **10 day(s)** ago
+- **112 side(s) awaiting a drain** across 67 record(s) — oldest published **11 day(s)** ago
 
-> The bench queue is at 68 (nudge threshold 40).
+> The bench queue is at 67 (nudge threshold 40).
 > Run `npm run data:catchup` locally — the cron cannot do this: extraction
 > needs a logged-in YouTube session from a residential address.
 
 ## Queues
 
 - review queue (never published): **2** — character-completion 2
-- bench queue (published, incomplete): **68**
+- bench queue (published, incomplete): **67**
 
 ## Player identity
 
@@ -153,7 +153,7 @@ No data/tournaments.json — Tōkon has no Liquipedia page yet (scripts/tourname
 | reason | count |
 | --- | ---: |
 | other-game | 4459 |
-| not-tokon | 1561 |
+| not-tokon | 1562 |
 | pre-launch | 663 |
 | not-a-match | 302 |
 | short-duration | 93 |
