@@ -5,23 +5,23 @@
 1 self-expiring gate(s) are due:
 
 - **patch-table** (stale-patch-table, due 2026-11-16)
-  The newest patch in scripts/patches.ts is 2026-11-02, and the feed was last confirmed quiet 2026-11-16, 18 days ago. Run `npm run data:patch-check` against the vendor's news feed. If a patch shipped and is not in the table, every replay since is filed under the previous token — silently wrong. If genuinely nothing shipped, run it as `npm run data:patch-check -- --confirm-quiet` and commit scripts/patches.ts: that records today and quiets this alarm for 10 days.
+  The newest patch in scripts/patches.ts is 2026-11-02, and the feed was last confirmed quiet 2026-11-16, 19 days ago. Run `npm run data:patch-check` against the vendor's news feed. If a patch shipped and is not in the table, every replay since is filed under the previous token — silently wrong. If genuinely nothing shipped, run it as `npm run data:patch-check -- --confirm-quiet` and commit scripts/patches.ts: that records today and quiets this alarm for 10 days.
 
-_Generated 2026-12-04T16:26:22.212Z_
+_Generated 2026-12-05T16:37:07.014Z_
 
 ## Coverage
 
 | channel | uploads | parsed | share |
 | --- | ---: | ---: | ---: |
-| highLevelReplays | 427 | 427 | 100.0% |
+| highLevelReplays | 432 | 432 | 100.0% |
 | proReplays | 14 | 13 | 92.9% |
 | hadoukenReplays | 903 | 204 | 22.6% |
-| replaysHub | 669 | 659 | 98.5% |
-| fightingStationX | 3700 | 224 | 6.1% |
-| fgcReplaysHub | 2977 | 41 | 1.4% |
+| replaysHub | 675 | 665 | 98.5% |
+| fightingStationX | 3708 | 224 | 6.0% |
+| fgcReplaysHub | 2981 | 41 | 1.4% |
 | marvelTokonYT _(events only)_ | 46 | 11 | 23.9% |
 | replayTheater _(carried)_ | — | 92 | — |
-| **total** | | **1671** | |
+| **total** | | **1682** | |
 
 ## Index intakes
 
@@ -43,21 +43,21 @@ _Entries skipped as already-known: **0** — this pull carried no tagged rows to
 
 ## Character provenance
 
-How every one of the 3342 sides got its characters.
+How every one of the 3364 sides got its characters.
 
 | tier | sides | share |
 | --- | ---: | ---: |
-| title | 152 | 4.5% |
-| description | 942 | 28.2% |
+| title | 164 | 4.9% |
+| description | 952 | 28.3% |
 | index | 184 | 5.5% |
 | footage | 188 | 5.6% |
-| human | 1845 | 55.2% |
+| human | 1845 | 54.8% |
 | review | 31 | 0.9% |
 
-- complete (4/4): **3189/3342** (95.4%)
+- complete (4/4): **3199/3364** (95.1%)
 - oversize (>4, mid-set team change): **13** — counted in usage, excluded from pairing
-- bench alignment: handle 1082 · character-subset 41 · ambiguous 13
-- title slot order: handle-first 2679 · chars-first 201 · parallel-lists 244
+- bench alignment: handle 1094 · character-subset 40 · ambiguous 13
+- title slot order: handle-first 2701 · chars-first 201 · parallel-lists 244
 - tier conflicts (queued for review): 1
 - title refutations (a person ruled the title wrong): **13** side(s) — named, with their evidence, by `npm run test:e2e`
 - decomposed-Ō titles seen: 0
@@ -66,24 +66,24 @@ How every one of the 3342 sides got its characters.
 
 | fighters on a side | sides | share |
 | --- | ---: | ---: |
-| 1 | 138 | 4.1% |
+| 1 | 150 | 4.5% |
 | 2 | 14 | 0.4% |
 | 3 | 1 | 0.0% |
-| 4 | 3176 | 95.0% |
+| 4 | 3186 | 94.7% |
 | 5 _(mid-set change)_ | 10 | 0.3% |
 | 6 _(mid-set change)_ | 2 | 0.1% |
 | 7 _(mid-set change)_ | 1 | 0.0% |
 
-- **153 side(s) awaiting a drain** across 77 record(s) — oldest published **11 day(s)** ago
+- **165 side(s) awaiting a drain** across 83 record(s) — oldest published **12 day(s)** ago
 
-> The bench queue is at 77 (nudge threshold 40).
+> The bench queue is at 83 (nudge threshold 40).
 > Run `npm run data:catchup` locally — the cron cannot do this: extraction
 > needs a logged-in YouTube session from a residential address.
 
 ## Queues
 
 - review queue (never published): **2** — character-completion 2
-- bench queue (published, incomplete): **77**
+- bench queue (published, incomplete): **83**
 
 ## Player identity
 
@@ -152,11 +152,11 @@ No data/tournaments.json — Tōkon has no Liquipedia page yet (scripts/tourname
 
 | reason | count |
 | --- | ---: |
-| other-game | 4464 |
-| not-tokon | 1570 |
+| other-game | 4468 |
+| not-tokon | 1574 |
 | pre-launch | 663 |
-| not-a-match | 303 |
-| short-duration | 93 |
+| not-a-match | 306 |
+| short-duration | 94 |
 | not-an-event | 35 |
 | char-unresolved | 23 |
 | no-vs-title | 13 |
