@@ -5,23 +5,23 @@
 1 self-expiring gate(s) are due:
 
 - **patch-table** (stale-patch-table, due 2026-11-16)
-  The newest patch in scripts/patches.ts is 2026-11-02, and the feed was last confirmed quiet 2026-11-16, 22 days ago. Run `npm run data:patch-check` against the vendor's news feed. If a patch shipped and is not in the table, every replay since is filed under the previous token — silently wrong. If genuinely nothing shipped, run it as `npm run data:patch-check -- --confirm-quiet` and commit scripts/patches.ts: that records today and quiets this alarm for 10 days.
+  The newest patch in scripts/patches.ts is 2026-11-02, and the feed was last confirmed quiet 2026-11-16, 23 days ago. Run `npm run data:patch-check` against the vendor's news feed. If a patch shipped and is not in the table, every replay since is filed under the previous token — silently wrong. If genuinely nothing shipped, run it as `npm run data:patch-check -- --confirm-quiet` and commit scripts/patches.ts: that records today and quiets this alarm for 10 days.
 
-_Generated 2026-12-08T19:48:28.375Z_
+_Generated 2026-12-09T22:46:37.751Z_
 
 ## Coverage
 
 | channel | uploads | parsed | share |
 | --- | ---: | ---: | ---: |
-| highLevelReplays | 448 | 448 | 100.0% |
+| highLevelReplays | 454 | 454 | 100.0% |
 | proReplays | 14 | 13 | 92.9% |
-| hadoukenReplays | 903 | 204 | 22.6% |
-| replaysHub | 694 | 684 | 98.6% |
-| fightingStationX | 3730 | 224 | 6.0% |
-| fgcReplaysHub | 2993 | 41 | 1.4% |
+| hadoukenReplays | 904 | 205 | 22.7% |
+| replaysHub | 701 | 691 | 98.6% |
+| fightingStationX | 3739 | 224 | 6.0% |
+| fgcReplaysHub | 2998 | 41 | 1.4% |
 | marvelTokonYT _(events only)_ | 46 | 11 | 23.9% |
-| replayTheater _(index)_ | 1 | 93 | — |
-| **total** | | **1718** | |
+| replayTheater _(carried)_ | — | 93 | — |
+| **total** | | **1732** | |
 
 ## Index intakes
 
@@ -32,29 +32,32 @@ the committed records are carried, and the run stays green.
 
 | intake | records | pin | this run | pages | new | not in this pull |
 | --- | ---: | ---: | --- | ---: | ---: | ---: |
-| `replayTheater` | 93 | 93 | rebuilt from a cursor delta | — | — | — |
+| `replayTheater` | 93 | 93 | carried (pull found no new tournament entries) | — | — | — |
 
-Entries **collapsed as double-submitted**: **0** of 1 tagged. The same match submitted twice under two tag spellings; one copy kept, chosen on the tag so the survivor does not depend on submission order.
+_The pull ran and found no new tournament entries, so the committed catalogue_
+_was carried unchanged._
+_The cursor still advanced — a quiet day is the ordinary case here, not a_
+_failed one._
 
-_Entries skipped as already-known: **0** of 1 in this pull — none was a video this repo has already fetched, published or ruled on. A statement about this pull's tagged rows, not the catalogue: the cross-check below measures the catalogue-wide overlap._
+_Entries skipped as already-known: **0** — this pull carried no tagged rows to check._
 
 ## Character provenance
 
-How every one of the 3436 sides got its characters.
+How every one of the 3464 sides got its characters.
 
 | tier | sides | share |
 | --- | ---: | ---: |
-| title | 202 | 5.9% |
-| description | 984 | 28.6% |
+| title | 218 | 6.3% |
+| description | 996 | 28.8% |
 | index | 186 | 5.4% |
-| footage | 188 | 5.5% |
-| human | 1845 | 53.7% |
+| footage | 188 | 5.4% |
+| human | 1845 | 53.3% |
 | review | 31 | 0.9% |
 
-- complete (4/4): **3233/3436** (94.1%)
+- complete (4/4): **3245/3464** (93.7%)
 - oversize (>4, mid-set team change): **13** — counted in usage, excluded from pairing
-- bench alignment: handle 1129 · character-subset 40 · ambiguous 13
-- title slot order: handle-first 2771 · chars-first 201 · parallel-lists 244
+- bench alignment: handle 1142 · character-subset 40 · ambiguous 13
+- title slot order: handle-first 2798 · chars-first 202 · parallel-lists 244
 - tier conflicts (queued for review): 1
 - title refutations (a person ruled the title wrong): **13** side(s) — named, with their evidence, by `npm run test:e2e`
 - decomposed-Ō titles seen: 0
@@ -63,28 +66,28 @@ How every one of the 3436 sides got its characters.
 
 | fighters on a side | sides | share |
 | --- | ---: | ---: |
-| 1 | 185 | 5.4% |
+| 1 | 201 | 5.8% |
 | 2 | 17 | 0.5% |
 | 3 | 1 | 0.0% |
-| 4 | 3220 | 93.7% |
+| 4 | 3232 | 93.3% |
 | 5 _(mid-set change)_ | 10 | 0.3% |
 | 6 _(mid-set change)_ | 2 | 0.1% |
 | 7 _(mid-set change)_ | 1 | 0.0% |
 
-- **203 side(s) awaiting a drain** across 102 record(s) — oldest published **16 day(s)** ago
+- **219 side(s) awaiting a drain** across 110 record(s) — oldest published **17 day(s)** ago
 
-> The bench queue is at 102 (nudge threshold 40).
+> The bench queue is at 110 (nudge threshold 40).
 > Run `npm run data:catchup` locally — the cron cannot do this: extraction
 > needs a logged-in YouTube session from a residential address.
 
 ## Queues
 
 - review queue (never published): **2** — character-completion 2
-- bench queue (published, incomplete): **102**
+- bench queue (published, incomplete): **110**
 
 ## Player identity
 
-21 identity(s) resolved from more than one spelling. The
+22 identity(s) resolved from more than one spelling. The
 retired ids are 301-redirected from vercel.json — run `npm run data:redirects`
 after changing scripts/players.ts, or the old URLs 404.
 
@@ -101,6 +104,7 @@ after changing scripts/players.ts, or the old URLs 404.
 | `jaazzrap` | `jaazz-rap` |
 | `jonnie-a` | `jonniea` |
 | `kingcreed` | `king-creed` |
+| `master-of-reaper` | `masterofreaper` |
 | `mr-marben` | `mrmarben` |
 | `mrchupy` | `mr-chupy` |
 | `nychrisg` | `nychris-g` |
@@ -150,11 +154,11 @@ No data/tournaments.json — Tōkon has no Liquipedia page yet (scripts/tourname
 
 | reason | count |
 | --- | ---: |
-| other-game | 4484 |
-| not-tokon | 1586 |
+| other-game | 4496 |
+| not-tokon | 1587 |
 | pre-launch | 663 |
 | not-a-match | 309 |
-| short-duration | 97 |
+| short-duration | 98 |
 | not-an-event | 35 |
 | char-unresolved | 23 |
 | no-vs-title | 13 |
