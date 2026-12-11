@@ -7,21 +7,21 @@
 - **patch-table** (stale-patch-table, due 2026-11-16)
   The newest patch in scripts/patches.ts is 2026-11-02, and the feed was last confirmed quiet 2026-11-16, 25 days ago. Run `npm run data:patch-check` against the vendor's news feed. If a patch shipped and is not in the table, every replay since is filed under the previous token — silently wrong. If genuinely nothing shipped, run it as `npm run data:patch-check -- --confirm-quiet` and commit scripts/patches.ts: that records today and quiets this alarm for 10 days.
 
-_Generated 2026-12-11T00:42:17.779Z_
+_Generated 2026-12-11T20:45:53.000Z_
 
 ## Coverage
 
 | channel | uploads | parsed | share |
 | --- | ---: | ---: | ---: |
-| highLevelReplays | 459 | 459 | 100.0% |
+| highLevelReplays | 462 | 462 | 100.0% |
 | proReplays | 14 | 13 | 92.9% |
 | hadoukenReplays | 905 | 206 | 22.8% |
-| replaysHub | 705 | 695 | 98.6% |
-| fightingStationX | 3747 | 224 | 6.0% |
-| fgcReplaysHub | 3002 | 41 | 1.4% |
+| replaysHub | 707 | 697 | 98.6% |
+| fightingStationX | 3752 | 224 | 6.0% |
+| fgcReplaysHub | 3005 | 41 | 1.4% |
 | marvelTokonYT _(events only)_ | 46 | 11 | 23.9% |
 | replayTheater _(carried)_ | — | 93 | — |
-| **total** | | **1742** | |
+| **total** | | **1747** | |
 
 ## Index intakes
 
@@ -43,21 +43,21 @@ _Entries skipped as already-known: **0** — this pull carried no tagged rows to
 
 ## Character provenance
 
-How every one of the 3484 sides got its characters.
+How every one of the 3494 sides got its characters.
 
 | tier | sides | share |
 | --- | ---: | ---: |
-| title | 228 | 6.5% |
-| description | 1006 | 28.9% |
+| title | 72 | 2.1% |
+| description | 1010 | 28.9% |
 | index | 186 | 5.3% |
-| footage | 188 | 5.4% |
-| human | 1845 | 53.0% |
+| footage | 308 | 8.8% |
+| human | 1887 | 54.0% |
 | review | 31 | 0.9% |
 
-- complete (4/4): **3255/3484** (93.4%)
-- oversize (>4, mid-set team change): **13** — counted in usage, excluded from pairing
-- bench alignment: handle 1150 · character-subset 40 · ambiguous 13
-- title slot order: handle-first 2817 · chars-first 203 · parallel-lists 244
+- complete (4/4): **3341/3494** (95.6%)
+- oversize (>4, mid-set team change): **14** — counted in usage, excluded from pairing
+- bench alignment: handle 1155 · character-subset 40 · ambiguous 13
+- title slot order: handle-first 2827 · chars-first 203 · parallel-lists 244
 - tier conflicts (queued for review): 1
 - title refutations (a person ruled the title wrong): **13** side(s) — named, with their evidence, by `npm run test:e2e`
 - decomposed-Ō titles seen: 0
@@ -66,28 +66,28 @@ How every one of the 3484 sides got its characters.
 
 | fighters on a side | sides | share |
 | --- | ---: | ---: |
-| 1 | 208 | 6.0% |
-| 2 | 20 | 0.6% |
-| 3 | 1 | 0.0% |
-| 4 | 3242 | 93.1% |
-| 5 _(mid-set change)_ | 10 | 0.3% |
+| 1 | 95 | 2.7% |
+| 2 | 25 | 0.7% |
+| 3 | 33 | 0.9% |
+| 4 | 3327 | 95.2% |
+| 5 _(mid-set change)_ | 11 | 0.3% |
 | 6 _(mid-set change)_ | 2 | 0.1% |
 | 7 _(mid-set change)_ | 1 | 0.0% |
 
-- **229 side(s) awaiting a drain** across 115 record(s) — oldest published **18 day(s)** ago
+- **153 side(s) awaiting a drain** across 88 record(s) — oldest published **19 day(s)** ago
 
-> The bench queue is at 115 (nudge threshold 40).
+> The bench queue is at 88 (nudge threshold 40).
 > Run `npm run data:catchup` locally — the cron cannot do this: extraction
 > needs a logged-in YouTube session from a residential address.
 
 ## Queues
 
 - review queue (never published): **2** — character-completion 2
-- bench queue (published, incomplete): **115**
+- bench queue (published, incomplete): **88**
 
 ## Player identity
 
-23 identity(s) resolved from more than one spelling. The
+22 identity(s) resolved from more than one spelling. The
 retired ids are 301-redirected from vercel.json — run `npm run data:redirects`
 after changing scripts/players.ts, or the old URLs 404.
 
@@ -97,7 +97,6 @@ after changing scripts/players.ts, or the old URLs 404.
 | `blueskyguy` | `blue-sky-guy` |
 | `boymanguy` | `boy-man-guy` |
 | `dragon-von-doom` | `dragonvondoom` |
-| `f-champ` | `fchamp` |
 | `galefwq` | `gale-fwq` |
 | `ghost-of-evo` | `ghostofevo` |
 | `gotham-paladin` | `gothampaladin` |
@@ -155,11 +154,11 @@ No data/tournaments.json — Tōkon has no Liquipedia page yet (scripts/tourname
 
 | reason | count |
 | --- | ---: |
-| other-game | 4501 |
-| not-tokon | 1593 |
+| other-game | 4504 |
+| not-tokon | 1597 |
 | pre-launch | 663 |
 | not-a-match | 309 |
-| short-duration | 99 |
+| short-duration | 100 |
 | not-an-event | 35 |
 | char-unresolved | 23 |
 | no-vs-title | 13 |
@@ -197,6 +196,7 @@ Text no roster alias covered. A new fighter, a new nickname, or a typo —
 | --- | ---: | --- |
 | `D.` | 2 | HYJ7FPVIMo4 |
 | `Raked` | 2 | 8YIAqBNiMhU |
+| `M.Marvel` | 1 | dlsJgPdctWI |
 | `M.MarvelD.` | 1 | KU7BPzGBOr8 |
 | `B.Penther` | 1 | tKpnZ4wyuPg |
 | `Paker` | 1 | lvIsJvSRS5o |
@@ -212,8 +212,8 @@ garbled game name gets a human verdict instead of a quiet player page.
 | handle | records | example |
 | --- | ---: | --- |
 | `TOKON` | 9 | 1_WCacg-NBs |
+| `HTokon` | 6 | dlsJgPdctWI |
 | `TOKON PLAYER` | 6 | 9G-yCsKqlDI |
-| `HTokon` | 5 | n0zzl9LS9do |
 | `JOHN TOKON` | 4 | fy_q-s3C8m8 |
 | `DR. MARVEL` | 2 | P1UvhORYCpM |
 | `The Tokon Texan` | 2 | 26SqJz0Xlpo |
