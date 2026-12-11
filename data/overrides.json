@@ -97444,7 +97444,7 @@
     "sideVotes": 66
   },
   "JogLbO_svxc": {
-    "//": "bench-completion: read from footage [data:extract 2026-12-03]",
+    "//": "bench-completion: read by a person from the HUD portrait cluster [2026-12-10]",
     "sides": [
       {
         "player": "dragon",
@@ -97479,14 +97479,16 @@
         "handle": "Inzem",
         "characters": [
           "magik",
-          "green-goblin",
-          "storm"
+          "storm",
+          "blade",
+          "green-goblin"
         ],
         "provenance": {
-          "tier": "footage",
+          "tier": "human",
           "tiers": [
             "title",
-            "footage"
+            "footage",
+            "human"
           ],
           "fromTitle": [
             "magik",
@@ -97494,17 +97496,37 @@
           ],
           "descAlign": "handle",
           "slotOrder": "handle-first",
-          "complete": false,
+          "complete": true,
           "fromFootage": [
             "magik",
             "green-goblin",
             "storm"
           ],
-          "confidence": 0.937
+          "confidence": 0.937,
+          "fromHuman": [
+            "magik",
+            "storm",
+            "blade",
+            "green-goblin"
+          ],
+          "humanScreenSide": "L",
+          "humanPicks": {
+            "a": [
+              "storm",
+              "blade",
+              "green-goblin"
+            ],
+            "b": [
+              "blade",
+              "storm",
+              "green-goblin"
+            ],
+            "forced": false
+          }
         }
       }
     ],
-    "resolvedBy": "extractor",
+    "resolvedBy": "human",
     "confidence": 0.937,
     "sideVotes": -80
   },
@@ -97575,33 +97597,55 @@
     "sideVotes": 55
   },
   "6crkzxu-uco": {
-    "//": "bench-completion: read from footage [data:extract 2026-12-03]",
+    "//": "bench-completion: read by a person from the HUD portrait cluster [2026-12-10]",
     "sides": [
       {
         "player": "fezzie",
         "handle": "FEZZIE",
         "characters": [
           "green-goblin",
-          "spider-man",
-          "carnage"
+          "blade",
+          "carnage",
+          "spider-man"
         ],
         "provenance": {
-          "tier": "footage",
+          "tier": "human",
           "tiers": [
             "title",
-            "footage"
+            "footage",
+            "human"
           ],
           "fromTitle": [
             "carnage"
           ],
           "slotOrder": "handle-first",
-          "complete": false,
+          "complete": true,
           "fromFootage": [
             "green-goblin",
             "spider-man",
             "carnage"
           ],
-          "confidence": 0.984
+          "confidence": 0.984,
+          "fromHuman": [
+            "green-goblin",
+            "blade",
+            "carnage",
+            "spider-man"
+          ],
+          "humanScreenSide": "L",
+          "humanPicks": {
+            "a": [
+              "blade",
+              "carnage",
+              "spider-man"
+            ],
+            "b": [
+              "blade",
+              "spider-man",
+              "green-goblin"
+            ],
+            "forced": false
+          }
         }
       },
       {
@@ -97609,33 +97653,56 @@
         "handle": "GOIDS",
         "characters": [
           "loki",
-          "phoenix-cyclops"
+          "blade",
+          "phoenix-cyclops",
+          "black-panther"
         ],
         "provenance": {
-          "tier": "footage",
+          "tier": "human",
           "tiers": [
             "title",
-            "footage"
+            "footage",
+            "human"
           ],
           "fromTitle": [
             "phoenix-cyclops"
           ],
           "slotOrder": "chars-first",
-          "complete": false,
+          "complete": true,
           "fromFootage": [
             "loki",
             "phoenix-cyclops"
           ],
-          "confidence": 0.752
+          "confidence": 0.752,
+          "fromHuman": [
+            "loki",
+            "blade",
+            "phoenix-cyclops",
+            "black-panther"
+          ],
+          "humanScreenSide": "R",
+          "humanPicks": {
+            "a": [
+              "blade",
+              "phoenix-cyclops",
+              "black-panther"
+            ],
+            "b": [
+              "blade",
+              "phoenix-cyclops",
+              "black-panther"
+            ],
+            "forced": false
+          }
         }
       }
     ],
-    "resolvedBy": "extractor",
+    "resolvedBy": "human",
     "confidence": 0.752,
     "sideVotes": 50
   },
   "C4HGuTDC0ic": {
-    "//": "bench-completion: read from footage [data:extract 2026-12-03]",
+    "//": "bench-completion: read by a person from the HUD portrait cluster [2026-12-10]",
     "sides": [
       {
         "player": "phon",
@@ -97671,56 +97738,104 @@
         "player": "zendayum",
         "handle": "ZenDAYUM",
         "characters": [
-          "danger"
+          "danger",
+          "peni-parker",
+          "blade",
+          "magneto"
         ],
         "provenance": {
-          "tier": "footage",
+          "tier": "human",
           "tiers": [
             "title",
-            "footage"
+            "footage",
+            "human"
           ],
           "fromTitle": [
             "danger"
           ],
           "descAlign": "handle",
           "slotOrder": "handle-first",
-          "complete": false,
+          "complete": true,
           "fromFootage": [
             "danger"
           ],
-          "confidence": 1
+          "confidence": 1,
+          "fromHuman": [
+            "danger",
+            "peni-parker",
+            "blade",
+            "magneto"
+          ],
+          "humanScreenSide": "R",
+          "humanPicks": {
+            "a": [
+              "peni-parker",
+              "blade",
+              "magneto"
+            ],
+            "b": [
+              "peni-parker",
+              "blade",
+              "magneto"
+            ],
+            "forced": false
+          }
         }
       }
     ],
-    "resolvedBy": "extractor",
+    "resolvedBy": "human",
     "confidence": 0.775,
     "sideVotes": 96
   },
   "3BPvE6UOv-4": {
-    "//": "bench-completion: read from footage [data:extract 2026-12-03]",
+    "//": "bench-completion: read by a person from the HUD portrait cluster [2026-12-06]",
     "sides": [
       {
         "player": "fchampryan",
         "handle": "FChampryan",
         "characters": [
-          "black-panther"
+          "black-panther",
+          "phoenix-cyclops",
+          "green-goblin",
+          "magneto"
         ],
         "provenance": {
-          "tier": "footage",
+          "tier": "human",
           "tiers": [
             "title",
-            "footage"
+            "footage",
+            "human"
           ],
           "fromTitle": [
             "black-panther"
           ],
           "descAlign": "handle",
           "slotOrder": "handle-first",
-          "complete": false,
+          "complete": true,
           "fromFootage": [
             "black-panther"
           ],
-          "confidence": 1
+          "confidence": 1,
+          "fromHuman": [
+            "black-panther",
+            "phoenix-cyclops",
+            "green-goblin",
+            "magneto"
+          ],
+          "humanScreenSide": "L",
+          "humanPicks": {
+            "a": [
+              "phoenix-cyclops",
+              "green-goblin",
+              "magneto"
+            ],
+            "b": [
+              "phoenix-cyclops",
+              "green-goblin",
+              "magneto"
+            ],
+            "forced": false
+          }
         }
       },
       {
@@ -97754,26 +97869,28 @@
         }
       }
     ],
-    "resolvedBy": "extractor",
+    "resolvedBy": "human",
     "confidence": 0.89,
     "sideVotes": 95
   },
   "Army-eCIIM4": {
-    "//": "bench-completion: read from footage [data:extract 2026-12-03]",
+    "//": "bench-completion: read by a person from the HUD portrait cluster [2026-12-10]",
     "sides": [
       {
         "player": "puns",
         "handle": "PUNS",
         "characters": [
           "danger",
+          "carnage",
           "ghost-rider",
-          "carnage"
+          "doctor-doom"
         ],
         "provenance": {
-          "tier": "footage",
+          "tier": "human",
           "tiers": [
             "title",
-            "footage"
+            "footage",
+            "human"
           ],
           "fromTitle": [
             "ghost-rider",
@@ -97781,12 +97898,32 @@
           ],
           "descAlign": "handle",
           "slotOrder": "handle-first",
-          "complete": false,
+          "complete": true,
           "fromFootage": [
             "danger",
             "ghost-rider"
           ],
-          "confidence": 0.975
+          "confidence": 0.975,
+          "fromHuman": [
+            "danger",
+            "carnage",
+            "ghost-rider",
+            "doctor-doom"
+          ],
+          "humanScreenSide": "L",
+          "humanPicks": {
+            "a": [
+              "carnage",
+              "ghost-rider",
+              "doctor-doom"
+            ],
+            "b": [
+              "carnage",
+              "doctor-doom",
+              "danger"
+            ],
+            "forced": false
+          }
         }
       },
       {
@@ -97821,12 +97958,12 @@
         }
       }
     ],
-    "resolvedBy": "extractor",
+    "resolvedBy": "human",
     "confidence": 0.885,
     "sideVotes": 51
   },
   "AbMr96dyyec": {
-    "//": "bench-completion: read from footage [data:extract 2026-12-03]",
+    "//": "bench-completion: read by a person from the HUD portrait cluster [2026-12-10]",
     "sides": [
       {
         "player": "hookgang",
@@ -97863,31 +98000,53 @@
         "handle": "Acnologia",
         "characters": [
           "magik",
-          "spider-man",
-          "black-panther"
+          "green-goblin",
+          "black-panther",
+          "spider-man"
         ],
         "provenance": {
-          "tier": "footage",
+          "tier": "human",
           "tiers": [
             "title",
-            "footage"
+            "footage",
+            "human"
           ],
           "fromTitle": [
             "magik"
           ],
           "descAlign": "handle",
           "slotOrder": "handle-first",
-          "complete": false,
+          "complete": true,
           "fromFootage": [
             "magik",
             "spider-man",
             "black-panther"
           ],
-          "confidence": 0.941
+          "confidence": 0.941,
+          "fromHuman": [
+            "magik",
+            "green-goblin",
+            "black-panther",
+            "spider-man"
+          ],
+          "humanScreenSide": "L",
+          "humanPicks": {
+            "a": [
+              "green-goblin",
+              "black-panther",
+              "spider-man"
+            ],
+            "b": [
+              "magik",
+              "black-panther",
+              "green-goblin"
+            ],
+            "forced": false
+          }
         }
       }
     ],
-    "resolvedBy": "extractor",
+    "resolvedBy": "human",
     "confidence": 0.886,
     "sideVotes": -36
   },
@@ -97958,34 +98117,56 @@
     "sideVotes": 210
   },
   "0eP69DHiXZg": {
-    "//": "bench-completion: read from footage [data:extract 2026-12-03]",
+    "//": "bench-completion: read by a person from the HUD portrait cluster [2026-12-06]",
     "sides": [
       {
         "player": "punk",
         "handle": "Punk",
         "characters": [
           "spider-man",
+          "magik",
           "phoenix-cyclops",
-          "magik"
+          "magneto"
         ],
         "provenance": {
-          "tier": "footage",
+          "tier": "human",
           "tiers": [
             "title",
-            "footage"
+            "footage",
+            "human"
           ],
           "fromTitle": [
             "spider-man"
           ],
           "descAlign": "handle",
           "slotOrder": "handle-first",
-          "complete": false,
+          "complete": true,
           "fromFootage": [
             "spider-man",
             "phoenix-cyclops",
             "magik"
           ],
-          "confidence": 0.819
+          "confidence": 0.819,
+          "fromHuman": [
+            "spider-man",
+            "magik",
+            "phoenix-cyclops",
+            "magneto"
+          ],
+          "humanScreenSide": "L",
+          "humanPicks": {
+            "a": [
+              "magik",
+              "phoenix-cyclops",
+              "magneto"
+            ],
+            "b": [
+              "magik",
+              "phoenix-cyclops",
+              "magneto"
+            ],
+            "forced": false
+          }
         }
       },
       {
@@ -98019,7 +98200,7 @@
         }
       }
     ],
-    "resolvedBy": "extractor",
+    "resolvedBy": "human",
     "confidence": 0.819,
     "sideVotes": 212
   },
@@ -98268,32 +98449,55 @@
     "sideVotes": -59
   },
   "3T67WJGu24M": {
-    "//": "bench-completion: read from footage [data:extract 2026-12-03]",
+    "//": "bench-completion: read by a person from the HUD portrait cluster [2026-12-07]",
     "sides": [
       {
         "player": "shiesty",
         "handle": "Shiesty",
         "characters": [
           "doctor-doom",
-          "hulk"
+          "champion",
+          "hulk",
+          "magneto"
         ],
         "provenance": {
-          "tier": "footage",
+          "tier": "human",
           "tiers": [
             "title",
-            "footage"
+            "footage",
+            "human"
           ],
           "fromTitle": [
             "hulk"
           ],
           "descAlign": "handle",
           "slotOrder": "handle-first",
-          "complete": false,
+          "complete": true,
           "fromFootage": [
             "doctor-doom",
             "hulk"
           ],
-          "confidence": 0.758
+          "confidence": 0.758,
+          "fromHuman": [
+            "doctor-doom",
+            "champion",
+            "hulk",
+            "magneto"
+          ],
+          "humanScreenSide": "L",
+          "humanPicks": {
+            "a": [
+              "champion",
+              "hulk",
+              "magneto"
+            ],
+            "b": [
+              "champion",
+              "doctor-doom",
+              "magneto"
+            ],
+            "forced": false
+          }
         }
       },
       {
@@ -98301,31 +98505,53 @@
         "handle": "MFCR",
         "characters": [
           "spider-man",
+          "blade",
           "phoenix-cyclops",
           "green-goblin"
         ],
         "provenance": {
-          "tier": "footage",
+          "tier": "human",
           "tiers": [
             "title",
-            "footage"
+            "footage",
+            "human"
           ],
           "fromTitle": [
             "phoenix-cyclops"
           ],
           "descAlign": "handle",
           "slotOrder": "handle-first",
-          "complete": false,
+          "complete": true,
           "fromFootage": [
             "spider-man",
             "phoenix-cyclops",
             "green-goblin"
           ],
-          "confidence": 0.925
+          "confidence": 0.925,
+          "fromHuman": [
+            "spider-man",
+            "blade",
+            "phoenix-cyclops",
+            "green-goblin"
+          ],
+          "humanScreenSide": "R",
+          "humanPicks": {
+            "a": [
+              "blade",
+              "phoenix-cyclops",
+              "green-goblin"
+            ],
+            "b": [
+              "blade",
+              "green-goblin",
+              "phoenix-cyclops"
+            ],
+            "forced": false
+          }
         }
       }
     ],
-    "resolvedBy": "extractor",
+    "resolvedBy": "human",
     "confidence": 0.758,
     "sideVotes": 62
   },
@@ -98392,62 +98618,108 @@
     "sideVotes": 89
   },
   "9IR7CMzau_s": {
-    "//": "bench-completion: read from footage [data:extract 2026-12-03]",
+    "//": "bench-completion: read by a person from the HUD portrait cluster [2026-12-10]",
     "sides": [
       {
         "player": "buss",
         "handle": "BUSS",
         "characters": [
-          "hulk"
+          "hulk",
+          "blade",
+          "phoenix-cyclops",
+          "magneto"
         ],
         "provenance": {
-          "tier": "footage",
+          "tier": "human",
           "tiers": [
             "title",
-            "footage"
+            "footage",
+            "human"
           ],
           "fromTitle": [
             "hulk"
           ],
           "descAlign": "handle",
           "slotOrder": "handle-first",
-          "complete": false,
+          "complete": true,
           "fromFootage": [
             "hulk"
           ],
-          "confidence": 1
+          "confidence": 1,
+          "fromHuman": [
+            "hulk",
+            "blade",
+            "phoenix-cyclops",
+            "magneto"
+          ],
+          "humanScreenSide": "L",
+          "humanPicks": {
+            "a": [
+              "blade",
+              "phoenix-cyclops",
+              "magneto"
+            ],
+            "b": [
+              "blade",
+              "phoenix-cyclops",
+              "magneto"
+            ],
+            "forced": false
+          }
         }
       },
       {
         "player": "jonnie",
         "handle": "JONNIE",
         "characters": [
-          "phoenix-cyclops",
           "deadpool",
+          "doctor-doom",
+          "phoenix-cyclops",
           "spider-man"
         ],
         "provenance": {
-          "tier": "footage",
+          "tier": "human",
           "tiers": [
             "title",
-            "footage"
+            "footage",
+            "human"
           ],
           "fromTitle": [
             "phoenix-cyclops"
           ],
           "descAlign": "handle",
           "slotOrder": "handle-first",
-          "complete": false,
+          "complete": true,
           "fromFootage": [
             "phoenix-cyclops",
             "deadpool",
             "spider-man"
           ],
-          "confidence": 0.754
+          "confidence": 0.754,
+          "fromHuman": [
+            "deadpool",
+            "doctor-doom",
+            "phoenix-cyclops",
+            "spider-man"
+          ],
+          "humanScreenSide": "R",
+          "humanPicks": {
+            "a": [
+              "doctor-doom",
+              "phoenix-cyclops",
+              "spider-man"
+            ],
+            "b": [
+              "doctor-doom",
+              "spider-man",
+              "phoenix-cyclops"
+            ],
+            "forced": false
+          }
         }
       }
     ],
-    "resolvedBy": "extractor",
+    "resolvedBy": "human",
     "confidence": 0.754,
     "sideVotes": 94
   },
@@ -98577,90 +98849,55 @@
     "sideVotes": -85
   },
   "6RQZHrBjoso": {
-    "//": "bench-completion: read from footage [data:extract 2026-12-03]",
+    "//": "bench-completion: read by a person from the HUD portrait cluster [2026-12-10]",
     "sides": [
       {
         "player": "shiesty",
         "handle": "Shiesty",
         "characters": [
           "hulk",
-          "doctor-doom"
+          "champion",
+          "doctor-doom",
+          "magneto"
         ],
         "provenance": {
-          "tier": "footage",
+          "tier": "human",
           "tiers": [
             "title",
-            "footage"
+            "footage",
+            "human"
           ],
           "fromTitle": [
             "hulk"
           ],
           "descAlign": "handle",
           "slotOrder": "handle-first",
-          "complete": false,
+          "complete": true,
           "fromFootage": [
             "hulk",
             "doctor-doom"
           ],
-          "confidence": 0.999
-        }
-      },
-      {
-        "player": "neosoul",
-        "handle": "Neosoul",
-        "characters": [
-          "phoenix-cyclops",
-          "wolverine"
-        ],
-        "provenance": {
-          "tier": "footage",
-          "tiers": [
-            "title",
-            "footage"
+          "confidence": 0.999,
+          "fromHuman": [
+            "hulk",
+            "champion",
+            "doctor-doom",
+            "magneto"
           ],
-          "fromTitle": [
-            "phoenix-cyclops"
-          ],
-          "descAlign": "handle",
-          "slotOrder": "handle-first",
-          "complete": false,
-          "fromFootage": [
-            "phoenix-cyclops",
-            "wolverine"
-          ],
-          "confidence": 0.999
-        }
-      }
-    ],
-    "resolvedBy": "extractor",
-    "confidence": 0.999,
-    "sideVotes": -78
-  },
-  "GrvjRC6M-ws": {
-    "//": "bench-completion: read from footage [data:extract 2026-12-03]",
-    "sides": [
-      {
-        "player": "carnitas",
-        "handle": "Carnitas",
-        "characters": [
-          "carnage"
-        ],
-        "provenance": {
-          "tier": "footage",
-          "tiers": [
-            "title",
-            "footage"
-          ],
-          "fromTitle": [
-            "carnage"
-          ],
-          "descAlign": "handle",
-          "slotOrder": "handle-first",
-          "complete": false,
-          "fromFootage": [
-            "carnage"
-          ],
-          "confidence": 1
+          "humanScreenSide": "R",
+          "humanPicks": {
+            "a": [
+              "champion",
+              "doctor-doom",
+              "magneto"
+            ],
+            "b": [
+              "champion",
+              "doctor-doom",
+              "magneto"
+            ],
+            "forced": false
+          }
         }
       },
       {
@@ -98668,29 +98905,157 @@
         "handle": "Neosoul",
         "characters": [
           "wolverine",
-          "phoenix-cyclops"
+          "blade",
+          "phoenix-cyclops",
+          "doctor-doom"
         ],
         "provenance": {
-          "tier": "footage",
+          "tier": "human",
           "tiers": [
             "title",
-            "footage"
+            "footage",
+            "human"
           ],
           "fromTitle": [
             "phoenix-cyclops"
           ],
           "descAlign": "handle",
           "slotOrder": "handle-first",
-          "complete": false,
+          "complete": true,
+          "fromFootage": [
+            "phoenix-cyclops",
+            "wolverine"
+          ],
+          "confidence": 0.999,
+          "fromHuman": [
+            "wolverine",
+            "blade",
+            "phoenix-cyclops",
+            "doctor-doom"
+          ],
+          "humanScreenSide": "L",
+          "humanPicks": {
+            "a": [
+              "blade",
+              "phoenix-cyclops",
+              "doctor-doom"
+            ],
+            "b": [
+              "blade",
+              "phoenix-cyclops",
+              "doctor-doom"
+            ],
+            "forced": false
+          }
+        }
+      }
+    ],
+    "resolvedBy": "human",
+    "confidence": 0.999,
+    "sideVotes": -78
+  },
+  "GrvjRC6M-ws": {
+    "//": "bench-completion: read by a person from the HUD portrait cluster [2026-12-10]",
+    "sides": [
+      {
+        "player": "carnitas",
+        "handle": "Carnitas",
+        "characters": [
+          "carnage",
+          "phoenix-cyclops",
+          "deadpool",
+          "ghost-rider"
+        ],
+        "provenance": {
+          "tier": "human",
+          "tiers": [
+            "title",
+            "footage",
+            "human"
+          ],
+          "fromTitle": [
+            "carnage"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": true,
+          "fromFootage": [
+            "carnage"
+          ],
+          "confidence": 1,
+          "fromHuman": [
+            "carnage",
+            "phoenix-cyclops",
+            "deadpool",
+            "ghost-rider"
+          ],
+          "humanScreenSide": "R",
+          "humanPicks": {
+            "a": [
+              "phoenix-cyclops",
+              "deadpool",
+              "ghost-rider"
+            ],
+            "b": [
+              "phoenix-cyclops",
+              "deadpool",
+              "ghost-rider"
+            ],
+            "forced": false
+          }
+        }
+      },
+      {
+        "player": "neosoul",
+        "handle": "Neosoul",
+        "characters": [
+          "wolverine",
+          "blade",
+          "phoenix-cyclops",
+          "doctor-doom"
+        ],
+        "provenance": {
+          "tier": "human",
+          "tiers": [
+            "title",
+            "footage",
+            "human"
+          ],
+          "fromTitle": [
+            "phoenix-cyclops"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": true,
           "fromFootage": [
             "wolverine",
             "phoenix-cyclops"
           ],
-          "confidence": 0.998
+          "confidence": 0.998,
+          "fromHuman": [
+            "wolverine",
+            "blade",
+            "phoenix-cyclops",
+            "doctor-doom"
+          ],
+          "humanScreenSide": "L",
+          "humanPicks": {
+            "a": [
+              "blade",
+              "phoenix-cyclops",
+              "doctor-doom"
+            ],
+            "b": [
+              "blade",
+              "phoenix-cyclops",
+              "doctor-doom"
+            ],
+            "forced": false
+          }
         }
       }
     ],
-    "resolvedBy": "extractor",
+    "resolvedBy": "human",
     "confidence": 0.998,
     "sideVotes": -50
   },
@@ -98821,32 +99186,55 @@
     "sideVotes": 40
   },
   "4QJAikaym6A": {
-    "//": "bench-completion: read from footage [data:extract 2026-12-03]",
+    "//": "bench-completion: read by a person from the HUD portrait cluster [2026-12-10]",
     "sides": [
       {
         "player": "g-1ds",
         "handle": "G@1DS",
         "characters": [
           "loki",
-          "phoenix-cyclops"
+          "blade",
+          "phoenix-cyclops",
+          "black-panther"
         ],
         "provenance": {
-          "tier": "footage",
+          "tier": "human",
           "tiers": [
             "title",
-            "footage"
+            "footage",
+            "human"
           ],
           "fromTitle": [
             "phoenix-cyclops"
           ],
           "descAlign": "handle",
           "slotOrder": "handle-first",
-          "complete": false,
+          "complete": true,
           "fromFootage": [
             "loki",
             "phoenix-cyclops"
           ],
-          "confidence": 0.997
+          "confidence": 0.997,
+          "fromHuman": [
+            "loki",
+            "blade",
+            "phoenix-cyclops",
+            "black-panther"
+          ],
+          "humanScreenSide": "L",
+          "humanPicks": {
+            "a": [
+              "blade",
+              "phoenix-cyclops",
+              "black-panther"
+            ],
+            "b": [
+              "blade",
+              "phoenix-cyclops",
+              "black-panther"
+            ],
+            "forced": false
+          }
         }
       },
       {
@@ -98854,31 +99242,53 @@
         "handle": "JUANIGOD",
         "characters": [
           "peni-parker",
-          "doctor-doom",
-          "green-goblin"
+          "green-goblin",
+          "deadpool",
+          "doctor-doom"
         ],
         "provenance": {
-          "tier": "footage",
+          "tier": "human",
           "tiers": [
             "title",
-            "footage"
+            "footage",
+            "human"
           ],
           "fromTitle": [
             "peni-parker"
           ],
           "descAlign": "handle",
           "slotOrder": "handle-first",
-          "complete": false,
+          "complete": true,
           "fromFootage": [
             "peni-parker",
             "doctor-doom",
             "green-goblin"
           ],
-          "confidence": 0.89
+          "confidence": 0.89,
+          "fromHuman": [
+            "peni-parker",
+            "green-goblin",
+            "deadpool",
+            "doctor-doom"
+          ],
+          "humanScreenSide": "R",
+          "humanPicks": {
+            "a": [
+              "green-goblin",
+              "deadpool",
+              "doctor-doom"
+            ],
+            "b": [
+              "green-goblin",
+              "deadpool",
+              "doctor-doom"
+            ],
+            "forced": false
+          }
         }
       }
     ],
-    "resolvedBy": "extractor",
+    "resolvedBy": "human",
     "confidence": 0.89,
     "sideVotes": 49
   },
@@ -99081,32 +99491,55 @@
     "sideVotes": -69
   },
   "HVeMF0QoCiQ": {
-    "//": "bench-completion: read from footage [data:extract 2026-12-03]",
+    "//": "bench-completion: read by a person from the HUD portrait cluster [2026-12-10]",
     "sides": [
       {
         "player": "kabi",
         "handle": "Kabi",
         "characters": [
-          "phoenix-cyclops",
-          "spider-man"
+          "spider-man",
+          "blade",
+          "green-goblin",
+          "phoenix-cyclops"
         ],
         "provenance": {
-          "tier": "footage",
+          "tier": "human",
           "tiers": [
             "title",
-            "footage"
+            "footage",
+            "human"
           ],
           "fromTitle": [
             "phoenix-cyclops"
           ],
           "descAlign": "handle",
           "slotOrder": "handle-first",
-          "complete": false,
+          "complete": true,
           "fromFootage": [
             "phoenix-cyclops",
             "spider-man"
           ],
-          "confidence": 0.885
+          "confidence": 0.885,
+          "fromHuman": [
+            "spider-man",
+            "blade",
+            "green-goblin",
+            "phoenix-cyclops"
+          ],
+          "humanScreenSide": "L",
+          "humanPicks": {
+            "a": [
+              "blade",
+              "green-goblin",
+              "phoenix-cyclops"
+            ],
+            "b": [
+              "blade",
+              "phoenix-cyclops",
+              "green-goblin"
+            ],
+            "forced": false
+          }
         }
       },
       {
@@ -99140,7 +99573,7 @@
         }
       }
     ],
-    "resolvedBy": "extractor",
+    "resolvedBy": "human",
     "confidence": 0.885,
     "sideVotes": 56
   },
@@ -99209,7 +99642,7 @@
     "sideVotes": 155
   },
   "8FSGvWdFS14": {
-    "//": "bench-completion: read from footage [data:extract 2026-12-03]",
+    "//": "bench-completion: read by a person from the HUD portrait cluster [2026-12-10]",
     "sides": [
       {
         "player": "lyragoon",
@@ -99246,119 +99679,211 @@
         "handle": "Neosoul",
         "characters": [
           "star-lord",
+          "loki",
           "phoenix-cyclops",
           "doctor-doom"
         ],
         "provenance": {
-          "tier": "footage",
+          "tier": "human",
           "tiers": [
             "title",
-            "footage"
+            "footage",
+            "human"
           ],
           "fromTitle": [
             "phoenix-cyclops"
           ],
           "descAlign": "handle",
           "slotOrder": "handle-first",
-          "complete": false,
+          "complete": true,
           "fromFootage": [
             "star-lord",
             "phoenix-cyclops",
             "doctor-doom"
           ],
-          "confidence": 0.771
+          "confidence": 0.771,
+          "fromHuman": [
+            "star-lord",
+            "loki",
+            "phoenix-cyclops",
+            "doctor-doom"
+          ],
+          "humanScreenSide": "L",
+          "humanPicks": {
+            "a": [
+              "loki",
+              "phoenix-cyclops",
+              "doctor-doom"
+            ],
+            "b": [
+              "phoenix-cyclops",
+              "loki",
+              "doctor-doom"
+            ],
+            "forced": false
+          }
         }
       }
     ],
-    "resolvedBy": "extractor",
+    "resolvedBy": "human",
     "confidence": 0.771,
     "sideVotes": -66
   },
   "9tog37er51s": {
-    "//": "bench-completion: read from footage [data:extract 2026-12-03]",
+    "//": "bench-completion: read by a person from the HUD portrait cluster [2026-12-10]",
     "sides": [
       {
         "player": "fchampryan",
         "handle": "FChampryan",
         "characters": [
           "black-panther",
-          "blade"
+          "phoenix-cyclops",
+          "blade",
+          "green-goblin"
         ],
         "provenance": {
-          "tier": "footage",
+          "tier": "human",
           "tiers": [
             "title",
-            "footage"
+            "footage",
+            "human"
           ],
           "fromTitle": [
             "black-panther"
           ],
           "descAlign": "handle",
           "slotOrder": "handle-first",
-          "complete": false,
+          "complete": true,
           "fromFootage": [
             "black-panther",
             "blade"
           ],
-          "confidence": 0.873
+          "confidence": 0.873,
+          "fromHuman": [
+            "black-panther",
+            "phoenix-cyclops",
+            "blade",
+            "green-goblin"
+          ],
+          "humanScreenSide": "R",
+          "humanPicks": {
+            "a": [
+              "phoenix-cyclops",
+              "blade",
+              "green-goblin"
+            ],
+            "b": [
+              "phoenix-cyclops",
+              "blade",
+              "green-goblin"
+            ],
+            "forced": false
+          }
         }
       },
       {
         "player": "eelek",
         "handle": "Eelek",
         "characters": [
-          "danger"
+          "danger",
+          "magik",
+          "storm",
+          "doctor-doom"
         ],
         "provenance": {
-          "tier": "footage",
+          "tier": "human",
           "tiers": [
             "title",
-            "footage"
+            "footage",
+            "human"
           ],
           "fromTitle": [
             "danger"
           ],
           "descAlign": "handle",
           "slotOrder": "handle-first",
-          "complete": false,
+          "complete": true,
           "fromFootage": [
             "danger"
           ],
-          "confidence": 1
+          "confidence": 1,
+          "fromHuman": [
+            "danger",
+            "magik",
+            "storm",
+            "doctor-doom"
+          ],
+          "humanScreenSide": "L",
+          "humanPicks": {
+            "a": [
+              "magik",
+              "storm",
+              "doctor-doom"
+            ],
+            "b": [
+              "magik",
+              "storm",
+              "doctor-doom"
+            ],
+            "forced": false
+          }
         }
       }
     ],
-    "resolvedBy": "extractor",
+    "resolvedBy": "human",
     "confidence": 0.873,
     "sideVotes": -63
   },
   "E-lutYjbtoI": {
-    "//": "bench-completion: read from footage [data:extract 2026-12-03]",
+    "//": "bench-completion: read by a person from the HUD portrait cluster [2026-12-10]",
     "sides": [
       {
         "player": "shiesty",
         "handle": "Shiesty",
         "characters": [
           "doctor-doom",
-          "hulk"
+          "champion",
+          "hulk",
+          "magneto"
         ],
         "provenance": {
-          "tier": "footage",
+          "tier": "human",
           "tiers": [
             "title",
-            "footage"
+            "footage",
+            "human"
           ],
           "fromTitle": [
             "hulk"
           ],
           "descAlign": "handle",
           "slotOrder": "handle-first",
-          "complete": false,
+          "complete": true,
           "fromFootage": [
             "doctor-doom",
             "hulk"
           ],
-          "confidence": 1
+          "confidence": 1,
+          "fromHuman": [
+            "doctor-doom",
+            "champion",
+            "hulk",
+            "magneto"
+          ],
+          "humanScreenSide": "L",
+          "humanPicks": {
+            "a": [
+              "champion",
+              "hulk",
+              "magneto"
+            ],
+            "b": [
+              "champion",
+              "hulk",
+              "magneto"
+            ],
+            "forced": false
+          }
         }
       },
       {
@@ -99392,7 +99917,7 @@
         }
       }
     ],
-    "resolvedBy": "extractor",
+    "resolvedBy": "human",
     "confidence": 0.76,
     "sideVotes": 46
   },
@@ -99761,30 +100286,54 @@
     "sideVotes": 58
   },
   "IdhUCDJoRUA": {
-    "//": "bench-completion: read from footage [data:extract 2026-12-03]",
+    "//": "bench-completion: read by a person from the HUD portrait cluster [2026-12-10]",
     "sides": [
       {
         "player": "shiesty",
         "handle": "Shiesty",
         "characters": [
-          "hulk"
+          "hulk",
+          "champion",
+          "doctor-doom",
+          "magneto"
         ],
         "provenance": {
-          "tier": "footage",
+          "tier": "human",
           "tiers": [
             "title",
-            "footage"
+            "footage",
+            "human"
           ],
           "fromTitle": [
             "hulk"
           ],
           "descAlign": "handle",
           "slotOrder": "handle-first",
-          "complete": false,
+          "complete": true,
           "fromFootage": [
             "hulk"
           ],
-          "confidence": 1
+          "confidence": 1,
+          "fromHuman": [
+            "hulk",
+            "champion",
+            "doctor-doom",
+            "magneto"
+          ],
+          "humanScreenSide": "R",
+          "humanPicks": {
+            "a": [
+              "champion",
+              "doctor-doom",
+              "magneto"
+            ],
+            "b": [
+              "champion",
+              "doctor-doom",
+              "magneto"
+            ],
+            "forced": false
+          }
         }
       },
       {
@@ -99818,7 +100367,7 @@
         }
       }
     ],
-    "resolvedBy": "extractor",
+    "resolvedBy": "human",
     "confidence": 0.89,
     "sideVotes": -221
   },
@@ -99883,5 +100432,836 @@
     "resolvedBy": "extractor",
     "confidence": 0.923,
     "sideVotes": -46
+  },
+  "2be__2sZ39c": {
+    "//": "bench-completion: read by a person from the HUD portrait cluster [2026-12-06]",
+    "sides": [
+      {
+        "player": "gropis",
+        "handle": "Gropis",
+        "characters": [
+          "carnage",
+          "phoenix-cyclops",
+          "green-goblin",
+          "doctor-doom"
+        ],
+        "provenance": {
+          "tier": "human",
+          "tiers": [
+            "title",
+            "human"
+          ],
+          "fromTitle": [
+            "carnage"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": true,
+          "fromHuman": [
+            "carnage",
+            "phoenix-cyclops",
+            "green-goblin",
+            "doctor-doom"
+          ],
+          "humanScreenSide": "L",
+          "humanPicks": {
+            "a": [
+              "phoenix-cyclops",
+              "green-goblin",
+              "doctor-doom"
+            ],
+            "b": [
+              "phoenix-cyclops",
+              "carnage",
+              "doctor-doom"
+            ],
+            "forced": false
+          }
+        }
+      },
+      {
+        "player": "nali",
+        "handle": "NALI",
+        "characters": [
+          "deadpool",
+          "carnage",
+          "doctor-doom",
+          "spider-man"
+        ],
+        "provenance": {
+          "tier": "human",
+          "tiers": [
+            "title",
+            "human"
+          ],
+          "fromTitle": [
+            "doctor-doom"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": true,
+          "fromHuman": [
+            "deadpool",
+            "carnage",
+            "doctor-doom",
+            "spider-man"
+          ],
+          "humanScreenSide": "R",
+          "humanPicks": {
+            "a": [
+              "carnage",
+              "doctor-doom",
+              "spider-man"
+            ],
+            "b": [
+              "carnage",
+              "doctor-doom",
+              "deadpool"
+            ],
+            "forced": false
+          }
+        }
+      }
+    ],
+    "resolvedBy": "human"
+  },
+  "5CQ7JBMP160": {
+    "//": "bench-completion: read by a person from the HUD portrait cluster [2026-12-10]",
+    "sides": [
+      {
+        "player": "kabi",
+        "handle": "Kabi",
+        "characters": [
+          "spider-man",
+          "blade",
+          "phoenix-cyclops",
+          "green-goblin"
+        ],
+        "provenance": {
+          "tier": "human",
+          "tiers": [
+            "title",
+            "human"
+          ],
+          "fromTitle": [
+            "phoenix-cyclops"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": true,
+          "fromHuman": [
+            "spider-man",
+            "blade",
+            "phoenix-cyclops",
+            "green-goblin"
+          ],
+          "humanScreenSide": "L",
+          "humanPicks": {
+            "a": [
+              "blade",
+              "phoenix-cyclops",
+              "green-goblin"
+            ],
+            "b": [
+              "blade",
+              "phoenix-cyclops",
+              "green-goblin"
+            ],
+            "forced": false
+          }
+        }
+      },
+      {
+        "player": "neosoul",
+        "handle": "Neosoul",
+        "characters": [
+          "wolverine",
+          "blade",
+          "phoenix-cyclops",
+          "doctor-doom"
+        ],
+        "provenance": {
+          "tier": "human",
+          "tiers": [
+            "title",
+            "human"
+          ],
+          "fromTitle": [
+            "phoenix-cyclops"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": true,
+          "fromHuman": [
+            "wolverine",
+            "blade",
+            "phoenix-cyclops",
+            "doctor-doom"
+          ],
+          "humanScreenSide": "R",
+          "humanPicks": {
+            "a": [
+              "blade",
+              "phoenix-cyclops",
+              "doctor-doom"
+            ],
+            "b": [
+              "blade",
+              "phoenix-cyclops",
+              "doctor-doom"
+            ],
+            "forced": false
+          }
+        }
+      }
+    ],
+    "resolvedBy": "human"
+  },
+  "A1lqKliA4fo": {
+    "//": "bench-completion: read by a person from the HUD portrait cluster [2026-12-10]",
+    "sides": [
+      {
+        "player": "antony-lobo",
+        "handle": "ANTONY LOBO",
+        "characters": [
+          "captain-america",
+          "phoenix-cyclops",
+          "spider-man",
+          "magik"
+        ],
+        "provenance": {
+          "tier": "human",
+          "tiers": [
+            "title",
+            "human"
+          ],
+          "fromTitle": [
+            "captain-america"
+          ],
+          "slotOrder": "handle-first",
+          "complete": true,
+          "fromHuman": [
+            "captain-america",
+            "phoenix-cyclops",
+            "spider-man",
+            "magik"
+          ],
+          "humanScreenSide": "L",
+          "humanPicks": {
+            "a": [
+              "captain-america",
+              "phoenix-cyclops",
+              "spider-man",
+              "magik"
+            ],
+            "b": [
+              "captain-america",
+              "phoenix-cyclops",
+              "spider-man",
+              "magik"
+            ],
+            "forced": false
+          }
+        }
+      },
+      {
+        "player": "loverofpuns",
+        "handle": "Loverofpuns",
+        "characters": [
+          "deadpool",
+          "champion",
+          "loki",
+          "star-lord"
+        ],
+        "provenance": {
+          "tier": "human",
+          "tiers": [
+            "title",
+            "human"
+          ],
+          "fromTitle": [
+            "star-lord"
+          ],
+          "slotOrder": "chars-first",
+          "complete": true,
+          "fromHuman": [
+            "deadpool",
+            "champion",
+            "loki",
+            "star-lord"
+          ],
+          "humanScreenSide": "R",
+          "humanPicks": {
+            "a": [
+              "deadpool",
+              "champion",
+              "loki",
+              "star-lord"
+            ],
+            "b": [
+              "loki",
+              "champion",
+              "star-lord",
+              "deadpool"
+            ],
+            "forced": false
+          }
+        }
+      }
+    ],
+    "resolvedBy": "human"
+  },
+  "BGZoXCBJb2I": {
+    "//": "bench-completion: read by a person from the HUD portrait cluster [2026-12-10]",
+    "sides": [
+      {
+        "player": "phon",
+        "handle": "Phon",
+        "characters": [
+          "storm",
+          "phoenix-cyclops",
+          "hulk",
+          "black-panther"
+        ],
+        "provenance": {
+          "tier": "human",
+          "tiers": [
+            "title",
+            "human"
+          ],
+          "fromTitle": [
+            "phoenix-cyclops",
+            "black-panther"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": true,
+          "fromHuman": [
+            "storm",
+            "phoenix-cyclops",
+            "hulk",
+            "black-panther"
+          ],
+          "humanScreenSide": "R",
+          "humanPicks": {
+            "a": [
+              "phoenix-cyclops",
+              "hulk",
+              "black-panther"
+            ],
+            "b": [
+              "phoenix-cyclops",
+              "hulk",
+              "storm"
+            ],
+            "forced": false
+          }
+        }
+      },
+      {
+        "player": "vex",
+        "handle": "Vex",
+        "characters": [
+          "deadpool",
+          "magneto",
+          "magik",
+          "doctor-doom"
+        ],
+        "provenance": {
+          "tier": "human",
+          "tiers": [
+            "title",
+            "human"
+          ],
+          "fromTitle": [
+            "deadpool",
+            "magik"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": true,
+          "fromHuman": [
+            "deadpool",
+            "magneto",
+            "magik",
+            "doctor-doom"
+          ],
+          "humanScreenSide": "L",
+          "humanPicks": {
+            "a": [
+              "magneto",
+              "magik",
+              "doctor-doom"
+            ],
+            "b": [
+              "magneto",
+              "magik",
+              "doctor-doom"
+            ],
+            "forced": false
+          }
+        }
+      }
+    ],
+    "resolvedBy": "human"
+  },
+  "BR3-SliTZpg": {
+    "//": "bench-completion: read by a person from the HUD portrait cluster [2026-12-10]",
+    "sides": [
+      {
+        "player": "hookgang",
+        "handle": "HOOKGANG",
+        "characters": [
+          "blade",
+          "phoenix-cyclops",
+          "deadpool",
+          "spider-man"
+        ],
+        "provenance": {
+          "tier": "human",
+          "tiers": [
+            "title",
+            "human"
+          ],
+          "fromTitle": [
+            "phoenix-cyclops"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": true,
+          "fromHuman": [
+            "blade",
+            "phoenix-cyclops",
+            "deadpool",
+            "spider-man"
+          ],
+          "humanScreenSide": "L",
+          "humanPicks": {
+            "a": [
+              "phoenix-cyclops",
+              "deadpool",
+              "spider-man"
+            ],
+            "b": [
+              "phoenix-cyclops",
+              "deadpool",
+              "spider-man"
+            ],
+            "forced": false
+          }
+        }
+      },
+      {
+        "player": "neosoul",
+        "handle": "Neosoul",
+        "characters": [
+          "phoenix-cyclops",
+          "champion",
+          "star-lord",
+          "doctor-doom"
+        ],
+        "provenance": {
+          "tier": "human",
+          "tiers": [
+            "title",
+            "human"
+          ],
+          "fromTitle": [
+            "phoenix-cyclops"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": true,
+          "fromHuman": [
+            "phoenix-cyclops",
+            "champion",
+            "star-lord",
+            "doctor-doom"
+          ],
+          "humanScreenSide": "R",
+          "humanPicks": {
+            "a": [
+              "champion",
+              "star-lord",
+              "doctor-doom"
+            ],
+            "b": [
+              "champion",
+              "star-lord",
+              "doctor-doom"
+            ],
+            "forced": false
+          }
+        }
+      }
+    ],
+    "resolvedBy": "human"
+  },
+  "EsySi5epdS4": {
+    "//": "bench-completion: read by a person from the HUD portrait cluster [2026-12-10]",
+    "sides": [
+      {
+        "player": "hook",
+        "handle": "HOOK",
+        "characters": [
+          "deadpool",
+          "blade",
+          "phoenix-cyclops",
+          "spider-man"
+        ],
+        "provenance": {
+          "tier": "human",
+          "tiers": [
+            "title",
+            "human"
+          ],
+          "fromTitle": [
+            "phoenix-cyclops"
+          ],
+          "slotOrder": "handle-first",
+          "complete": true,
+          "fromHuman": [
+            "deadpool",
+            "blade",
+            "phoenix-cyclops",
+            "spider-man"
+          ],
+          "humanScreenSide": "L",
+          "humanPicks": {
+            "a": [
+              "blade",
+              "phoenix-cyclops",
+              "spider-man"
+            ],
+            "b": [
+              "phoenix-cyclops",
+              "deadpool",
+              "spider-man"
+            ],
+            "forced": false
+          }
+        }
+      },
+      {
+        "player": "neosoul",
+        "handle": "Neosoul",
+        "characters": [
+          "star-lord",
+          "champion",
+          "phoenix-cyclops",
+          "doctor-doom"
+        ],
+        "provenance": {
+          "tier": "human",
+          "tiers": [
+            "title",
+            "human"
+          ],
+          "fromTitle": [
+            "phoenix-cyclops"
+          ],
+          "slotOrder": "chars-first",
+          "complete": true,
+          "fromHuman": [
+            "star-lord",
+            "champion",
+            "phoenix-cyclops",
+            "doctor-doom"
+          ],
+          "humanScreenSide": "R",
+          "humanPicks": {
+            "a": [
+              "champion",
+              "phoenix-cyclops",
+              "doctor-doom"
+            ],
+            "b": [
+              "champion",
+              "phoenix-cyclops",
+              "doctor-doom"
+            ],
+            "forced": false
+          }
+        }
+      }
+    ],
+    "resolvedBy": "human"
+  },
+  "F9I-_j0iUWQ": {
+    "//": "bench-completion: read by a person from the HUD portrait cluster [2026-12-10]",
+    "sides": [
+      {
+        "player": "hookgang",
+        "handle": "HOOKGANG",
+        "characters": [
+          "deadpool",
+          "blade",
+          "phoenix-cyclops",
+          "spider-man"
+        ],
+        "provenance": {
+          "tier": "human",
+          "tiers": [
+            "title",
+            "human"
+          ],
+          "fromTitle": [
+            "phoenix-cyclops"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": true,
+          "fromHuman": [
+            "deadpool",
+            "blade",
+            "phoenix-cyclops",
+            "spider-man"
+          ],
+          "humanScreenSide": "R",
+          "humanPicks": {
+            "a": [
+              "blade",
+              "phoenix-cyclops",
+              "spider-man"
+            ],
+            "b": [
+              "blade",
+              "phoenix-cyclops",
+              "spider-man"
+            ],
+            "forced": false
+          }
+        }
+      },
+      {
+        "player": "dragon",
+        "handle": "Dragon",
+        "characters": [
+          "wolverine",
+          "magik",
+          "green-goblin",
+          "doctor-doom"
+        ],
+        "provenance": {
+          "tier": "human",
+          "tiers": [
+            "title",
+            "human"
+          ],
+          "fromTitle": [
+            "wolverine"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": true,
+          "fromHuman": [
+            "wolverine",
+            "magik",
+            "green-goblin",
+            "doctor-doom"
+          ],
+          "humanScreenSide": "L",
+          "forced": true,
+          "humanPicks": {
+            "a": [
+              "magik",
+              "green-goblin",
+              "doctor-doom"
+            ],
+            "b": [
+              "blade",
+              "green-goblin",
+              "phoenix-cyclops"
+            ],
+            "forced": true
+          }
+        }
+      }
+    ],
+    "resolvedBy": "human"
+  },
+  "FPGwBGLcpk8": {
+    "//": "bench-completion: read by a person from the HUD portrait cluster [2026-12-10]",
+    "sides": [
+      {
+        "player": "carnitas",
+        "handle": "Carnitas",
+        "characters": [
+          "carnage",
+          "phoenix-cyclops",
+          "deadpool",
+          "ghost-rider"
+        ],
+        "provenance": {
+          "tier": "human",
+          "tiers": [
+            "title",
+            "human"
+          ],
+          "fromTitle": [
+            "carnage"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": true,
+          "fromHuman": [
+            "carnage",
+            "phoenix-cyclops",
+            "deadpool",
+            "ghost-rider"
+          ],
+          "humanScreenSide": "L",
+          "humanPicks": {
+            "a": [
+              "phoenix-cyclops",
+              "deadpool",
+              "ghost-rider"
+            ],
+            "b": [
+              "phoenix-cyclops",
+              "deadpool",
+              "ghost-rider"
+            ],
+            "forced": false
+          }
+        }
+      },
+      {
+        "player": "neosoul",
+        "handle": "Neosoul",
+        "characters": [
+          "wolverine",
+          "blade",
+          "phoenix-cyclops",
+          "doctor-doom"
+        ],
+        "provenance": {
+          "tier": "human",
+          "tiers": [
+            "title",
+            "human"
+          ],
+          "fromTitle": [
+            "phoenix-cyclops"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": true,
+          "fromHuman": [
+            "wolverine",
+            "blade",
+            "phoenix-cyclops",
+            "doctor-doom"
+          ],
+          "humanScreenSide": "R",
+          "humanPicks": {
+            "a": [
+              "blade",
+              "phoenix-cyclops",
+              "doctor-doom"
+            ],
+            "b": [
+              "blade",
+              "phoenix-cyclops",
+              "doctor-doom"
+            ],
+            "forced": false
+          }
+        }
+      }
+    ],
+    "resolvedBy": "human"
+  },
+  "IQKX2YyDHuc": {
+    "//": "bench-completion: read by a person from the HUD portrait cluster [2026-12-10]",
+    "sides": [
+      {
+        "player": "noahd",
+        "handle": "NoahD",
+        "characters": [
+          "doctor-doom",
+          "carnage",
+          "captain-america",
+          "hulk"
+        ],
+        "provenance": {
+          "tier": "human",
+          "tiers": [
+            "title",
+            "human"
+          ],
+          "fromTitle": [
+            "captain-america"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": true,
+          "fromHuman": [
+            "doctor-doom",
+            "carnage",
+            "captain-america",
+            "hulk"
+          ],
+          "humanScreenSide": "L",
+          "humanPicks": {
+            "a": [
+              "carnage",
+              "captain-america",
+              "hulk"
+            ],
+            "b": [
+              "carnage",
+              "doctor-doom",
+              "hulk"
+            ],
+            "forced": false
+          }
+        }
+      },
+      {
+        "player": "lyragoon",
+        "handle": "Lyragoon",
+        "characters": [
+          "deadpool",
+          "phoenix-cyclops",
+          "blade",
+          "doctor-doom"
+        ],
+        "provenance": {
+          "tier": "human",
+          "tiers": [
+            "title",
+            "human"
+          ],
+          "fromTitle": [
+            "deadpool"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": true,
+          "fromHuman": [
+            "deadpool",
+            "phoenix-cyclops",
+            "blade",
+            "doctor-doom"
+          ],
+          "humanScreenSide": "R",
+          "humanPicks": {
+            "a": [
+              "phoenix-cyclops",
+              "blade",
+              "doctor-doom"
+            ],
+            "b": [
+              "phoenix-cyclops",
+              "blade",
+              "doctor-doom"
+            ],
+            "forced": false
+          }
+        }
+      }
+    ],
+    "resolvedBy": "human"
   }
 }
