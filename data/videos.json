@@ -1,12 +1,572 @@
 [
   {
+    "id": "wkwHgyiYWaQ",
+    "channel": "highLevelReplays",
+    "intake": "highLevelReplays",
+    "title": "MARVEL Tokon ▰ NoahD (C. America/Doctor Doom) vs Solis (Ms. Marvel/Iron-Man) ▰ High Level Gameplay",
+    "publishedAt": "2026-12-12T22:00:22Z",
+    "durationSec": 722,
+    "viewCount": 11,
+    "season": 1,
+    "sides": [
+      {
+        "player": "noahd",
+        "handle": "NoahD",
+        "characters": [
+          "captain-america",
+          "doctor-doom",
+          "hulk",
+          "carnage"
+        ],
+        "provenance": {
+          "tier": "description",
+          "tiers": [
+            "title",
+            "description"
+          ],
+          "fromTitle": [
+            "captain-america",
+            "doctor-doom"
+          ],
+          "fromDescription": [
+            "captain-america",
+            "doctor-doom",
+            "hulk",
+            "carnage"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": true
+        }
+      },
+      {
+        "player": "solis",
+        "handle": "Solis",
+        "characters": [
+          "ms-marvel",
+          "iron-man",
+          "green-goblin",
+          "phoenix-cyclops"
+        ],
+        "provenance": {
+          "tier": "description",
+          "tiers": [
+            "title",
+            "description"
+          ],
+          "fromTitle": [
+            "ms-marvel",
+            "iron-man"
+          ],
+          "fromDescription": [
+            "ms-marvel",
+            "iron-man",
+            "green-goblin",
+            "phoenix-cyclops"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "9yzQGUtfU3U",
+    "channel": "replaysHub",
+    "intake": "replaysHub",
+    "title": "MARVEL TOKON ▰ TENMA (#1 Ranked P. Parker) vs PYRAGOON (#1 Ranked DeadPool) ▰ High Level Gameplay",
+    "publishedAt": "2026-12-12T22:00:01Z",
+    "durationSec": 760,
+    "viewCount": 14,
+    "season": 1,
+    "sides": [
+      {
+        "player": "tenma",
+        "handle": "Tenma",
+        "characters": [
+          "peni-parker"
+        ],
+        "provenance": {
+          "tier": "title",
+          "tiers": [
+            "title"
+          ],
+          "fromTitle": [
+            "peni-parker"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": false
+        }
+      },
+      {
+        "player": "pyragoon",
+        "handle": "PYRAGOON",
+        "characters": [
+          "deadpool"
+        ],
+        "provenance": {
+          "tier": "title",
+          "tiers": [
+            "title"
+          ],
+          "fromTitle": [
+            "deadpool"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "Jax9bdKCi9Q",
+    "channel": "highLevelReplays",
+    "intake": "highLevelReplays",
+    "title": "MARVEL Tokon ▰ Buss Lightyurr (Hulk/P. Cyclops) vs Carnitas (Carnage/Deadpool) ▰ High Level Gameplay",
+    "publishedAt": "2026-12-12T19:00:24Z",
+    "durationSec": 561,
+    "viewCount": 25,
+    "season": 1,
+    "sides": [
+      {
+        "player": "buss-lightyurr",
+        "handle": "Buss Lightyurr",
+        "characters": [
+          "hulk",
+          "phoenix-cyclops",
+          "magneto",
+          "blade"
+        ],
+        "provenance": {
+          "tier": "description",
+          "tiers": [
+            "title",
+            "description"
+          ],
+          "fromTitle": [
+            "hulk",
+            "phoenix-cyclops"
+          ],
+          "fromDescription": [
+            "hulk",
+            "phoenix-cyclops",
+            "magneto",
+            "blade"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": true
+        }
+      },
+      {
+        "player": "carnitas",
+        "handle": "Carnitas",
+        "characters": [
+          "carnage",
+          "deadpool",
+          "ghost-rider",
+          "phoenix-cyclops"
+        ],
+        "provenance": {
+          "tier": "description",
+          "tiers": [
+            "title",
+            "description"
+          ],
+          "fromTitle": [
+            "carnage",
+            "deadpool"
+          ],
+          "fromDescription": [
+            "carnage",
+            "deadpool",
+            "ghost-rider",
+            "phoenix-cyclops"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "CkW7JJbuI6k",
+    "channel": "replaysHub",
+    "intake": "replaysHub",
+    "title": "MARVEL TOKON ▰ SHIESTY (#1 Ranked Hulk) vs HOOPLAH (#3 Ranked Carnage) ▰ High Level Gameplay",
+    "publishedAt": "2026-12-12T18:00:38Z",
+    "durationSec": 616,
+    "viewCount": 66,
+    "season": 1,
+    "sides": [
+      {
+        "player": "shiesty",
+        "handle": "Shiesty",
+        "characters": [
+          "hulk"
+        ],
+        "provenance": {
+          "tier": "title",
+          "tiers": [
+            "title"
+          ],
+          "fromTitle": [
+            "hulk"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": false
+        }
+      },
+      {
+        "player": "hooplah",
+        "handle": "HOOPLAH",
+        "characters": [
+          "carnage"
+        ],
+        "provenance": {
+          "tier": "title",
+          "tiers": [
+            "title"
+          ],
+          "fromTitle": [
+            "carnage"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "Tvevt8Rh8Yc",
+    "channel": "highLevelReplays",
+    "intake": "highLevelReplays",
+    "title": "MARVEL Tokon ▰ GothamPaladin (Spider-Man/Carnage) vs Carnitas (Carnage/Deadpool)▰High Level Gameplay",
+    "publishedAt": "2026-12-12T16:00:03Z",
+    "durationSec": 669,
+    "viewCount": 83,
+    "season": 1,
+    "sides": [
+      {
+        "player": "gotham-paladin",
+        "handle": "Gotham Paladin",
+        "characters": [
+          "spider-man",
+          "carnage",
+          "phoenix-cyclops",
+          "captain-america"
+        ],
+        "provenance": {
+          "tier": "description",
+          "tiers": [
+            "title",
+            "description"
+          ],
+          "fromTitle": [
+            "spider-man",
+            "carnage"
+          ],
+          "fromDescription": [
+            "spider-man",
+            "carnage",
+            "phoenix-cyclops",
+            "captain-america"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": true
+        }
+      },
+      {
+        "player": "carnitas",
+        "handle": "Carnitas",
+        "characters": [
+          "carnage",
+          "deadpool",
+          "ghost-rider",
+          "phoenix-cyclops"
+        ],
+        "provenance": {
+          "tier": "description",
+          "tiers": [
+            "title",
+            "description"
+          ],
+          "fromTitle": [
+            "carnage",
+            "deadpool"
+          ],
+          "fromDescription": [
+            "carnage",
+            "deadpool",
+            "ghost-rider",
+            "phoenix-cyclops"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "dQNUfHzZJ-Q",
+    "channel": "replaysHub",
+    "intake": "replaysHub",
+    "title": "MARVEL TOKON ▰ BUSS (#2 Ranked Hulk) vs CARNITAS (#2 Ranked Carnage) ▰ High Level Gameplay",
+    "publishedAt": "2026-12-12T14:00:16Z",
+    "durationSec": 558,
+    "viewCount": 109,
+    "season": 1,
+    "sides": [
+      {
+        "player": "buss",
+        "handle": "BUSS",
+        "characters": [
+          "hulk"
+        ],
+        "provenance": {
+          "tier": "title",
+          "tiers": [
+            "title"
+          ],
+          "fromTitle": [
+            "hulk"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": false
+        }
+      },
+      {
+        "player": "carnitas",
+        "handle": "Carnitas",
+        "characters": [
+          "carnage"
+        ],
+        "provenance": {
+          "tier": "title",
+          "tiers": [
+            "title"
+          ],
+          "fromTitle": [
+            "carnage"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3UDNIMVGoJA",
+    "channel": "highLevelReplays",
+    "intake": "highLevelReplays",
+    "title": "MARVEL Tokon ▰ Loverofpuns (P.Cyclops/Deadpool) vs LuckyAlter (G. Rider/Magik) ▰ High Level Gameplay",
+    "publishedAt": "2026-12-12T13:00:15Z",
+    "durationSec": 678,
+    "viewCount": 165,
+    "season": 1,
+    "sides": [
+      {
+        "player": "loverofpuns",
+        "handle": "Loverofpuns",
+        "characters": [
+          "phoenix-cyclops",
+          "deadpool",
+          "wolverine",
+          "ms-marvel"
+        ],
+        "provenance": {
+          "tier": "description",
+          "tiers": [
+            "title",
+            "description"
+          ],
+          "fromTitle": [
+            "phoenix-cyclops",
+            "deadpool"
+          ],
+          "fromDescription": [
+            "phoenix-cyclops",
+            "deadpool",
+            "wolverine",
+            "ms-marvel"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": true
+        }
+      },
+      {
+        "player": "luckyalter",
+        "handle": "LuckyAlter",
+        "characters": [
+          "ghost-rider",
+          "magik",
+          "green-goblin",
+          "phoenix-cyclops"
+        ],
+        "provenance": {
+          "tier": "description",
+          "tiers": [
+            "title",
+            "description"
+          ],
+          "fromTitle": [
+            "ghost-rider",
+            "magik"
+          ],
+          "fromDescription": [
+            "ghost-rider",
+            "magik",
+            "green-goblin",
+            "phoenix-cyclops"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "99o4QN-eEoU",
+    "channel": "replaysHub",
+    "intake": "replaysHub",
+    "title": "MARVEL TOKON ▰ JUANIGOD (Peni Parker) vs FGCWALT (Iron Man) ▰ High Level Gameplay",
+    "publishedAt": "2026-12-12T10:00:05Z",
+    "durationSec": 710,
+    "viewCount": 120,
+    "season": 1,
+    "sides": [
+      {
+        "player": "juanigod",
+        "handle": "JUANIGOD",
+        "characters": [
+          "peni-parker"
+        ],
+        "provenance": {
+          "tier": "title",
+          "tiers": [
+            "title"
+          ],
+          "fromTitle": [
+            "peni-parker"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": false
+        }
+      },
+      {
+        "player": "fgcwalt",
+        "handle": "FGCWALT",
+        "characters": [
+          "iron-man"
+        ],
+        "provenance": {
+          "tier": "title",
+          "tiers": [
+            "title"
+          ],
+          "fromTitle": [
+            "iron-man"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "OVj2cKRwZHM",
+    "channel": "highLevelReplays",
+    "intake": "highLevelReplays",
+    "title": "MARVEL Tokon ▰ LuckyAlter (P. Cyclops/Magik) vs Shiesty (Hulk/Doctor Doom) ▰ High Level Gameplay",
+    "publishedAt": "2026-12-12T09:37:52Z",
+    "durationSec": 675,
+    "viewCount": 249,
+    "season": 1,
+    "sides": [
+      {
+        "player": "luckyalter",
+        "handle": "LuckyAlter",
+        "characters": [
+          "phoenix-cyclops",
+          "magik",
+          "green-goblin",
+          "captain-america"
+        ],
+        "provenance": {
+          "tier": "description",
+          "tiers": [
+            "title",
+            "description"
+          ],
+          "fromTitle": [
+            "phoenix-cyclops",
+            "magik"
+          ],
+          "fromDescription": [
+            "phoenix-cyclops",
+            "magik",
+            "green-goblin",
+            "captain-america"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": true
+        }
+      },
+      {
+        "player": "shiesty",
+        "handle": "Shiesty",
+        "characters": [
+          "hulk",
+          "doctor-doom",
+          "magneto",
+          "champion"
+        ],
+        "provenance": {
+          "tier": "description",
+          "tiers": [
+            "title",
+            "description"
+          ],
+          "fromTitle": [
+            "hulk",
+            "doctor-doom"
+          ],
+          "fromDescription": [
+            "hulk",
+            "doctor-doom",
+            "magneto",
+            "champion"
+          ],
+          "descAlign": "handle",
+          "slotOrder": "handle-first",
+          "complete": true
+        }
+      }
+    ]
+  },
+  {
     "id": "2aPrVpeV_F8",
     "channel": "replaysHub",
     "intake": "replaysHub",
     "title": "MARVEL TOKON ▰ KINGAFRICA (#1 Ranked C.America) vs PUNS (#3 Ranked P.Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-12-11T22:00:17Z",
     "durationSec": 775,
-    "viewCount": 55,
+    "viewCount": 295,
     "season": 1,
     "sides": [
       {
@@ -56,7 +616,7 @@
     "title": "MARVEL Tokon ▰ Dizzy dot (Danger/Deadpool) vs Kabi (P. Cyclops/Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-12-11T22:00:15Z",
     "durationSec": 577,
-    "viewCount": 66,
+    "viewCount": 646,
     "season": 1,
     "sides": [
       {
@@ -128,7 +688,7 @@
     "title": "MARVEL Tokon ▰ Advanced (Iron-Man/Loki) vs LYRAGOON (Deadpool/Blade) ▰ High Level Gameplay",
     "publishedAt": "2026-12-11T19:00:00Z",
     "durationSec": 781,
-    "viewCount": 107,
+    "viewCount": 367,
     "season": 1,
     "sides": [
       {
@@ -200,7 +760,7 @@
     "title": "MARVEL TOKON ▰ UN0KOA (#1 Ranked Loki) vs CARNITAS (#3 Ranked Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-12-11T18:00:07Z",
     "durationSec": 440,
-    "viewCount": 83,
+    "viewCount": 140,
     "season": 1,
     "sides": [
       {
@@ -250,7 +810,7 @@
     "title": "MARVEL Tokon ▰ Carnitas (Carnage/Deadpool) vs Un0Koa (Loki/Blade) ▰ High Level Gameplay",
     "publishedAt": "2026-12-11T16:00:02Z",
     "durationSec": 442,
-    "viewCount": 87,
+    "viewCount": 193,
     "season": 1,
     "sides": [
       {
@@ -322,7 +882,7 @@
     "title": "MARVEL TOKON ▰ NEOSOUL (Phoenix Cyclops) vs ASPIRATION (Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-12-11T14:00:21Z",
     "durationSec": 822,
-    "viewCount": 112,
+    "viewCount": 161,
     "season": 1,
     "sides": [
       {
@@ -388,7 +948,7 @@
     "title": "MARVEL Tokon ▰ HTokon (M. Marvel/Doctor Doom) vs OverDoze (Iron-Man/Star-Lord) ▰ High Level Gameplay",
     "publishedAt": "2026-12-11T13:00:28Z",
     "durationSec": 670,
-    "viewCount": 241,
+    "viewCount": 337,
     "season": 1,
     "sides": [
       {
@@ -459,7 +1019,7 @@
     "title": "MARVEL Tokon ▰ Shiesty (Hulk/D. Doom) vs Neosoul (Phoenix Cyclops/Wolverine) ▰ High Level Gameplay",
     "publishedAt": "2026-12-11T10:19:48Z",
     "durationSec": 583,
-    "viewCount": 228,
+    "viewCount": 442,
     "season": 1,
     "sides": [
       {
@@ -531,7 +1091,7 @@
     "title": "MARVEL TOKON ▰ SHIESTY (#1 Ranked Hulk) vs ADVANCED (#2 Ranked Iron Man) ▰ High Level Gameplay",
     "publishedAt": "2026-12-11T10:00:20Z",
     "durationSec": 657,
-    "viewCount": 138,
+    "viewCount": 180,
     "season": 1,
     "sides": [
       {
@@ -581,7 +1141,7 @@
     "title": "MARVEL TOKON ▰ SLASH (DeadPool/Carnage) vs DANIEL (Captain America/Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-12-10T22:00:37Z",
     "durationSec": 942,
-    "viewCount": 269,
+    "viewCount": 300,
     "season": 1,
     "sides": [
       {
@@ -649,7 +1209,7 @@
     "title": "MARVEL Tokon ▰ Koa (B. Panther/P. Parker) vs LYRAGOON (Deadpool/P. Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-12-10T22:00:27Z",
     "durationSec": 793,
-    "viewCount": 284,
+    "viewCount": 336,
     "season": 1,
     "sides": [
       {
@@ -721,7 +1281,7 @@
     "title": "MARVEL Tokon ▰ Ghost Of Evo (Storm/Blade) vs Maigo (Peni Parker/Loki) ▰ High Level Gameplay",
     "publishedAt": "2026-12-10T19:00:36Z",
     "durationSec": 643,
-    "viewCount": 248,
+    "viewCount": 323,
     "season": 1,
     "sides": [
       {
@@ -793,7 +1353,7 @@
     "title": "MARVEL TOKON ▰ FCHAMP (#1 Ranked B. Panther) vs SHIESTY (#1 Ranked Hulk) ▰ High Level Gameplay",
     "publishedAt": "2026-12-10T18:00:15Z",
     "durationSec": 724,
-    "viewCount": 152,
+    "viewCount": 161,
     "season": 1,
     "sides": [
       {
@@ -853,7 +1413,7 @@
     "title": "MARVEL Tokon ▰ NoahD (C. America/D. Doom) vs Neosoul (P. Cyclops/Star-Lord) ▰ High Level Gameplay",
     "publishedAt": "2026-12-10T16:00:03Z",
     "durationSec": 799,
-    "viewCount": 550,
+    "viewCount": 794,
     "season": 1,
     "sides": [
       {
@@ -925,7 +1485,7 @@
     "title": "TOKON ▰ KILROY (Phoenix Cyclops) vs (Champion) MAJIN BURNO 👊[MARVEL TŌKON: Fighting Souls]",
     "publishedAt": "2026-12-10T15:35:17Z",
     "durationSec": 383,
-    "viewCount": 274,
+    "viewCount": 320,
     "season": 1,
     "sides": [
       {
@@ -973,7 +1533,7 @@
     "title": "MARVEL TOKON ▰ PUNS (#2 Ranked Star-Lord) vs VONDOOM (#3 Ranked Wolverine) ▰ High Level Gameplay",
     "publishedAt": "2026-12-10T14:29:08Z",
     "durationSec": 768,
-    "viewCount": 168,
+    "viewCount": 193,
     "season": 1,
     "sides": [
       {
@@ -1023,7 +1583,7 @@
     "title": "MARVEL Tokon ▰ Yosep (P. Parker/Spider-Man) vs Elliagah (C. America/Iron-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-12-10T13:00:29Z",
     "durationSec": 807,
-    "viewCount": 576,
+    "viewCount": 788,
     "season": 1,
     "sides": [
       {
@@ -1095,7 +1655,7 @@
     "title": "MARVEL Tokon ▰ Eelek (Danger/Storm) vs Zentich (Black Panther/Star-Lord) ▰ High Level Gameplay",
     "publishedAt": "2026-12-10T10:13:53Z",
     "durationSec": 589,
-    "viewCount": 433,
+    "viewCount": 626,
     "season": 1,
     "sides": [
       {
@@ -1167,7 +1727,7 @@
     "title": "MARVEL TOKON ▰ DRAGON (#1 Ranked Iron Man) vs INZEM (Magik/Green Goblin) ▰ High Level Gameplay",
     "publishedAt": "2026-12-10T10:12:06Z",
     "durationSec": 794,
-    "viewCount": 165,
+    "viewCount": 190,
     "season": 1,
     "sides": [
       {
@@ -1234,7 +1794,7 @@
     "title": "MARVEL Tokon ▰ MasterofReaper (G.Rider/Blade) vs GothamPaladin (Spider-Man/Carnage)▰ High Level play",
     "publishedAt": "2026-12-09T22:00:15Z",
     "durationSec": 747,
-    "viewCount": 460,
+    "viewCount": 488,
     "season": 1,
     "sides": [
       {
@@ -1306,7 +1866,7 @@
     "title": "MARVEL TOKON ▰ Mr. Cool GUY (Phoenix Cyclops) vs GHOSTOFEVO (#1 Ranked Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-12-09T22:00:07Z",
     "durationSec": 710,
-    "viewCount": 179,
+    "viewCount": 189,
     "season": 1,
     "sides": [
       {
@@ -1356,7 +1916,7 @@
     "title": "MARVEL Tokon ▰ Ghost Of Evo (Storm/Blade) vs Mr Cool Guy (P. Cyclops/Loki) ▰ High Level Gameplay",
     "publishedAt": "2026-12-09T19:00:36Z",
     "durationSec": 738,
-    "viewCount": 351,
+    "viewCount": 368,
     "season": 1,
     "sides": [
       {
@@ -1428,7 +1988,7 @@
     "title": "MARVEL TOKON ▰ QUEENKOA (#2 Ranked B. Panther) vs NEOSOUL (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-12-09T18:00:13Z",
     "durationSec": 829,
-    "viewCount": 144,
+    "viewCount": 151,
     "season": 1,
     "sides": [
       {
@@ -1498,7 +2058,7 @@
     "title": "MARVEL Tokon ▰ Advanced (Iron-Man/Loki) vs Shiesty (Hulk/Doctor Doom) ▰ High Level Gameplay",
     "publishedAt": "2026-12-09T16:00:33Z",
     "durationSec": 662,
-    "viewCount": 554,
+    "viewCount": 583,
     "season": 1,
     "sides": [
       {
@@ -1570,7 +2130,7 @@
     "title": "MARVEL TOKON ▰ GROPIS (#1 Ranked Carnage) vs SUIRUUYDAN (#1 Ranked Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-12-09T14:00:01Z",
     "durationSec": 1168,
-    "viewCount": 288,
+    "viewCount": 305,
     "season": 1,
     "sides": [
       {
@@ -1620,7 +2180,7 @@
     "title": "MARVEL Tokon ▰ Koa (B. Panther/P. Parker) vs Neosoul (P. Cyclops/Star-Lord) ▰ High Level Gameplay",
     "publishedAt": "2026-12-09T13:00:05Z",
     "durationSec": 833,
-    "viewCount": 255,
+    "viewCount": 349,
     "season": 1,
     "sides": [
       {
@@ -1692,7 +2252,7 @@
     "title": "MARVEL TOKON ▰ SHIESTY (#1 Ranked Hulk) vs LYRAGOON (#1 Ranked DeadPool) ▰ High Level Gameplay",
     "publishedAt": "2026-12-09T10:04:13Z",
     "durationSec": 765,
-    "viewCount": 142,
+    "viewCount": 148,
     "season": 1,
     "sides": [
       {
@@ -1760,7 +2320,7 @@
     "title": "MARVEL Tokon ▰ LYRAGOON (Deadpool/P.Cyclops) vs Neosoul (P. Cyclops/Star-Lord) ▰ High Level Gameplay",
     "publishedAt": "2026-12-09T10:00:25Z",
     "durationSec": 596,
-    "viewCount": 388,
+    "viewCount": 411,
     "season": 1,
     "sides": [
       {
@@ -1832,7 +2392,7 @@
     "title": "MARVEL TOKON ▰ SHIESTY (#1 Ranked Hulk) vs ACNOLOGIA (#4 Ranked Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-12-09T06:00:27Z",
     "durationSec": 885,
-    "viewCount": 174,
+    "viewCount": 186,
     "season": 1,
     "sides": [
       {
@@ -1898,7 +2458,7 @@
     "title": "MARVEL TOKON ▰ TA GIO (#1 Ranked Magneto) vs JENESIS (Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-12-09T02:00:23Z",
     "durationSec": 813,
-    "viewCount": 268,
+    "viewCount": 284,
     "season": 1,
     "sides": [
       {
@@ -1948,7 +2508,7 @@
     "title": "MARVEL Tokon ▰ Koa (B. Panther/Magik) vs Buss Lightyurr (Hulk/Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-12-08T22:30:16Z",
     "durationSec": 871,
-    "viewCount": 480,
+    "viewCount": 506,
     "season": 1,
     "sides": [
       {
@@ -2020,7 +2580,7 @@
     "title": "MARVEL TOKON ▰ CLOVER (#2 Ranked Captain America) vs VSTAR (Iron Man) ▰ High Level Gameplay",
     "publishedAt": "2026-12-08T22:00:01Z",
     "durationSec": 857,
-    "viewCount": 304,
+    "viewCount": 319,
     "season": 1,
     "sides": [
       {
@@ -2084,7 +2644,7 @@
     "title": "TOKON ▰ SUCK FONY  (Phoenix Cyclops) vs (Champion) MAJIN BURNO 👊[MARVEL TŌKON: Fighting Souls]",
     "publishedAt": "2026-12-08T20:55:12Z",
     "durationSec": 625,
-    "viewCount": 244,
+    "viewCount": 256,
     "season": 1,
     "sides": [
       {
@@ -2132,7 +2692,7 @@
     "title": "MARVEL Tokon ▰ Kabi (P. Cyclops/Spider-Man) vs Neosoul (P. Cyclops/Star-Lord) ▰ High Level Gameplay",
     "publishedAt": "2026-12-08T19:30:03Z",
     "durationSec": 777,
-    "viewCount": 284,
+    "viewCount": 293,
     "season": 1,
     "sides": [
       {
@@ -2204,7 +2764,7 @@
     "title": "MARVEL TOKON ▰ PHON (Phoenix Cyclops) vs MAIGO (Peni Parker) ▰ High Level Gameplay",
     "publishedAt": "2026-12-08T18:45:24Z",
     "durationSec": 752,
-    "viewCount": 211,
+    "viewCount": 218,
     "season": 1,
     "sides": [
       {
@@ -2272,7 +2832,7 @@
     "title": "MARVEL Tokon ▰ GaleFWQ (Ghost Rider/Spider-Man) vs LYRAGOON (Deadpool/Blade) ▰ High Level Gameplay",
     "publishedAt": "2026-12-08T16:30:35Z",
     "durationSec": 619,
-    "viewCount": 399,
+    "viewCount": 402,
     "season": 1,
     "sides": [
       {
@@ -2344,7 +2904,7 @@
     "title": "MARVEL TOKON ▰ HOOPLAH (#3 Ranked Carnage) vs PINGUS (Wolverine) ▰ High Level Gameplay",
     "publishedAt": "2026-12-08T14:00:29Z",
     "durationSec": 633,
-    "viewCount": 194,
+    "viewCount": 200,
     "season": 1,
     "sides": [
       {
@@ -2410,7 +2970,7 @@
     "title": "MARVEL Tokon ▰ Elliagah (C. America/Iron-Man) vs Kabi (P. Cyclops/Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-12-08T13:30:12Z",
     "durationSec": 713,
-    "viewCount": 2745,
+    "viewCount": 2772,
     "season": 1,
     "sides": [
       {
@@ -2482,7 +3042,7 @@
     "title": "MARVEL Tokon ▰ Carnitas (Carnage/Deadpool) vs Naire (Spider-Man/Peni Parker) ▰ High Level Gameplay",
     "publishedAt": "2026-12-08T10:32:19Z",
     "durationSec": 645,
-    "viewCount": 1081,
+    "viewCount": 1085,
     "season": 1,
     "sides": [
       {
@@ -2554,7 +3114,7 @@
     "title": "MARVEL TOKON ▰ FCHAMPRYAN (#1 Ranked B.Panther) vs DRAGON (#1 Ranked Iron Man) ▰ High Level Gameplay",
     "publishedAt": "2026-12-08T10:00:01Z",
     "durationSec": 847,
-    "viewCount": 199,
+    "viewCount": 203,
     "season": 1,
     "sides": [
       {
@@ -2618,7 +3178,7 @@
     "title": "MARVEL TOKON ▰ MKEEZY (#2 Ranked Loki) vs HTOKON (#3 Ranked Hulk) ▰ High Level Gameplay",
     "publishedAt": "2026-12-08T06:00:36Z",
     "durationSec": 897,
-    "viewCount": 153,
+    "viewCount": 160,
     "season": 1,
     "sides": [
       {
@@ -2684,7 +3244,7 @@
     "title": "MARVEL TOKON ▰ Mr. Cool GUY (Phoenix Cyclops) vs JUANIGOD (Peni Parker) ▰ High Level Gameplay",
     "publishedAt": "2026-12-08T02:00:13Z",
     "durationSec": 865,
-    "viewCount": 222,
+    "viewCount": 233,
     "season": 1,
     "sides": [
       {
@@ -2752,7 +3312,7 @@
     "title": "MARVEL TOKON ▰ SHINKU (#1 Ranked Wolverine) vs PUNS (#3 Ranked DeadPool) ▰ High Level Gameplay",
     "publishedAt": "2026-12-07T22:09:17Z",
     "durationSec": 990,
-    "viewCount": 353,
+    "viewCount": 359,
     "season": 1,
     "sides": [
       {
@@ -2802,7 +3362,7 @@
     "title": "MARVEL Tokon ▰ Maggie (Black Panther/Storm) vs Carnitas (Carnage/Deadpool) ▰ High Level Gameplay",
     "publishedAt": "2026-12-07T22:00:19Z",
     "durationSec": 453,
-    "viewCount": 225,
+    "viewCount": 227,
     "season": 1,
     "sides": [
       {
@@ -2874,7 +3434,7 @@
     "title": "MARVEL Tokon ▰ Koa (Black Panther/Magik) vs Masoma (Magik/Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-12-07T19:00:26Z",
     "durationSec": 739,
-    "viewCount": 399,
+    "viewCount": 406,
     "season": 1,
     "sides": [
       {
@@ -2946,7 +3506,7 @@
     "title": "MARVEL TOKON ▰ KABI (#2 Ranked P. Cyclops) vs ELIAGAH (Captain America) ▰ High Level Gameplay",
     "publishedAt": "2026-12-07T18:00:31Z",
     "durationSec": 709,
-    "viewCount": 253,
+    "viewCount": 264,
     "season": 1,
     "sides": [
       {
@@ -3018,7 +3578,7 @@
     "title": "MARVEL Tokon ▰ Tenma (P. Parker/Phoenix Cyclops) vs LYRAGOON (Deadpool/Blade) ▰ High Level Gameplay",
     "publishedAt": "2026-12-07T16:00:07Z",
     "durationSec": 841,
-    "viewCount": 396,
+    "viewCount": 397,
     "season": 1,
     "sides": [
       {
@@ -3090,7 +3650,7 @@
     "title": "MARVEL TOKON ▰ SHIESTY (#1 Ranked Hulk) vs VARIOUS (#5 Ranked Spider Man) ▰ High Level Gameplay",
     "publishedAt": "2026-12-07T14:00:06Z",
     "durationSec": 643,
-    "viewCount": 181,
+    "viewCount": 183,
     "season": 1,
     "sides": [
       {
@@ -3154,7 +3714,7 @@
     "title": "MARVEL Tokon ▰ KaiserD (Magik/Spider-Man) vs Tenma (P. Parker/Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-12-07T13:00:25Z",
     "durationSec": 824,
-    "viewCount": 465,
+    "viewCount": 475,
     "season": 1,
     "sides": [
       {
@@ -3226,7 +3786,7 @@
     "title": "MARVEL TOKON ▰ NOAHD (Captain America/Hulk) vs VEX (DeadPool/Magneto) ▰ High Level Gameplay",
     "publishedAt": "2026-12-07T10:08:40Z",
     "durationSec": 619,
-    "viewCount": 218,
+    "viewCount": 223,
     "season": 1,
     "sides": [
       {
@@ -3292,7 +3852,7 @@
     "title": "MARVEL Tokon ▰ Shiesty (Hulk/Doctor Doom) vs Mkeezy (Loki/Magneto) ▰ High Level Gameplay",
     "publishedAt": "2026-12-07T09:38:23Z",
     "durationSec": 934,
-    "viewCount": 646,
+    "viewCount": 651,
     "season": 1,
     "sides": [
       {
@@ -3364,7 +3924,7 @@
     "title": "MARVEL TOKON ▰ MAGGIEE (Phoenix Cyclops) vs NOSCOPEDCHICKEN (Danger) ▰ High Level Gameplay",
     "publishedAt": "2026-12-07T06:00:25Z",
     "durationSec": 595,
-    "viewCount": 298,
+    "viewCount": 435,
     "season": 1,
     "sides": [
       {
@@ -3414,7 +3974,7 @@
     "title": "MARVEL TOKON ▰ LYRAGOON (#1 Ranked DeadPool) vs JUANIGOD (Peni Parker) ▰ High Level Gameplay",
     "publishedAt": "2026-12-07T02:00:38Z",
     "durationSec": 754,
-    "viewCount": 201,
+    "viewCount": 214,
     "season": 1,
     "sides": [
       {
@@ -3482,7 +4042,7 @@
     "title": "MARVEL Tokon ▰ HTokon (Hulk/Doctor Doom) vs Mkeezy (Loki/Magneto) ▰ High Level Gameplay",
     "publishedAt": "2026-12-06T22:00:29Z",
     "durationSec": 905,
-    "viewCount": 494,
+    "viewCount": 517,
     "season": 1,
     "sides": [
       {
@@ -3554,7 +4114,7 @@
     "title": "MARVEL TOKON ▰ DRAGON (#1 Ranked Iron Man) vs INZEM (Magik/Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-12-06T22:00:28Z",
     "durationSec": 827,
-    "viewCount": 252,
+    "viewCount": 256,
     "season": 1,
     "sides": [
       {
@@ -3606,7 +4166,7 @@
     "title": "MARVEL Tokon ▰ Ghost Of Evo (Storm/B.Panther) vs LYRAGOON (Deadpool/P.Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-12-06T19:00:02Z",
     "durationSec": 566,
-    "viewCount": 1166,
+    "viewCount": 1173,
     "season": 1,
     "sides": [
       {
@@ -3678,7 +4238,7 @@
     "title": "MARVEL TOKON ▰ Mr. Cool GUY (Phoenix Cyclops) vs BOIJONAS (Champion) ▰ High Level Gameplay",
     "publishedAt": "2026-12-06T18:00:06Z",
     "durationSec": 684,
-    "viewCount": 289,
+    "viewCount": 294,
     "season": 1,
     "sides": [
       {
@@ -3740,7 +4300,7 @@
     "title": "MARVEL Tokon ▰ Inzem (Magik/Storm) vs NoahD (Captain America/Doctor Doom) ▰ High Level Gameplay",
     "publishedAt": "2026-12-06T16:00:23Z",
     "durationSec": 727,
-    "viewCount": 603,
+    "viewCount": 616,
     "season": 1,
     "sides": [
       {
@@ -3812,7 +4372,7 @@
     "title": "MARVEL TOKON ▰ KINGAFRICA (#1 Ranked C. America) vs MASOMA (#2 Ranked Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-12-06T14:00:08Z",
     "durationSec": 975,
-    "viewCount": 278,
+    "viewCount": 293,
     "season": 1,
     "sides": [
       {
@@ -3882,7 +4442,7 @@
     "title": "MARVEL Tokon ▰ F. Champ (B. Panther/Green Goblin) vs Dragon (Iron-Man/Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-12-06T13:00:12Z",
     "durationSec": 853,
-    "viewCount": 1812,
+    "viewCount": 1825,
     "season": 1,
     "sides": [
       {
@@ -3954,7 +4514,7 @@
     "title": "MARVEL TOKON ▰ KABI (#2 Ranked P. Cyclops) vs NEOSOUL (#5 Ranked P.Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-12-06T10:23:01Z",
     "durationSec": 937,
-    "viewCount": 192,
+    "viewCount": 198,
     "season": 1,
     "sides": [
       {
@@ -4004,7 +4564,7 @@
     "title": "MARVEL Tokon ▰ Kabi (P. Cyclops/Spider-Man) vs Neosoul (P. Cyclops/Star-Lord) ▰ High Level Gameplay",
     "publishedAt": "2026-12-06T09:58:26Z",
     "durationSec": 942,
-    "viewCount": 797,
+    "viewCount": 809,
     "season": 1,
     "sides": [
       {
@@ -4076,7 +4636,7 @@
     "title": "MARVEL TOKON ▰ GHOSTOFEVO (#1 Ranked Storm) vs MAIGO (Peni Parker) ▰ High Level Gameplay",
     "publishedAt": "2026-12-06T06:00:13Z",
     "durationSec": 741,
-    "viewCount": 156,
+    "viewCount": 175,
     "season": 1,
     "sides": [
       {
@@ -4138,7 +4698,7 @@
     "title": "MARVEL TOKON ▰ Mr. Cool GUY (Phoenix Cyclops) vs CORNAGE (Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-12-06T02:00:20Z",
     "durationSec": 645,
-    "viewCount": 285,
+    "viewCount": 292,
     "season": 1,
     "sides": [
       {
@@ -4200,7 +4760,7 @@
     "title": "MARVEL Tokon ▰ Ghost Of Evo (Storm/B. Panther) vs EL MAZA (Blade/Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-12-05T22:00:16Z",
     "durationSec": 649,
-    "viewCount": 1129,
+    "viewCount": 1147,
     "season": 1,
     "sides": [
       {
@@ -4272,7 +4832,7 @@
     "title": "MARVEL TOKON ▰ DRAGON (#1 Ranked Iron Man) vs DRAGONVONDOOM (Wolverine) ▰ High Level Gameplay",
     "publishedAt": "2026-12-05T22:00:12Z",
     "durationSec": 889,
-    "viewCount": 284,
+    "viewCount": 288,
     "season": 1,
     "sides": [
       {
@@ -4322,7 +4882,7 @@
     "title": "MARVEL Tokon ▰ NoahD (C. America/D. Doom) vs LYRAGOON (Deadpool/P. Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-12-05T19:00:00Z",
     "durationSec": 690,
-    "viewCount": 1610,
+    "viewCount": 1619,
     "season": 1,
     "sides": [
       {
@@ -4394,7 +4954,7 @@
     "title": "MARVEL TOKON ▰ ZANDO (#3 Ranked P. Cyclops) vs ACNOLOGIA (#4 Ranked Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-12-05T18:00:07Z",
     "durationSec": 833,
-    "viewCount": 193,
+    "viewCount": 203,
     "season": 1,
     "sides": [
       {
@@ -4466,7 +5026,7 @@
     "title": "MARVEL Tokon ▰ Koa (Black Panther/Peni Parker) vs Advanced (Iron-Man/Loki) ▰ High Level Gameplay",
     "publishedAt": "2026-12-05T16:00:19Z",
     "durationSec": 782,
-    "viewCount": 372,
+    "viewCount": 378,
     "season": 1,
     "sides": [
       {
@@ -4538,7 +5098,7 @@
     "title": "MARVEL TOKON ▰ KINGAFRICA (#1 Ranked Captain America) vs PUNS (P. Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-12-05T14:00:24Z",
     "durationSec": 751,
-    "viewCount": 271,
+    "viewCount": 274,
     "season": 1,
     "sides": [
       {
@@ -4588,7 +5148,7 @@
     "title": "MARVEL Tokon ▰ Maigo (Peni Parker/Loki) vs Kabi (Phoenix Cyclops/Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-12-05T13:00:10Z",
     "durationSec": 833,
-    "viewCount": 738,
+    "viewCount": 746,
     "season": 1,
     "sides": [
       {
@@ -4660,7 +5220,7 @@
     "title": "MARVEL TOKON ▰ KABI (#2 Ranked P. Cyclops) vs NAIRE (#4 Ranked Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-12-05T10:00:26Z",
     "durationSec": 593,
-    "viewCount": 209,
+    "viewCount": 211,
     "season": 1,
     "sides": [
       {
@@ -4724,7 +5284,7 @@
     "title": "MARVEL Tokon ▰ Dragon (Iron-Man/Storm) vs NoahD (Captain America/Doctor Doom) ▰ High Level Gameplay",
     "publishedAt": "2026-12-05T09:50:18Z",
     "durationSec": 830,
-    "viewCount": 892,
+    "viewCount": 894,
     "season": 1,
     "sides": [
       {
@@ -4796,7 +5356,7 @@
     "title": "MARVEL TOKON ▰ KOA (#1 Ranked B. Panther) vs MKEEZY (#2 Ranked Loki) ▰ High Level Gameplay",
     "publishedAt": "2026-12-05T06:00:13Z",
     "durationSec": 861,
-    "viewCount": 317,
+    "viewCount": 322,
     "season": 1,
     "sides": [
       {
@@ -4930,7 +5490,7 @@
     "title": "MARVEL TOKON ▰ SHIESTY (#1 Ranked Hulk) vs CHINO (Captain America) ▰ High Level Gameplay",
     "publishedAt": "2026-12-04T22:00:25Z",
     "durationSec": 1160,
-    "viewCount": 234,
+    "viewCount": 238,
     "season": 1,
     "sides": [
       {
@@ -4996,7 +5556,7 @@
     "title": "MARVEL Tokon ▰ Loverofpuns (P. Cyclops/Deadpool) vs Shiesty (Hulk/Doctor Doom) ▰ High Level Gameplay",
     "publishedAt": "2026-12-04T22:00:01Z",
     "durationSec": 749,
-    "viewCount": 3922,
+    "viewCount": 3925,
     "season": 1,
     "sides": [
       {
@@ -5068,7 +5628,7 @@
     "title": "MARVEL Tokon ▰ Mr Cool Guy (P. Cyclops/Loki) vs JUANIGOD (P. Parker/Deadpool) ▰ High Level Gameplay",
     "publishedAt": "2026-12-04T19:00:02Z",
     "durationSec": 740,
-    "viewCount": 311,
+    "viewCount": 314,
     "season": 1,
     "sides": [
       {
@@ -5140,7 +5700,7 @@
     "title": "MARVEL TOKON ▰ JONNIE (Phoenix Cyclops) vs KINGAFRICA (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-12-04T18:00:22Z",
     "durationSec": 759,
-    "viewCount": 235,
+    "viewCount": 238,
     "season": 1,
     "sides": [
       {
@@ -5190,7 +5750,7 @@
     "title": "MARVEL Tokon ▰ Gish (Blade/Storm) vs Mkeezy (Loki/Magneto) ▰ High Level Gameplay",
     "publishedAt": "2026-12-04T16:00:12Z",
     "durationSec": 779,
-    "viewCount": 1409,
+    "viewCount": 1410,
     "season": 1,
     "sides": [
       {
@@ -5384,7 +5944,7 @@
     "title": "MARVEL TOKON ▰ HOOKGANG (#1 Ranked P. Cyclops) vs ACE (Loki/P. Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-12-04T10:14:56Z",
     "durationSec": 703,
-    "viewCount": 314,
+    "viewCount": 375,
     "season": 1,
     "sides": [
       {
@@ -5454,7 +6014,7 @@
     "title": "MARVEL Tokon ▰ LYRAGOON (Deadpool/P. Cyclops) vs JUANIGOD (P. Parker/Deadpool) ▰ High Level Gameplay",
     "publishedAt": "2026-12-04T09:43:17Z",
     "durationSec": 740,
-    "viewCount": 1360,
+    "viewCount": 1362,
     "season": 1,
     "sides": [
       {
@@ -5526,7 +6086,7 @@
     "title": "MARVEL TOKON ▰ FCHAMPRYAN (Black Panther) vs LOVEROFPUNS (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-12-04T06:00:28Z",
     "durationSec": 812,
-    "viewCount": 251,
+    "viewCount": 269,
     "season": 1,
     "sides": [
       {
@@ -5586,7 +6146,7 @@
     "title": "MARVEL TOKON ▰ OPAL (#1 Ranked Magik) vs GROPIS (#1 Ranked Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-12-04T02:00:13Z",
     "durationSec": 653,
-    "viewCount": 227,
+    "viewCount": 231,
     "season": 1,
     "sides": [
       {
@@ -5656,7 +6216,7 @@
     "title": "MARVEL Tokon ▰ Opal (Magik/Storm) vs Gropis (Carnage/Green Goblin) ▰ High Level Gameplay",
     "publishedAt": "2026-12-03T22:30:29Z",
     "durationSec": 663,
-    "viewCount": 775,
+    "viewCount": 783,
     "season": 1,
     "sides": [
       {
@@ -5728,7 +6288,7 @@
     "title": "MARVEL TOKON ▰ SHINKU (#1 Ranked Wolverine) vs DRAGON (#1 Ranked Iron Man) ▰ High Level Gameplay",
     "publishedAt": "2026-12-03T22:07:00Z",
     "durationSec": 617,
-    "viewCount": 354,
+    "viewCount": 359,
     "season": 1,
     "sides": [
       {
@@ -5778,7 +6338,7 @@
     "title": "MARVEL Tokon ▰ F.Champ (B.Panther/G.Goblin) vs Loverofpuns (P.Cyclops/Deadpool)▰ High Level Gameplay",
     "publishedAt": "2026-12-03T19:30:33Z",
     "durationSec": 634,
-    "viewCount": 594,
+    "viewCount": 595,
     "season": 1,
     "sides": [
       {
@@ -5912,7 +6472,7 @@
     "title": "MARVEL Tokon ▰ Inzem (Magik/Storm) vs Dragon (Iron-Man/Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-12-03T16:30:30Z",
     "durationSec": 763,
-    "viewCount": 530,
+    "viewCount": 531,
     "season": 1,
     "sides": [
       {
@@ -5984,7 +6544,7 @@
     "title": "TOKON ▰ TWISTED (Phoenix Cyclops) vs (Phoenix Cyclops) GOIDS 👊[MARVEL TŌKON: Fighting Souls]",
     "publishedAt": "2026-12-03T16:01:29Z",
     "durationSec": 482,
-    "viewCount": 143,
+    "viewCount": 144,
     "season": 1,
     "sides": [
       {
@@ -6032,7 +6592,7 @@
     "title": "MARVEL TOKON ▰ HOOKGANG (#1 Ranked P. Cyclops) vs ACNOLOGIA (#4 Ranked Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-12-03T14:00:08Z",
     "durationSec": 560,
-    "viewCount": 221,
+    "viewCount": 223,
     "season": 1,
     "sides": [
       {
@@ -6082,7 +6642,7 @@
     "title": "MARVEL Tokon ▰ Shiesty (Hulk/D. Doom) vs Tiempo Gris (Phoenix Cyclops/Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-12-03T13:30:18Z",
     "durationSec": 822,
-    "viewCount": 1236,
+    "viewCount": 1239,
     "season": 1,
     "sides": [
       {
@@ -6154,7 +6714,7 @@
     "title": "MARVEL Tokon ▰ Ghost Of Evo (Storm/B. Panther) vs LYRAGOON (P. Cyclops/Blade) ▰ High Level Gameplay",
     "publishedAt": "2026-12-03T10:28:29Z",
     "durationSec": 553,
-    "viewCount": 651,
+    "viewCount": 656,
     "season": 1,
     "sides": [
       {
@@ -6226,7 +6786,7 @@
     "title": "MARVEL TOKON ▰ KABI (#2 Ranked P. Cyclops) vs NEOSOUL (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-12-03T10:00:07Z",
     "durationSec": 812,
-    "viewCount": 278,
+    "viewCount": 279,
     "season": 1,
     "sides": [
       {
@@ -6324,7 +6884,7 @@
     "title": "MARVEL TOKON ▰ BOIJONAS (#4 Ranked Champion) vs MAGGIEE (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-12-03T06:00:25Z",
     "durationSec": 504,
-    "viewCount": 376,
+    "viewCount": 381,
     "season": 1,
     "sides": [
       {
@@ -6386,7 +6946,7 @@
     "title": "MARVEL TOKON ▰ MKEEZY (#2 Ranked Loki) vs PUNS (#4 Ranked P. Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-12-03T02:00:08Z",
     "durationSec": 974,
-    "viewCount": 250,
+    "viewCount": 251,
     "season": 1,
     "sides": [
       {
@@ -6456,7 +7016,7 @@
     "title": "MARVEL Tokon ▰ Mkeezy (Loki/Magneto) vs Loverofpuns (Phoenix Cyclops/Deadpool) ▰ High Level Gameplay",
     "publishedAt": "2026-12-02T22:30:03Z",
     "durationSec": 785,
-    "viewCount": 2139,
+    "viewCount": 2144,
     "season": 1,
     "sides": [
       {
@@ -6578,7 +7138,7 @@
     "title": "MARVEL Tokon ▰ Naire (Spider-Man/P. Parker) vs Lucky (Star-Lord/Green Goblin) ▰ High Level Gameplay",
     "publishedAt": "2026-12-02T18:30:04Z",
     "durationSec": 874,
-    "viewCount": 491,
+    "viewCount": 498,
     "season": 1,
     "sides": [
       {
@@ -6760,7 +7320,7 @@
     "title": "MARVEL Tokon ▰ Yosep (P. Parker/Loki) vs Elliagah (Captain America/Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-12-02T16:30:08Z",
     "durationSec": 597,
-    "viewCount": 304,
+    "viewCount": 308,
     "season": 1,
     "sides": [
       {
@@ -6832,7 +7392,7 @@
     "title": "MARVEL TOKON ▰ YUSEPE (#1 Ranked Peni Parker) vs ELLIAGAH (Captain America) ▰ High Level Gameplay",
     "publishedAt": "2026-12-02T14:00:33Z",
     "durationSec": 592,
-    "viewCount": 224,
+    "viewCount": 227,
     "season": 1,
     "sides": [
       {
@@ -6882,7 +7442,7 @@
     "title": "MARVEL Tokon ▰ Carnitas (Carnage/Deadpool) vs Neosoul (P. Cyclops/Wolverine) ▰ High Level Gameplay",
     "publishedAt": "2026-12-02T13:30:34Z",
     "durationSec": 835,
-    "viewCount": 1494,
+    "viewCount": 1497,
     "season": 1,
     "sides": [
       {
@@ -6954,7 +7514,7 @@
     "title": "MARVEL Tokon ▰ Tiempo Gris (P. Cyclops/Storm) vs Shiesty (Hulk/Doctor Doom) ▰ High Level Gameplay",
     "publishedAt": "2026-12-02T10:39:03Z",
     "durationSec": 843,
-    "viewCount": 794,
+    "viewCount": 798,
     "season": 1,
     "sides": [
       {
@@ -7026,7 +7586,7 @@
     "title": "MARVEL TOKON ▰ DRAGON (#1 Ranked Iron Man) vs INZEM (Magik/Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-12-02T10:05:28Z",
     "durationSec": 951,
-    "viewCount": 216,
+    "viewCount": 218,
     "season": 1,
     "sides": [
       {
@@ -7117,7 +7677,7 @@
     "title": "MARVEL TOKON ▰ TA GIO (#1 Ranked Magneto) vs EELEK (#1 Ranked Danger) ▰ High Level Gameplay",
     "publishedAt": "2026-12-02T06:00:13Z",
     "durationSec": 1008,
-    "viewCount": 257,
+    "viewCount": 259,
     "season": 1,
     "sides": [
       {
@@ -7167,7 +7727,7 @@
     "title": "MARVEL TOKON ▰ HOOKGANG (#1 Ranked P. Cyclops) vs DRAGON (Wolverine) ▰ High Level Gameplay",
     "publishedAt": "2026-12-02T02:00:23Z",
     "durationSec": 779,
-    "viewCount": 1259,
+    "viewCount": 1304,
     "season": 1,
     "sides": [
       {
@@ -7266,7 +7826,7 @@
     "title": "MARVEL TOKON ▰ UN0KOA (#1 Ranked Loki) vs TIEMPOGRIS (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-12-01T22:01:14Z",
     "durationSec": 796,
-    "viewCount": 264,
+    "viewCount": 273,
     "season": 1,
     "sides": [
       {
@@ -7336,7 +7896,7 @@
     "title": "MARVEL Tokon ▰ Koa (Black Panther/Magik) vs Carnitas (Carnage/Deadpool) ▰ High Level Gameplay",
     "publishedAt": "2026-12-01T22:00:12Z",
     "durationSec": 698,
-    "viewCount": 290,
+    "viewCount": 291,
     "season": 1,
     "sides": [
       {
@@ -7589,7 +8149,7 @@
     "title": "MARVEL TOKON ▰ PHON (Phoenix Cyclops) vs ZenDAYUM (Danger) ▰ High Level Gameplay",
     "publishedAt": "2026-12-01T18:00:17Z",
     "durationSec": 937,
-    "viewCount": 287,
+    "viewCount": 288,
     "season": 1,
     "sides": [
       {
@@ -7751,7 +8311,7 @@
     "title": "MARVEL TOKON ▰ FCHAMPRYAN (Black Panther) vs TIEMPOGRIS (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-12-01T14:00:13Z",
     "durationSec": 670,
-    "viewCount": 166,
+    "viewCount": 167,
     "season": 1,
     "sides": [
       {
@@ -7841,7 +8401,7 @@
     "title": "MARVEL Tokon ▰ Yosep (P. Parker/Loki) vs Elliagah (Captain America/Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-12-01T13:30:04Z",
     "durationSec": 752,
-    "viewCount": 538,
+    "viewCount": 543,
     "season": 1,
     "sides": [
       {
@@ -7913,7 +8473,7 @@
     "title": "MARVEL Tokon ▰ Carnitas (Carnage/Deadpool) vs LYRAGOON (Deadpool/Blade) ▰ High Level Gameplay",
     "publishedAt": "2026-12-01T11:02:57Z",
     "durationSec": 560,
-    "viewCount": 447,
+    "viewCount": 449,
     "season": 1,
     "sides": [
       {
@@ -7985,7 +8545,7 @@
     "title": "MARVEL TOKON ▰ PUNS (Ghost Rider/Carnage) vs CHINO (Captain America/Blade) ▰ High Level Gameplay",
     "publishedAt": "2026-12-01T10:00:23Z",
     "durationSec": 728,
-    "viewCount": 290,
+    "viewCount": 293,
     "season": 1,
     "sides": [
       {
@@ -8078,7 +8638,7 @@
     "title": "MARVEL TOKON ▰ BLEED (Magik/B. Panther) vs LYRANGOON (DeadPool/P. Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-12-01T06:00:14Z",
     "durationSec": 662,
-    "viewCount": 319,
+    "viewCount": 327,
     "season": 1,
     "sides": [
       {
@@ -8132,7 +8692,7 @@
     "title": "MARVEL TOKON ▰ DRAGON (#1 Ranked Iron Man) vs SHIESTY (#1 Ranked Hulk) ▰ High Level Gameplay",
     "publishedAt": "2026-12-01T02:00:12Z",
     "durationSec": 797,
-    "viewCount": 337,
+    "viewCount": 338,
     "season": 1,
     "sides": [
       {
@@ -8253,7 +8813,7 @@
     "title": "MARVEL TOKON ▰ HOOKGANG (#1 Ranked Phoenix Cyclops) vs ACNOLOGIA (Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-11-30T22:00:12Z",
     "durationSec": 769,
-    "viewCount": 386,
+    "viewCount": 388,
     "season": 1,
     "sides": [
       {
@@ -8345,7 +8905,7 @@
     "title": "MARVEL Tokon ▰ Mkeezy (Loki/Magneto) vs Dragon (Iron-Man/Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-11-30T19:00:05Z",
     "durationSec": 774,
-    "viewCount": 498,
+    "viewCount": 499,
     "season": 1,
     "sides": [
       {
@@ -8417,7 +8977,7 @@
     "title": "MARVEL TOKON ▰ GROPIS (#1 Ranked Carnage) vs OPAL (#1 Ranked Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-11-30T18:00:35Z",
     "durationSec": 1027,
-    "viewCount": 352,
+    "viewCount": 353,
     "season": 1,
     "sides": [
       {
@@ -8609,7 +9169,7 @@
     "title": "MARVEL Tokon ▰ Lyragoon (Deadpool/Blade) vs F. Champ (B. Panther/Green Goblin) ▰ High Level Gameplay",
     "publishedAt": "2026-11-30T13:00:01Z",
     "durationSec": 578,
-    "viewCount": 183,
+    "viewCount": 185,
     "season": 1,
     "sides": [
       {
@@ -8681,7 +9241,7 @@
     "title": "MARVEL Tokon ▰ Un0Koa (Loki/Blade) vs Tiempo Gris (Phoenix Cyclops/Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-11-30T10:19:52Z",
     "durationSec": 796,
-    "viewCount": 916,
+    "viewCount": 917,
     "season": 1,
     "sides": [
       {
@@ -8753,7 +9313,7 @@
     "title": "MARVEL TOKON ▰ PUNK (Spider-Man) vs HANSEN (Ghost Rider) ▰ High Level Gameplay",
     "publishedAt": "2026-11-30T10:00:01Z",
     "durationSec": 539,
-    "viewCount": 242,
+    "viewCount": 243,
     "season": 1,
     "sides": [
       {
@@ -8845,7 +9405,7 @@
     "title": "MARVEL TOKON ▰ QUEENKOA (#2 Ranked Black Panther) vs LUCKY (Captain America) ▰ High Level Gameplay",
     "publishedAt": "2026-11-30T06:00:33Z",
     "durationSec": 688,
-    "viewCount": 197,
+    "viewCount": 202,
     "season": 1,
     "sides": [
       {
@@ -9023,7 +9583,7 @@
     "title": "MARVEL Tokon ▰ Lyragoon (Deadpool/Blade) vs Neosoul (P. Cyclops/Wolverine) ▰ High Level Gameplay",
     "publishedAt": "2026-11-29T20:00:18Z",
     "durationSec": 786,
-    "viewCount": 630,
+    "viewCount": 631,
     "season": 1,
     "sides": [
       {
@@ -9095,7 +9655,7 @@
     "title": "MARVEL TOKON ▰ GHOSTOFEVO (#1 Ranked Storm) vs MASTEROFREAPER (Ghost Rider) ▰ High Level Gameplay",
     "publishedAt": "2026-11-29T18:00:24Z",
     "durationSec": 822,
-    "viewCount": 407,
+    "viewCount": 414,
     "season": 1,
     "sides": [
       {
@@ -9155,7 +9715,7 @@
     "title": "MARVEL Tokon ▰ F. Champ (B.Panther/G. Goblin) vs JUANIGOD (P. Parker/Deadpool) ▰ High Level Gameplay",
     "publishedAt": "2026-11-29T17:00:11Z",
     "durationSec": 672,
-    "viewCount": 601,
+    "viewCount": 602,
     "season": 1,
     "sides": [
       {
@@ -9227,7 +9787,7 @@
     "title": "MARVEL Tokon ▰ Lyragoon (Deadpool/Blade) vs Kabi (Phoenix Cyclops/Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-11-29T14:09:28Z",
     "durationSec": 596,
-    "viewCount": 838,
+    "viewCount": 839,
     "season": 1,
     "sides": [
       {
@@ -9299,7 +9859,7 @@
     "title": "MARVEL TOKON ▰ KINGAFRICA (Captain America) vs VARIOUS (Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-11-29T14:00:32Z",
     "durationSec": 609,
-    "viewCount": 388,
+    "viewCount": 389,
     "season": 1,
     "sides": [
       {
@@ -9604,7 +10164,7 @@
     "title": "MARVEL TOKON ▰ CARNITAS (#2 Ranked Carnage) vs LIGHTNING (Doctor Doom) ▰ High Level Gameplay",
     "publishedAt": "2026-11-29T02:00:28Z",
     "durationSec": 964,
-    "viewCount": 355,
+    "viewCount": 511,
     "season": 1,
     "sides": [
       {
@@ -9670,7 +10230,7 @@
     "title": "MARVEL TOKON ▰ SHINKU (#1 Ranked Wolverine) vs LUCKY (Captain America) ▰ High Level Gameplay",
     "publishedAt": "2026-11-28T22:03:29Z",
     "durationSec": 663,
-    "viewCount": 269,
+    "viewCount": 271,
     "season": 1,
     "sides": [
       {
@@ -9792,7 +10352,7 @@
     "title": "MARVEL Tokon ▰ Un0Koa (Loki/Blade) vs Kawamatsu (Star-Lord/Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-11-28T19:00:32Z",
     "durationSec": 701,
-    "viewCount": 531,
+    "viewCount": 533,
     "season": 1,
     "sides": [
       {
@@ -9974,7 +10534,7 @@
     "title": "MARVEL Tokon ▰ Buss Lightyurr (Hulk/P.Cyclops) vs Tiempo Gris (P.Cyclops/Storm) ▰High Level Gameplay",
     "publishedAt": "2026-11-28T16:00:22Z",
     "durationSec": 604,
-    "viewCount": 1839,
+    "viewCount": 1840,
     "season": 1,
     "sides": [
       {
@@ -10046,7 +10606,7 @@
     "title": "MARVEL TOKON ▰ NOAHD (Captain America) vs LYRAGOON (#3 Ranked DeadPool) ▰ High Level Gameplay",
     "publishedAt": "2026-11-28T14:00:08Z",
     "durationSec": 578,
-    "viewCount": 292,
+    "viewCount": 293,
     "season": 1,
     "sides": [
       {
@@ -10144,7 +10704,7 @@
     "title": "MARVEL Tokon ▰ DragonVonDoom (Wolverine/Doom) vs Loverofpuns (Magneto/StarLord) ▰High Level Gameplay",
     "publishedAt": "2026-11-28T13:00:15Z",
     "durationSec": 745,
-    "viewCount": 2264,
+    "viewCount": 2271,
     "season": 1,
     "sides": [
       {
@@ -10216,7 +10776,7 @@
     "title": "MARVEL TOKON ▰ UN0KOA (#1 Ranked Loki) vs KAWAMATSU (#1 Ranked Star-Lord) ▰ High Level Gameplay",
     "publishedAt": "2026-11-28T10:13:37Z",
     "durationSec": 697,
-    "viewCount": 273,
+    "viewCount": 276,
     "season": 1,
     "sides": [
       {
@@ -10286,7 +10846,7 @@
     "title": "MARVEL Tokon ▰ Tiempo Gris (P. Cyclops/Storm) vs Kawamatsu (Star-Lord/Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-11-28T10:05:16Z",
     "durationSec": 797,
-    "viewCount": 682,
+    "viewCount": 687,
     "season": 1,
     "sides": [
       {
@@ -10358,7 +10918,7 @@
     "title": "MARVEL TOKON ▰ HTOKON (#3 Ranked Ms. Marvel) vs VEX (DeadPool/Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-11-28T06:00:32Z",
     "durationSec": 709,
-    "viewCount": 727,
+    "viewCount": 782,
     "season": 1,
     "sides": [
       {
@@ -10421,7 +10981,7 @@
     "title": "MARVEL TOKON ▰ SHIESTY (#1 Ranked Hulk) vs NEOSOUL (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-28T02:00:16Z",
     "durationSec": 851,
-    "viewCount": 345,
+    "viewCount": 352,
     "season": 1,
     "sides": [
       {
@@ -10583,7 +11143,7 @@
     "title": "MARVEL Tokon ▰ Gamegeezer (Blade/D. Doom) vs Kabi (Phoenix Cyclops/Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-11-27T21:00:26Z",
     "durationSec": 729,
-    "viewCount": 1993,
+    "viewCount": 1995,
     "season": 1,
     "sides": [
       {
@@ -10655,7 +11215,7 @@
     "title": "TOKON ▰ HOOK (Phoenix Cyclops) vs (Phoenix Cyclops) NEOSOUL 👊[MARVEL TŌKON: Fighting Souls]",
     "publishedAt": "2026-11-27T19:47:00Z",
     "durationSec": 635,
-    "viewCount": 191,
+    "viewCount": 193,
     "season": 1,
     "sides": [
       {
@@ -10860,7 +11420,7 @@
     "title": "MARVEL Tokon ▰ Advanced (Iron-Man/Spider-Man) vs Clover (Captain America/Loki) ▰ High Level Gameplay",
     "publishedAt": "2026-11-27T18:00:12Z",
     "durationSec": 654,
-    "viewCount": 603,
+    "viewCount": 606,
     "season": 1,
     "sides": [
       {
@@ -10932,7 +11492,7 @@
     "title": "MARVEL Tokon ▰ Neosoul (P. Cyclops/Wolverine) vs Carnitas (Carnage/Deadpool) ▰ High Level Gameplay",
     "publishedAt": "2026-11-27T15:00:39Z",
     "durationSec": 660,
-    "viewCount": 873,
+    "viewCount": 874,
     "season": 1,
     "sides": [
       {
@@ -11054,7 +11614,7 @@
     "title": "MARVEL Tokon ▰ Opal (Magik/Storm) vs Gropis (Carnage/Green Goblin) ▰ High Level Gameplay",
     "publishedAt": "2026-11-27T12:00:09Z",
     "durationSec": 761,
-    "viewCount": 892,
+    "viewCount": 893,
     "season": 1,
     "sides": [
       {
@@ -11190,7 +11750,7 @@
     "title": "MARVEL Tokon ▰ Ghost of Evo (Storm/Black Panther) vs Lyragoon (Deadpool/Blade) ▰ High Level Gameplay",
     "publishedAt": "2026-11-27T09:30:30Z",
     "durationSec": 670,
-    "viewCount": 514,
+    "viewCount": 515,
     "season": 1,
     "sides": [
       {
@@ -11262,7 +11822,7 @@
     "title": "MARVEL TOKON ▰ ADVANCED (#2 Ranked Iron Man) vs CLOVER (#2 Ranked C. America) ▰ High Level Gameplay",
     "publishedAt": "2026-11-27T06:00:24Z",
     "durationSec": 644,
-    "viewCount": 595,
+    "viewCount": 601,
     "season": 1,
     "sides": [
       {
@@ -11312,7 +11872,7 @@
     "title": "MARVEL TOKON ▰ SHINKU (#1 Ranked Wolverine) vs MKEEZY (#2 Ranked Loki) ▰ High Level Gameplay",
     "publishedAt": "2026-11-27T02:00:21Z",
     "durationSec": 904,
-    "viewCount": 750,
+    "viewCount": 808,
     "season": 1,
     "sides": [
       {
@@ -11432,7 +11992,7 @@
     "title": "MARVEL Tokon ▰ Hyde (Magik/Spider-Man) vs Loverofpuns (Star-Lord/Loki) ▰ High Level Gameplay",
     "publishedAt": "2026-11-26T21:30:32Z",
     "durationSec": 971,
-    "viewCount": 799,
+    "viewCount": 908,
     "season": 1,
     "sides": [
       {
@@ -11576,7 +12136,7 @@
     "title": "MARVEL TOKON ▰ PHON (Phoenix Cyclops/Black Panther) vs VEX (DeadPool/Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-11-26T18:00:17Z",
     "durationSec": 653,
-    "viewCount": 308,
+    "viewCount": 311,
     "season": 1,
     "sides": [
       {
@@ -11748,7 +12308,7 @@
     "title": "MARVEL Tokon ▰ Koa (Black Panther/Magik) vs Hyde (Magik/Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-11-26T12:30:15Z",
     "durationSec": 741,
-    "viewCount": 530,
+    "viewCount": 532,
     "season": 1,
     "sides": [
       {
@@ -11820,7 +12380,7 @@
     "title": "MARVEL TOKON ▰ G@1DS (#3 Ranked P. Cyclops) vs JUANIGOD (Peni Parker) ▰ High Level Gameplay",
     "publishedAt": "2026-11-26T10:00:24Z",
     "durationSec": 736,
-    "viewCount": 374,
+    "viewCount": 389,
     "season": 1,
     "sides": [
       {
@@ -11931,7 +12491,7 @@
     "title": "MARVEL Tokon ▰ F.Champ (B. Panther/G. Goblin) vs JUANIGOD (P. Parker/Deadpool) ▰ High Level Gameplay",
     "publishedAt": "2026-11-26T09:26:49Z",
     "durationSec": 762,
-    "viewCount": 502,
+    "viewCount": 504,
     "season": 1,
     "sides": [
       {
@@ -12003,7 +12563,7 @@
     "title": "MARVEL TOKON ▰ ACNOLOGIA (Magik/Carnage) vs SUIFUHEE (Wolverine/Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-11-26T06:00:35Z",
     "durationSec": 634,
-    "viewCount": 324,
+    "viewCount": 327,
     "season": 1,
     "sides": [
       {
@@ -12076,7 +12636,7 @@
     "title": "MARVEL TOKON ▰ PUNS (#1 Ranked Ghost Rider) vs SHIESTY (#1 Ranked Hulk) ▰ High Level Gameplay",
     "publishedAt": "2026-11-26T02:00:18Z",
     "durationSec": 586,
-    "viewCount": 952,
+    "viewCount": 976,
     "season": 1,
     "sides": [
       {
@@ -12126,7 +12686,7 @@
     "title": "MARVEL Tokon ▰ Ray (Magik/Storm) vs Yosep (Peni Parker/Loki) ▰ High Level Gameplay",
     "publishedAt": "2026-11-25T22:00:36Z",
     "durationSec": 772,
-    "viewCount": 949,
+    "viewCount": 961,
     "season": 1,
     "sides": [
       {
@@ -12198,7 +12758,7 @@
     "title": "MARVEL TOKON ▰ GROPIS (#1 Ranked Carnage) vs NALI (Doctor Doom) ▰ High Level Gameplay",
     "publishedAt": "2026-11-25T22:00:00Z",
     "durationSec": 705,
-    "viewCount": 343,
+    "viewCount": 350,
     "season": 1,
     "sides": [
       {
@@ -12296,7 +12856,7 @@
     "title": "MARVEL Tokon ▰ DragonVonDoom (Wolverine/G.Goblin) vs Kabi (P.Cyclops/Spider-Man)▰High Level Gameplay",
     "publishedAt": "2026-11-25T19:00:29Z",
     "durationSec": 894,
-    "viewCount": 1853,
+    "viewCount": 1858,
     "season": 1,
     "sides": [
       {
@@ -12368,7 +12928,7 @@
     "title": "MAVEL TOKON ▰ HYDE (Magik/DeadPool) vs BACKUP (Captain America/P. Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-25T18:00:06Z",
     "durationSec": 755,
-    "viewCount": 2612,
+    "viewCount": 2670,
     "season": 1,
     "sides": [
       {
@@ -12439,7 +12999,7 @@
     "title": "MARVEL Tokon ▰ Koa (Black Panther/Magik) vs Eelek (Danger/Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-11-25T16:00:18Z",
     "durationSec": 714,
-    "viewCount": 1308,
+    "viewCount": 1309,
     "season": 1,
     "sides": [
       {
@@ -12611,7 +13171,7 @@
     "title": "MAVEL TOKON ▰ HOOPLAH (#3 Ranked Carnage) vs MAGGIEE (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-25T14:00:39Z",
     "durationSec": 799,
-    "viewCount": 878,
+    "viewCount": 916,
     "season": 1,
     "sides": [
       {
@@ -12661,7 +13221,7 @@
     "title": "MARVEL Tokon ▰ Neosoul (Phoenix Cyclops/Star-Lord) vs Dragon (Iron-Man/Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-11-25T13:00:20Z",
     "durationSec": 842,
-    "viewCount": 3752,
+    "viewCount": 3755,
     "season": 1,
     "sides": [
       {
@@ -12733,7 +13293,7 @@
     "title": "MARVEL TOKON ▰ DRAGON (#1 Ranked Iron Man) vs NEOSOUL (#3 Ranked P. Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-25T10:32:19Z",
     "durationSec": 839,
-    "viewCount": 777,
+    "viewCount": 787,
     "season": 1,
     "sides": [
       {
@@ -12799,7 +13359,7 @@
     "title": "MARVEL Tokon ▰ Tiempo Gris (Phoenix Cyclops/Storm) vs Shiesty (Hulk/Doc. Doom) ▰ High Level Gameplay",
     "publishedAt": "2026-11-25T09:57:44Z",
     "durationSec": 527,
-    "viewCount": 1294,
+    "viewCount": 1305,
     "season": 1,
     "sides": [
       {
@@ -12871,7 +13431,7 @@
     "title": "MARVEL TOKON ▰ KOA (#1 Ranked B. Panther) vs RAYMONKEY (#1 Ranked Wolverine) ▰ High Level Gameplay",
     "publishedAt": "2026-11-25T06:00:06Z",
     "durationSec": 1396,
-    "viewCount": 686,
+    "viewCount": 692,
     "season": 1,
     "sides": [
       {
@@ -12921,7 +13481,7 @@
     "title": "MARVEL TOKON ▰ KABI (#3 Ranked P. Cyclops) vs HADOKING (#2 Ranked Ms. Marvel) ▰ High Level Gameplay",
     "publishedAt": "2026-11-25T02:00:25Z",
     "durationSec": 556,
-    "viewCount": 580,
+    "viewCount": 583,
     "season": 1,
     "sides": [
       {
@@ -13012,7 +13572,7 @@
     "title": "MARVEL TOKON ▰ UN0KOA (#1 Ranked Loki) vs RAGNA (#2 Ranked Captain America) ▰ High Level Gameplay",
     "publishedAt": "2026-11-24T22:00:14Z",
     "durationSec": 628,
-    "viewCount": 416,
+    "viewCount": 422,
     "season": 1,
     "sides": [
       {
@@ -13080,7 +13640,7 @@
     "title": "MARVEL Tokon ▰ MrCoolGuy (P. Cyclops/Loki) vs Ghost of Evo (Storm/B. Panther) ▰ High Level Gameplay",
     "publishedAt": "2026-11-24T22:00:05Z",
     "durationSec": 699,
-    "viewCount": 926,
+    "viewCount": 928,
     "season": 1,
     "sides": [
       {
@@ -13152,7 +13712,7 @@
     "title": "MARVEL Tokon ▰ Gropis (Carnage/Green Goblin) vs Opal (Magik/Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-11-24T19:00:17Z",
     "durationSec": 876,
-    "viewCount": 3044,
+    "viewCount": 3054,
     "season": 1,
     "sides": [
       {
@@ -13224,7 +13784,7 @@
     "title": "MARVEL TOKON ▰ DRAGON (#1 Ranked Iron Man) vs MARBEN (Ghost Rider) ▰ High Level Gameplay",
     "publishedAt": "2026-11-24T18:00:25Z",
     "durationSec": 881,
-    "viewCount": 885,
+    "viewCount": 894,
     "season": 1,
     "sides": [
       {
@@ -13274,7 +13834,7 @@
     "title": "MARVEL Tokon ▰ Ray (Magik/Storm) vs Kabi (Phoenix Cyclops/Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-11-24T16:00:03Z",
     "durationSec": 662,
-    "viewCount": 568,
+    "viewCount": 579,
     "season": 1,
     "sides": [
       {
@@ -13438,7 +13998,7 @@
     "title": "MARVEL Tokon ▰ Neosoul (P. Cyclops/Star-Lord) vs Lyragoon (Deadpool/Blade) ▰ High Level Gameplay",
     "publishedAt": "2026-11-24T13:00:39Z",
     "durationSec": 840,
-    "viewCount": 1664,
+    "viewCount": 1666,
     "season": 1,
     "sides": [
       {
@@ -13582,7 +14142,7 @@
     "title": "MARVEL TOKON ▰ FCHAMPRYAN (#1 Ranked Black Panther) vs EELEK (Danger) ▰ High Level Gameplay",
     "publishedAt": "2026-11-24T10:00:19Z",
     "durationSec": 659,
-    "viewCount": 1352,
+    "viewCount": 1363,
     "season": 1,
     "sides": [
       {
@@ -13691,7 +14251,7 @@
     "title": "MARVEL TOKON ▰ GROPIS (#1 Ranked Carnage) vs OPAL (#1 Ranked Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-11-24T06:00:13Z",
     "durationSec": 1024,
-    "viewCount": 408,
+    "viewCount": 409,
     "season": 1,
     "sides": [
       {
@@ -13741,7 +14301,7 @@
     "title": "MARVEL TOKON ▰ SHIESTY (#1 Ranked Hulk) vs LYRAGOON (#3 Ranked DeadPool) ▰ High Level Gameplay",
     "publishedAt": "2026-11-24T02:00:16Z",
     "durationSec": 883,
-    "viewCount": 378,
+    "viewCount": 380,
     "season": 1,
     "sides": [
       {
@@ -13832,7 +14392,7 @@
     "title": "MARVEL TOKON ▰ HOOKGANG (#1 Ranked P. Cyclops) vs NEOSOUL (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-23T22:00:33Z",
     "durationSec": 618,
-    "viewCount": 745,
+    "viewCount": 752,
     "season": 1,
     "sides": [
       {
@@ -13930,7 +14490,7 @@
     "title": "MARVEL Tokon ▰ Mkeezy (Loki/Magneto) vs Dragon (Iron-Man/Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-11-23T22:00:33Z",
     "durationSec": 907,
-    "viewCount": 1900,
+    "viewCount": 1912,
     "season": 1,
     "sides": [
       {
@@ -14002,7 +14562,7 @@
     "title": "MARVEL Tokon ▰ Krimiza (Deadpool/Danger) vs Shiesty (Hulk/Doctor Doom) ▰ High Level Gameplay",
     "publishedAt": "2026-11-23T19:00:33Z",
     "durationSec": 759,
-    "viewCount": 912,
+    "viewCount": 913,
     "season": 1,
     "sides": [
       {
@@ -14268,7 +14828,7 @@
     "title": "MARVEL TOKON ▰ GHOSTOFEVO (#1 Ranked Storm) vs ANTHONY (#3 Ranked Iron Man) ▰ High Level Gameplay",
     "publishedAt": "2026-11-23T14:00:18Z",
     "durationSec": 684,
-    "viewCount": 191,
+    "viewCount": 195,
     "season": 1,
     "sides": [
       {
@@ -14330,7 +14890,7 @@
     "title": "MARVEL Tokon ▰ Dragon (Iron-Man/Storm) vs Shiesty (Hulk/Doctor Doom) ▰ High Level Gameplay",
     "publishedAt": "2026-11-23T13:30:28Z",
     "durationSec": 756,
-    "viewCount": 528,
+    "viewCount": 532,
     "season": 1,
     "sides": [
       {
@@ -14402,7 +14962,7 @@
     "title": "MARVEL Tokon ▰ Dragon (Iron-Man/Storm) vs Tiempo Gris (Phoenix Cyclops/Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-11-23T10:57:46Z",
     "durationSec": 702,
-    "viewCount": 757,
+    "viewCount": 759,
     "season": 1,
     "sides": [
       {
@@ -14474,7 +15034,7 @@
     "title": "MARVEL TOKON ▰ QUEENKOA (#1 Ranked Black Panther) vs NEOSOUL (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-23T10:00:17Z",
     "durationSec": 924,
-    "viewCount": 256,
+    "viewCount": 258,
     "season": 1,
     "sides": [
       {
@@ -14608,7 +15168,7 @@
     "title": "MARVEL TOKON ▰ ZANDO (#2 Ranked P. Cyclops) vs SUIFUHEE (#3 Ranked Wolverine) ▰ High Level Gameplay",
     "publishedAt": "2026-11-23T02:00:06Z",
     "durationSec": 794,
-    "viewCount": 722,
+    "viewCount": 733,
     "season": 1,
     "sides": [
       {
@@ -14678,7 +15238,7 @@
     "title": "MARVEL TOKON ▰ SHIESTY (#1 Ranked Hulk) vs TENMA (#2 Ranked Peni Parker) ▰ High Level Gameplay",
     "publishedAt": "2026-11-22T22:00:39Z",
     "durationSec": 620,
-    "viewCount": 256,
+    "viewCount": 258,
     "season": 1,
     "sides": [
       {
@@ -14768,7 +15328,7 @@
     "title": "MARVEL Tokon ▰ Ghost of Evo (Storm/B. Panther) vs KAWAMATSU (Star-Lord/Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-11-22T22:00:19Z",
     "durationSec": 639,
-    "viewCount": 521,
+    "viewCount": 522,
     "season": 1,
     "sides": [
       {
@@ -14840,7 +15400,7 @@
     "title": "MARVEL Tokon ▰ Tenma (Peni Parker/Phoenix Cyclops) vs NoahD (C.America/D.Doom) ▰ High Level Gameplay",
     "publishedAt": "2026-11-22T19:00:25Z",
     "durationSec": 790,
-    "viewCount": 701,
+    "viewCount": 705,
     "season": 1,
     "sides": [
       {
@@ -15162,7 +15722,7 @@
     "title": "MARVEL Tokon ▰ Neosoul (Phoenix Cyclops/Star-Lord) vs Dragon (Iron-Man/Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-11-22T13:30:28Z",
     "durationSec": 941,
-    "viewCount": 1087,
+    "viewCount": 1099,
     "season": 1,
     "sides": [
       {
@@ -15507,7 +16067,7 @@
     "title": "MARVEL TOKON ▰ MAJIN BURNO (#1 Ranked Champion) vs AURORA (Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-11-22T02:00:37Z",
     "durationSec": 791,
-    "viewCount": 432,
+    "viewCount": 441,
     "season": 1,
     "sides": [
       {
@@ -15727,7 +16287,7 @@
     "title": "MARVEL Tokon ▰ Un0Koa (Loki/Blade) vs Shiesty (Hulk/Doctor Doom) ▰ High Level Gameplay",
     "publishedAt": "2026-11-21T19:00:35Z",
     "durationSec": 752,
-    "viewCount": 2065,
+    "viewCount": 2069,
     "season": 1,
     "sides": [
       {
@@ -15962,7 +16522,7 @@
     "title": "MARVEL TOKON ▰ TENMA (#2 Ranked Peni Parker) vs NEOSOUL (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-21T14:00:34Z",
     "durationSec": 708,
-    "viewCount": 357,
+    "viewCount": 359,
     "season": 1,
     "sides": [
       {
@@ -16125,7 +16685,7 @@
     "title": "MARVEL Tokon ▰ Neosoul (Phoenix Cyclops/Star-Lord) vs Shiesty (Hulk/D. Doom) ▰ High Level Gameplay",
     "publishedAt": "2026-11-21T10:01:43Z",
     "durationSec": 741,
-    "viewCount": 523,
+    "viewCount": 524,
     "season": 1,
     "sides": [
       {
@@ -16478,7 +17038,7 @@
     "title": "MARVEL TOKON ▰ SHIESTY (#1 Ranked Hulk) vs HYDE (#4 Ranked Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-11-20T22:00:13Z",
     "durationSec": 961,
-    "viewCount": 277,
+    "viewCount": 278,
     "season": 1,
     "sides": [
       {
@@ -16660,7 +17220,7 @@
     "title": "MARVEL TOKON ▰ URI (Black Panther/Storm) vs PHON (P. Cyclops Black Panther) ▰ High Level Gameplay",
     "publishedAt": "2026-11-20T18:00:39Z",
     "durationSec": 824,
-    "viewCount": 312,
+    "viewCount": 314,
     "season": 1,
     "sides": [
       {
@@ -16774,7 +17334,7 @@
     "title": "MARVEL Tokon ▰ Dragon (Iron-Man/Storm) vs Tiempo Gris (P. Cyclops/G. Goblin) ▰ High Level Gameplay",
     "publishedAt": "2026-11-20T17:00:27Z",
     "durationSec": 837,
-    "viewCount": 1246,
+    "viewCount": 1253,
     "season": 1,
     "sides": [
       {
@@ -16944,7 +17504,7 @@
     "title": "MARVEL Tokon ▰ Kabi (Phoenix Cyclops/Spider-Man) vs Hadoking (Ms.Marvel/Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-11-20T14:00:04Z",
     "durationSec": 564,
-    "viewCount": 1096,
+    "viewCount": 1097,
     "season": 1,
     "sides": [
       {
@@ -17199,7 +17759,7 @@
     "title": "MARVEL TOKON ▰ SHIESTY (#1 Ranked Hulk) vs HADOKING (Ms. Marvel) ▰ High Level Gameplay",
     "publishedAt": "2026-11-20T06:00:22Z",
     "durationSec": 560,
-    "viewCount": 4460,
+    "viewCount": 4812,
     "season": 1,
     "sides": [
       {
@@ -17289,7 +17849,7 @@
     "title": "MARVEL TOKON ▰ YRAGOON (Phoenix Cyclops) vs ROCK MF (Captain America) ▰ High Level Gameplay",
     "publishedAt": "2026-11-20T02:00:26Z",
     "durationSec": 620,
-    "viewCount": 555,
+    "viewCount": 573,
     "season": 1,
     "sides": [
       {
@@ -17401,7 +17961,7 @@
     "title": "MARVEL TOKON ▰ HYDE (Magik/P. Cyclops) vs POOHBEAR (P. Cyclops/Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-11-19T22:00:32Z",
     "durationSec": 736,
-    "viewCount": 418,
+    "viewCount": 419,
     "season": 1,
     "sides": [
       {
@@ -17587,7 +18147,7 @@
     "title": "MARVEL Tokon ▰ Koa (Black Panther/Magik) vs Un0Koa (Loki/Blade) ▰ High Level Gameplay",
     "publishedAt": "2026-11-19T18:30:03Z",
     "durationSec": 1007,
-    "viewCount": 602,
+    "viewCount": 604,
     "season": 1,
     "sides": [
       {
@@ -17659,7 +18219,7 @@
     "title": "MARVEL TOKON ▰ FCHAMP (#1 Ranked Black Panther) vs LUCKY (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-19T18:00:15Z",
     "durationSec": 667,
-    "viewCount": 342,
+    "viewCount": 351,
     "season": 1,
     "sides": [
       {
@@ -17750,7 +18310,7 @@
     "title": "TOKON ▰ FURIOUS (Champion) vs (Phoenix Cyclops) FOX 👊[MARVEL TŌKON: Fighting Souls]",
     "publishedAt": "2026-11-19T15:39:11Z",
     "durationSec": 551,
-    "viewCount": 418,
+    "viewCount": 419,
     "season": 1,
     "sides": [
       {
@@ -17846,7 +18406,7 @@
     "title": "MARVEL Tokon ▰ Uri (B. Panther/Storm) vs HTokon (Ms. Marvel/Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-19T15:30:12Z",
     "durationSec": 635,
-    "viewCount": 440,
+    "viewCount": 442,
     "season": 1,
     "sides": [
       {
@@ -18027,7 +18587,7 @@
     "title": "MARVEL Tokon ▰ EL MAZA (Blade/Spider-Man) vs Tiempo Gris (P.Cyclops/G.Goblin) ▰ High Level Gameplay",
     "publishedAt": "2026-11-19T12:30:38Z",
     "durationSec": 1094,
-    "viewCount": 1748,
+    "viewCount": 1749,
     "season": 1,
     "sides": [
       {
@@ -18099,7 +18659,7 @@
     "title": "MARVEL TOKON ▰ ADVANCED (#2 Ranked Iron Man) vs LUCKY (Captain America) ▰ High Level Gameplay",
     "publishedAt": "2026-11-19T10:00:05Z",
     "durationSec": 885,
-    "viewCount": 467,
+    "viewCount": 470,
     "season": 1,
     "sides": [
       {
@@ -18197,7 +18757,7 @@
     "title": "MARVEL Tokon ▰ F. Champ (B.Panther/G.Goblin) vs Neosoul (P. Cyclops/Star-Lord) ▰ High Level Gameplay",
     "publishedAt": "2026-11-19T09:40:01Z",
     "durationSec": 992,
-    "viewCount": 1062,
+    "viewCount": 1065,
     "season": 1,
     "sides": [
       {
@@ -18269,7 +18829,7 @@
     "title": "MARVEL TOKON ▰ TA GIO (#1 Ranked Magneto) vs BLUESKYGUY (#1 Ranked Star-Lord) ▰ High Level Gameplay",
     "publishedAt": "2026-11-19T06:00:26Z",
     "durationSec": 1015,
-    "viewCount": 1317,
+    "viewCount": 1334,
     "season": 1,
     "sides": [
       {
@@ -18548,7 +19108,7 @@
     "title": "MARVEL TOKON ▰ DRAGON (#1 Ranked Iron Man) vs FURIOUS (#3 Ranked Champion) ▰ High Level Gameplay",
     "publishedAt": "2026-11-18T22:00:36Z",
     "durationSec": 902,
-    "viewCount": 1040,
+    "viewCount": 1060,
     "season": 1,
     "sides": [
       {
@@ -18638,7 +19198,7 @@
     "title": "MARVEL Tokon ▰ Ray Monkey (Wolverine/P. Cyclops) vs Shiesty (Hulk/D. Doom) ▰ High Level Gameplay",
     "publishedAt": "2026-11-18T20:00:01Z",
     "durationSec": 735,
-    "viewCount": 1009,
+    "viewCount": 1011,
     "season": 1,
     "sides": [
       {
@@ -19335,7 +19895,7 @@
     "title": "MARVEL TOKON ▰ GROPIS (#1 Ranked Carnage) vs ACNOLOGIC (#4 Ranked Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-11-18T02:00:34Z",
     "durationSec": 778,
-    "viewCount": 323,
+    "viewCount": 325,
     "season": 1,
     "sides": [
       {
@@ -19447,7 +20007,7 @@
     "title": "MARVEL TOKON ▰ CLOVER (#2 Ranked Captain America) vs HUEBERT (#2 Ranked Loki) ▰ High Level Gameplay",
     "publishedAt": "2026-11-17T22:00:40Z",
     "durationSec": 545,
-    "viewCount": 1560,
+    "viewCount": 1576,
     "season": 1,
     "sides": [
       {
@@ -19539,7 +20099,7 @@
     "title": "MARVEL Tokon ▰ ACNOLOGIA (Magik/B. Panther) vs Gropis (Carnage/Green Goblin) ▰ High Level Gameplay",
     "publishedAt": "2026-11-17T22:00:39Z",
     "durationSec": 788,
-    "viewCount": 1778,
+    "viewCount": 1780,
     "season": 1,
     "sides": [
       {
@@ -19683,7 +20243,7 @@
     "title": "MARVEL TOKON ▰ TERRGETA (#1 Ranked Danger) vs SHIESTY (#1 Ranked Hulk) ▰ High Level Gameplay",
     "publishedAt": "2026-11-17T18:00:11Z",
     "durationSec": 751,
-    "viewCount": 864,
+    "viewCount": 870,
     "season": 1,
     "sides": [
       {
@@ -19880,7 +20440,7 @@
     "title": "MARVEL Tokon ▰ Nero (Wolverine/Green Goblin) vs Cloud805 (Star-Lord/Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-11-17T16:00:00Z",
     "durationSec": 614,
-    "viewCount": 346,
+    "viewCount": 347,
     "season": 1,
     "sides": [
       {
@@ -19952,7 +20512,7 @@
     "title": "MARVEL TOKON ▰ NEOSOUL (Phoenix Cyclops) vs HADOKING (Ms. Marvel) ▰ High Level Gameplay",
     "publishedAt": "2026-11-17T14:00:35Z",
     "durationSec": 606,
-    "viewCount": 348,
+    "viewCount": 349,
     "season": 1,
     "sides": [
       {
@@ -20115,7 +20675,7 @@
     "title": "MARVEL TOKON ▰ DRAGON (#1 Ranked Iron Man) vs CLOUD (Blade/Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-11-17T10:25:05Z",
     "durationSec": 779,
-    "viewCount": 981,
+    "viewCount": 983,
     "season": 1,
     "sides": [
       {
@@ -20397,7 +20957,7 @@
     "title": "MARVEL TOKON ▰ HYDE (#3 Ranked Magik) vs FCHAMP (#3 Ranked Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-17T02:00:10Z",
     "durationSec": 788,
-    "viewCount": 503,
+    "viewCount": 505,
     "season": 1,
     "sides": [
       {
@@ -20488,7 +21048,7 @@
     "title": "MARVEL TOKON ▰ HOOKGANG (#1 Ranked P. Cyclops) vs BLUESKYGUY (Star-Lord) ▰ High Level Gameplay",
     "publishedAt": "2026-11-16T22:00:22Z",
     "durationSec": 797,
-    "viewCount": 596,
+    "viewCount": 602,
     "season": 1,
     "sides": [
       {
@@ -20940,7 +21500,7 @@
     "title": "MARVEL Tokon ▰ Buss Lightyurr (Hulk/Phoenix Cyclops) vs Un0Koa (Loki/Blade) ▰ High Level Gameplay",
     "publishedAt": "2026-11-16T15:30:11Z",
     "durationSec": 684,
-    "viewCount": 666,
+    "viewCount": 667,
     "season": 1,
     "sides": [
       {
@@ -21175,7 +21735,7 @@
     "title": "MARVEL TOKON ▰ SHIESTY (#1 Ranked Hulk) vs LUCK (#3 Ranked Captain America) ▰ High Level Gameplay",
     "publishedAt": "2026-11-16T10:00:24Z",
     "durationSec": 725,
-    "viewCount": 477,
+    "viewCount": 481,
     "season": 1,
     "sides": [
       {
@@ -21273,7 +21833,7 @@
     "title": "MARVEL Tokon ▰ Hadoking (Ms.Marvel/Storm) vs Kabi (Phoenix Cyclops/Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-11-16T09:20:26Z",
     "durationSec": 699,
-    "viewCount": 3234,
+    "viewCount": 3235,
     "season": 1,
     "sides": [
       {
@@ -21345,7 +21905,7 @@
     "title": "MARVEL TOKON ▰ GROPIS (#1 Ranked Carnage) vs VERIX (#2 Ranked Captain America) ▰ High Level Gameplay",
     "publishedAt": "2026-11-16T06:00:23Z",
     "durationSec": 971,
-    "viewCount": 12819,
+    "viewCount": 12848,
     "season": 1,
     "sides": [
       {
@@ -21553,7 +22113,7 @@
     "title": "MARVEL Tokon ▰ Jonnie A (Phoenix Cyclops/Deadpool) vs Un0Koa (Loki/Blade) ▰ High Level Gameplay",
     "publishedAt": "2026-11-16T00:00:34Z",
     "durationSec": 745,
-    "viewCount": 1761,
+    "viewCount": 1762,
     "season": 1,
     "sides": [
       {
@@ -21625,7 +22185,7 @@
     "title": "MARVEL TOKON ▰ TA GIO (#1 Ranked Magneto) vs SHIESTY (#1 Ranked Hulk) ▰ High Level Gameplay",
     "publishedAt": "2026-11-15T22:00:30Z",
     "durationSec": 634,
-    "viewCount": 418,
+    "viewCount": 421,
     "season": 1,
     "sides": [
       {
@@ -21905,7 +22465,7 @@
     "title": "MARVEL Tokon ▰ Dragon (Iron-Man/Storm) vs Tenma (Peni Parker/Deadpool) ▰ High Level Gameplay",
     "publishedAt": "2026-11-15T17:00:26Z",
     "durationSec": 618,
-    "viewCount": 529,
+    "viewCount": 533,
     "season": 1,
     "sides": [
       {
@@ -21977,7 +22537,7 @@
     "title": "MARVEL TOKON ▰ MAJIN BURNO (#1 Ranked Champion) vs LYRAGOON (Dead Pool) ▰ High Level Gameplay",
     "publishedAt": "2026-11-15T14:00:15Z",
     "durationSec": 711,
-    "viewCount": 620,
+    "viewCount": 627,
     "season": 1,
     "sides": [
       {
@@ -22159,7 +22719,7 @@
     "title": "MARVEL TOKON ▰ KINGAFRICA (#1 Ranked Captain America) vs KAISER (Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-11-15T10:17:24Z",
     "durationSec": 797,
-    "viewCount": 3916,
+    "viewCount": 3935,
     "season": 1,
     "sides": [
       {
@@ -22271,7 +22831,7 @@
     "title": "MARVEL Tokon ▰ Shiesty (Hulk/D. Doom) vs Mr Cool Guy (Phoenix Cyclops/Loki) ▰ High Level Gameplay",
     "publishedAt": "2026-11-15T10:00:25Z",
     "durationSec": 530,
-    "viewCount": 674,
+    "viewCount": 676,
     "season": 1,
     "sides": [
       {
@@ -22562,7 +23122,7 @@
     "title": "MAVEL TOKON ▰ KINGAFRICA (Captain America) vs NEOSOUL (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-14T22:18:57Z",
     "durationSec": 1006,
-    "viewCount": 3843,
+    "viewCount": 3869,
     "season": 1,
     "sides": [
       {
@@ -22796,7 +23356,7 @@
     "title": "TOKON ▰ LYRAGOON (Phoenix Cyclops) vs (Captain America) KING AFRICA 👊[MARVEL TŌKON: Fighting Souls]",
     "publishedAt": "2026-11-14T20:05:27Z",
     "durationSec": 654,
-    "viewCount": 242,
+    "viewCount": 243,
     "season": 1,
     "sides": [
       {
@@ -22966,7 +23526,7 @@
     "title": "MARVEL TOKON ▰ LYRAGOON (#3 Ranked Dead Pool) vs JEAGER (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-14T18:00:14Z",
     "durationSec": 787,
-    "viewCount": 356,
+    "viewCount": 357,
     "season": 1,
     "sides": [
       {
@@ -23150,7 +23710,7 @@
     "title": "MARVEL TOKON ▰ UN0KOA (#1 Ranked Loki) vs ANTHONY (#3 Ranked Iron Man) ▰ High Level Gameplay",
     "publishedAt": "2026-11-14T14:00:35Z",
     "durationSec": 801,
-    "viewCount": 303,
+    "viewCount": 305,
     "season": 1,
     "sides": [
       {
@@ -23262,7 +23822,7 @@
     "title": "MARVEL Tokon ▰ Neosoul (P. Cyclops/Star-Lord) vs Kingafrica (C. America/Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-11-14T13:00:15Z",
     "durationSec": 638,
-    "viewCount": 4102,
+    "viewCount": 4103,
     "season": 1,
     "sides": [
       {
@@ -23334,7 +23894,7 @@
     "title": "MARVEL Tokon ▰ F. Champ (Phoenix Cyclops/B. Panther) vs Hyde (Magik/Deadpool) ▰ High Level Gameplay",
     "publishedAt": "2026-11-14T10:15:36Z",
     "durationSec": 619,
-    "viewCount": 5591,
+    "viewCount": 5600,
     "season": 1,
     "sides": [
       {
@@ -23497,7 +24057,7 @@
     "title": "MARVEL TOKON ▰ RAYMONKEY (#1 Ranked Wolverine) vs FURIOUS (#2 Ranked Champion) ▰ High Level Gameplay",
     "publishedAt": "2026-11-14T06:00:24Z",
     "durationSec": 653,
-    "viewCount": 580,
+    "viewCount": 596,
     "season": 1,
     "sides": [
       {
@@ -23606,12 +24166,12 @@
     "title": "MARVEL TOKON ▰ SOLIS (#1 Ranked Ms. Marvel) vs DRAGON (#2 Ranked Iron Man) ▰ High Level Gameplay",
     "publishedAt": "2026-11-14T02:00:20Z",
     "durationSec": 788,
-    "viewCount": 869,
+    "viewCount": 871,
     "season": 1,
     "sides": [
       {
         "player": "solis",
-        "handle": "SOLIS",
+        "handle": "Solis",
         "characters": [
           "ms-marvel",
           "phoenix-cyclops",
@@ -23716,7 +24276,7 @@
     "title": "MARVEL Tokon ▰ Tenma (P.Parker/P.Cyclops) vs Ray Monkey (Wolverine/P.Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-13T22:30:29Z",
     "durationSec": 520,
-    "viewCount": 579,
+    "viewCount": 580,
     "season": 1,
     "sides": [
       {
@@ -23788,7 +24348,7 @@
     "title": "MARVEL TOKON ▰ HOOKGANG (#1 Ranked P. Cyclops) vs GOTHAMPALADIN (Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-11-13T22:00:38Z",
     "durationSec": 624,
-    "viewCount": 1640,
+    "viewCount": 1650,
     "season": 1,
     "sides": [
       {
@@ -23886,7 +24446,7 @@
     "title": "MARVEL Tokon ▰ Tenma (P. Parker/P. Cyclops) vs Neosoul (P. Cyclops/Star-Lord) ▰ High Level Gameplay",
     "publishedAt": "2026-11-13T19:30:11Z",
     "durationSec": 547,
-    "viewCount": 2498,
+    "viewCount": 2501,
     "season": 1,
     "sides": [
       {
@@ -23958,7 +24518,7 @@
     "title": "MARVEL TOKON ▰ TERRGETA (#1 Ranked Danger) vs ITSV-STAR (Iron Man) ▰ High Level Gameplay",
     "publishedAt": "2026-11-13T18:00:06Z",
     "durationSec": 863,
-    "viewCount": 940,
+    "viewCount": 941,
     "season": 1,
     "sides": [
       {
@@ -24152,7 +24712,7 @@
     "title": "MARVEL Tokon ▰ Lucky (C.America/Spider-Man) vs BlueSkyGuy (Star-Lord/G.Rider) ▰ High Level Gameplay",
     "publishedAt": "2026-11-13T16:30:00Z",
     "durationSec": 739,
-    "viewCount": 1206,
+    "viewCount": 1208,
     "season": 1,
     "sides": [
       {
@@ -24224,7 +24784,7 @@
     "title": "MARVEL TOKON ▰ OPAL (#1 Ranked Magik) vs DANIEL (Captain America/P. Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-13T14:01:44Z",
     "durationSec": 870,
-    "viewCount": 319,
+    "viewCount": 320,
     "season": 1,
     "sides": [
       {
@@ -24395,7 +24955,7 @@
     "title": "MARVEL Tokon ▰ Neosoul (P.Cyclops/Star-Lord) vs MajinBurno (Champion/C.America) ▰High Level Gameplay",
     "publishedAt": "2026-11-13T10:25:26Z",
     "durationSec": 820,
-    "viewCount": 5052,
+    "viewCount": 5055,
     "season": 1,
     "sides": [
       {
@@ -24467,7 +25027,7 @@
     "title": "MARVEL TOKON ▰ KINGAFRICA (#1 Ranked Captain America) vs INZEM (Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-11-13T10:00:29Z",
     "durationSec": 976,
-    "viewCount": 1102,
+    "viewCount": 1126,
     "season": 1,
     "sides": [
       {
@@ -24559,7 +25119,7 @@
     "title": "MARVEL TOKON ▰ ADVANCED (#2 Ranked Iron Man) vs KOA (#1 Ranked Black Panther) ▰ High Level Gameplay",
     "publishedAt": "2026-11-13T06:00:36Z",
     "durationSec": 825,
-    "viewCount": 662,
+    "viewCount": 663,
     "season": 1,
     "sides": [
       {
@@ -24651,7 +25211,7 @@
     "title": "MARVEL TOKON ▰ UN0KOA (#1 Ranked Loki) vs JONNIE (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-13T02:00:24Z",
     "durationSec": 745,
-    "viewCount": 610,
+    "viewCount": 614,
     "season": 1,
     "sides": [
       {
@@ -24841,7 +25401,7 @@
     "title": "MARVEL Tokon ▰ Zentich (Black Panther/Star-Lord) vs HUEBERT (Loki/Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-11-12T21:00:36Z",
     "durationSec": 702,
-    "viewCount": 890,
+    "viewCount": 891,
     "season": 1,
     "sides": [
       {
@@ -25270,7 +25830,7 @@
     "title": "MARVEL TOKON ▰ PUNS (#3 Ranked Carnage) vs LUCKY (#4 Ranked Blade/P. Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-12T14:00:23Z",
     "durationSec": 821,
-    "viewCount": 612,
+    "viewCount": 613,
     "season": 1,
     "sides": [
       {
@@ -25369,7 +25929,7 @@
     "title": "MARVEL Tokon ▰ Zando (Phoenix Cyclops/Storm) vs ACNOLOGIA (Magik/B. Panther) ▰ High Level Gameplay",
     "publishedAt": "2026-11-12T12:09:01Z",
     "durationSec": 834,
-    "viewCount": 1117,
+    "viewCount": 1118,
     "season": 1,
     "sides": [
       {
@@ -25441,7 +26001,7 @@
     "title": "MARVEL TOKON ▰ TENMA (#2 Ranked Peni Parker) vs AJAXFIDELITY (Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-11-12T10:00:33Z",
     "durationSec": 1033,
-    "viewCount": 343,
+    "viewCount": 346,
     "season": 1,
     "sides": [
       {
@@ -25551,7 +26111,7 @@
     "title": "MARVEL Tokon ▰ Buss Lightyurr (Hulk/P. Cyclops) vs Maggie (P. Cyclops/Blade) ▰ High Level Gameplay",
     "publishedAt": "2026-11-12T08:44:40Z",
     "durationSec": 887,
-    "viewCount": 6102,
+    "viewCount": 6108,
     "season": 1,
     "sides": [
       {
@@ -25731,7 +26291,7 @@
     "title": "MARVEL TOKON ▰ KINGAFRICA (Phoenix Cyclops) vs DRAGON (#2 Ranked Iron Man) ▰ High Level Gameplay",
     "publishedAt": "2026-11-12T02:00:32Z",
     "durationSec": 1275,
-    "viewCount": 149655,
+    "viewCount": 153005,
     "season": 1,
     "sides": [
       {
@@ -25915,7 +26475,7 @@
     "title": "MARVEL TOKON ▰ SHIESTY (#1 Ranked Hulk) vs TA GIO (Magneto/P. Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-11T22:00:26Z",
     "durationSec": 520,
-    "viewCount": 2246,
+    "viewCount": 2354,
     "season": 1,
     "sides": [
       {
@@ -26381,7 +26941,7 @@
     "title": "MARVEL TOKON ▰ SHINKU (#1 Ranked Wolverine) vs PHON (P. Cyclops / B. Penther) ▰ High Level Gameplay",
     "publishedAt": "2026-11-11T14:00:35Z",
     "durationSec": 1171,
-    "viewCount": 13935,
+    "viewCount": 13974,
     "season": 1,
     "sides": [
       {
@@ -26623,7 +27183,7 @@
     "title": "MARVEL TOKON ▰ DRAGON (#2 Ranked Iron Man) vs PUNS (#3 Ranked Star-Lord) ▰ High Level Gameplay",
     "publishedAt": "2026-11-11T10:40:38Z",
     "durationSec": 1162,
-    "viewCount": 814,
+    "viewCount": 831,
     "season": 1,
     "sides": [
       {
@@ -26735,7 +27295,7 @@
     "title": "MARVEL TOKON ▰ SUIFUHEE (#3 Ranked Wolverine) vs (B. MASHERS (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-11T06:00:14Z",
     "durationSec": 665,
-    "viewCount": 752,
+    "viewCount": 764,
     "season": 1,
     "sides": [
       {
@@ -26807,7 +27367,7 @@
     "title": "MARVEL TOKON ▰ TA GIO (Magneto/Blade) vs LAVISH (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-11T02:00:29Z",
     "durationSec": 879,
-    "viewCount": 377,
+    "viewCount": 381,
     "season": 1,
     "sides": [
       {
@@ -27007,7 +27567,7 @@
     "title": "MARVEL TOKON ▰ KINGAFRICA (Phoenix Cyclops) vs SHIESTY (#1 Ranked Hulk) ▰ High Level Gameplay",
     "publishedAt": "2026-11-10T22:00:32Z",
     "durationSec": 862,
-    "viewCount": 1985,
+    "viewCount": 2037,
     "season": 1,
     "sides": [
       {
@@ -27189,7 +27749,7 @@
     "title": "MARVEL TOKON ▰ FCHAMP (#1 Ranked Black Panther) vs ZENAZUR (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-10T18:00:30Z",
     "durationSec": 664,
-    "viewCount": 380,
+    "viewCount": 382,
     "season": 1,
     "sides": [
       {
@@ -27359,7 +27919,7 @@
     "title": "MARVEL Tokon ▰ ACNOLOGIA (Magik/B.Panther) vs SasukeDavid (P.Cyclops/Star-Lord) ▰High Level Gameplay",
     "publishedAt": "2026-11-10T15:00:32Z",
     "durationSec": 777,
-    "viewCount": 2493,
+    "viewCount": 2496,
     "season": 1,
     "sides": [
       {
@@ -27529,7 +28089,7 @@
     "title": "MARVEL Tokon ▰ Hyde (Magik/Deadpool) vs Majin Burno (Champion/Captain America) ▰ High Level Gameplay",
     "publishedAt": "2026-11-10T12:00:33Z",
     "durationSec": 815,
-    "viewCount": 2526,
+    "viewCount": 2533,
     "season": 1,
     "sides": [
       {
@@ -27601,7 +28161,7 @@
     "title": "MARVEL TOKON ▰ TERRGETA (#1 Ranked Danger) vs HUGH MUNGUS (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-10T10:08:37Z",
     "durationSec": 648,
-    "viewCount": 2233,
+    "viewCount": 2259,
     "season": 1,
     "sides": [
       {
@@ -27673,7 +28233,7 @@
     "title": "MARVEL Tokon ▰ MFCR (Phoenix Cyclops/Spider-Man) vs Un0Koa (Loki/Blade) ▰ High Level Gameplay",
     "publishedAt": "2026-11-10T09:14:18Z",
     "durationSec": 858,
-    "viewCount": 1434,
+    "viewCount": 1437,
     "season": 1,
     "sides": [
       {
@@ -27745,7 +28305,7 @@
     "title": "MARVEL TOKON ▰ Mr.MARBEN (Ghost Rider) vs LYRAGOON (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-10T06:00:02Z",
     "durationSec": 1012,
-    "viewCount": 1258,
+    "viewCount": 1277,
     "season": 1,
     "sides": [
       {
@@ -28287,7 +28847,7 @@
     "title": "MARVEL TOKON ▰ PUNS (Champion/Dead Pool) vs LUCK (Phoenix Cyclops/Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-11-09T18:00:36Z",
     "durationSec": 1471,
-    "viewCount": 988,
+    "viewCount": 1027,
     "season": 1,
     "sides": [
       {
@@ -28361,7 +28921,7 @@
     "title": "MARVEL Tokon ▰ Terrgeta (Danger/Star-Lord) vs Shiesty (Hulk/Doctor Doom) ▰ High Level Gameplay",
     "publishedAt": "2026-11-09T15:30:28Z",
     "durationSec": 752,
-    "viewCount": 3975,
+    "viewCount": 3977,
     "season": 1,
     "sides": [
       {
@@ -28433,7 +28993,7 @@
     "title": "MARVEL TOKON ▰ NITRO (Magik/Iron Man) vs MOKU (Phoenix Cyclops/Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-11-09T14:01:23Z",
     "durationSec": 917,
-    "viewCount": 597,
+    "viewCount": 598,
     "season": 1,
     "sides": [
       {
@@ -28781,7 +29341,7 @@
     "title": "MARVEL TOKON ▰ ADVANCED (#1 Ranked Iron Man) vs LUCKY (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-09T06:00:24Z",
     "durationSec": 881,
-    "viewCount": 2914,
+    "viewCount": 2936,
     "season": 1,
     "sides": [
       {
@@ -28879,7 +29439,7 @@
     "title": "MARVEL TOKON ▰ SHINKU (#1 Ranked Wolverine) vs PHON (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-09T02:00:15Z",
     "durationSec": 648,
-    "viewCount": 765,
+    "viewCount": 775,
     "season": 1,
     "sides": [
       {
@@ -28977,7 +29537,7 @@
     "title": "MARVEL TOKON ▰ ZANDO (#2 Ranked Phoenix Cyclops) vs SHIETY (#1 Ranked Hulk) ▰ High Level Gameplay",
     "publishedAt": "2026-11-08T22:00:24Z",
     "durationSec": 826,
-    "viewCount": 918,
+    "viewCount": 920,
     "season": 1,
     "sides": [
       {
@@ -29088,7 +29648,7 @@
     "title": "MARVEL Tokon ▰ Ghost of Evo (Storm/B.Panther) vs Kingafrica (P.Cyclops/C.America) ▰ High Level play",
     "publishedAt": "2026-11-08T22:00:24Z",
     "durationSec": 789,
-    "viewCount": 5325,
+    "viewCount": 5327,
     "season": 1,
     "sides": [
       {
@@ -29232,7 +29792,7 @@
     "title": "TOKON ▰ BLUE SKY GUY (Phoenix Cyclops) vs (Champion) MAJIN BURNO 👊[MARVEL TŌKON: Fighting Souls]",
     "publishedAt": "2026-11-08T18:17:08Z",
     "durationSec": 575,
-    "viewCount": 821,
+    "viewCount": 822,
     "season": 1,
     "sides": [
       {
@@ -29498,7 +30058,7 @@
     "title": "MARVEL TOKON ▰ HYDE (Phoenix Cyclops/Magik) vs TENMA (#2 Ranked Peni Parker) ▰ High Level Gameplay",
     "publishedAt": "2026-11-08T14:00:13Z",
     "durationSec": 596,
-    "viewCount": 670,
+    "viewCount": 672,
     "season": 1,
     "sides": [
       {
@@ -29591,7 +30151,7 @@
     "title": "MARVEL Tokon ▰ Hyde (Phoenix Cyclops/Magik) vs HUEBERT (Loki/Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-11-08T12:45:38Z",
     "durationSec": 480,
-    "viewCount": 5669,
+    "viewCount": 5676,
     "season": 1,
     "sides": [
       {
@@ -29774,7 +30334,7 @@
     "title": "MARVEL Tokon ▰ Maze (Magik/Storm) vs Kingafrica (Phoenix Cyclops/C. America) ▰ High Level Gameplay",
     "publishedAt": "2026-11-08T09:45:35Z",
     "durationSec": 710,
-    "viewCount": 4035,
+    "viewCount": 4036,
     "season": 1,
     "sides": [
       {
@@ -29846,7 +30406,7 @@
     "title": "MARVEL TOKON ▰ HUEBERT (#2 Ranked Loki) vs HOOPLAH (#3 Ranked Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-11-08T06:00:18Z",
     "durationSec": 831,
-    "viewCount": 407,
+    "viewCount": 410,
     "season": 1,
     "sides": [
       {
@@ -30027,7 +30587,7 @@
     "title": "MARVEL TOKON ▰ DRAGON (#2 Ranked Iron Man) vs KINGAFRICA (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-07T22:22:19Z",
     "durationSec": 888,
-    "viewCount": 844,
+    "viewCount": 847,
     "season": 1,
     "sides": [
       {
@@ -30291,7 +30851,7 @@
     "title": "MARVEL Tokon ▰ Dragon (Iron-Man/Storm) vs Kingafrica (P. Cyclops/C. America) ▰ High Level Gameplay",
     "publishedAt": "2026-11-07T18:00:34Z",
     "durationSec": 723,
-    "viewCount": 9512,
+    "viewCount": 9513,
     "season": 1,
     "sides": [
       {
@@ -30473,7 +31033,7 @@
     "title": "MARVEL Tokon ▰ Senshi (Black Panther/Magneto) vs Opal (Phoenix Cyclops/Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-11-07T15:00:20Z",
     "durationSec": 823,
-    "viewCount": 8411,
+    "viewCount": 8414,
     "season": 1,
     "sides": [
       {
@@ -30545,7 +31105,7 @@
     "title": "MARVEL TOKON ▰ ADVANCED (#1 Ranked Iron Man) vs ANGRY BIRDS (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-07T14:00:04Z",
     "durationSec": 803,
-    "viewCount": 554,
+    "viewCount": 558,
     "season": 1,
     "sides": [
       {
@@ -30646,7 +31206,7 @@
     "title": "MARVEL Tokon ▰ Zando (P. Cyclops/Storm) vs Suifuhee (Wolverine/P. Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-07T12:00:05Z",
     "durationSec": 847,
-    "viewCount": 4757,
+    "viewCount": 4758,
     "season": 1,
     "sides": [
       {
@@ -31011,7 +31571,7 @@
     "title": "MARVEL TOKON ▰ ZANDO (#2 Ranked P. Cyclops) vs VERIX (#1 Ranked Ghost Rider) ▰ High Level Gameplay",
     "publishedAt": "2026-11-07T02:00:31Z",
     "durationSec": 1239,
-    "viewCount": 956,
+    "viewCount": 959,
     "season": 1,
     "sides": [
       {
@@ -31123,7 +31683,7 @@
     "title": "MARVEL TOKON ▰ BLUESKYGUY (Phoenix Cyclops) vs FREEJOELESS (Ms. Marvel) ▰ High Level Gameplay",
     "publishedAt": "2026-11-06T22:00:10Z",
     "durationSec": 767,
-    "viewCount": 736,
+    "viewCount": 741,
     "season": 1,
     "sides": [
       {
@@ -31386,7 +31946,7 @@
     "title": "MARVEL TOKON ▰ PUNS (#3 Ranked Carnage) vs LUCKY (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-06T18:00:06Z",
     "durationSec": 673,
-    "viewCount": 3654,
+    "viewCount": 3656,
     "season": 1,
     "sides": [
       {
@@ -31557,7 +32117,7 @@
     "title": "MARVEL TOKON ▰ HOOKGANG (#1 Ranked Phoenix Cyclops) vs ANTHONY (Iron Man) ▰ High Level Gameplay",
     "publishedAt": "2026-11-06T14:19:20Z",
     "durationSec": 845,
-    "viewCount": 10336,
+    "viewCount": 10368,
     "season": 1,
     "sides": [
       {
@@ -31669,7 +32229,7 @@
     "title": "MARVEL Tokon ▰ Dragon (Iron-Man/Storm) vs HookGangGod (P. Cyclops/Deadpool) ▰ High Level Gameplay",
     "publishedAt": "2026-11-06T13:00:26Z",
     "durationSec": 741,
-    "viewCount": 14147,
+    "viewCount": 14150,
     "season": 1,
     "sides": [
       {
@@ -31741,7 +32301,7 @@
     "title": "MARVEL Tokon ▰ Hyde (Magik/Deadpool) vs Kingafrica (P. Cyclops/C. America) ▰ High Level Gameplay",
     "publishedAt": "2026-11-06T10:37:23Z",
     "durationSec": 729,
-    "viewCount": 6986,
+    "viewCount": 6988,
     "season": 1,
     "sides": [
       {
@@ -31813,7 +32373,7 @@
     "title": "MARVEL TOKON ▰ BLUESKYGUY (Star-Lord) vs HYDE (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-06T10:16:43Z",
     "durationSec": 926,
-    "viewCount": 896,
+    "viewCount": 902,
     "season": 1,
     "sides": [
       {
@@ -31885,7 +32445,7 @@
     "title": "MARVEL TOKON ▰ ZEDD (#1 Ranked Danger) vs CADDYLUKE (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-06T06:00:05Z",
     "durationSec": 683,
-    "viewCount": 3153,
+    "viewCount": 3177,
     "season": 1,
     "sides": [
       {
@@ -32094,7 +32654,7 @@
     "title": "MARVEL Tokon ▰ Opal (Phoenix Cyclops/Storm) vs Verix (Phoenix Cyclops/G.Rider) ▰ High Level Gameplay",
     "publishedAt": "2026-11-05T22:00:17Z",
     "durationSec": 864,
-    "viewCount": 3966,
+    "viewCount": 3968,
     "season": 1,
     "sides": [
       {
@@ -32429,7 +32989,7 @@
     "title": "MARVEL TOKON ▰ ADVANCED (#2 Ranked Iron Man) vs PHON (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-05T18:00:22Z",
     "durationSec": 862,
-    "viewCount": 2101,
+    "viewCount": 2113,
     "season": 1,
     "sides": [
       {
@@ -32520,7 +33080,7 @@
     "title": "MARVEL Tokon ▰ Zando (Phoenix Cyclops/Storm) vs Verix (Ghost Rider/C. America) ▰ High Level Gameplay",
     "publishedAt": "2026-11-05T16:00:14Z",
     "durationSec": 818,
-    "viewCount": 5334,
+    "viewCount": 5336,
     "season": 1,
     "sides": [
       {
@@ -32847,7 +33407,7 @@
     "title": "MARVEL TOKON ▰ TA GIO (Magneto/Blade) vs TIEMPO (Phoenix Cyclops/Blade) ▰ High Level Gameplay",
     "publishedAt": "2026-11-05T10:00:10Z",
     "durationSec": 908,
-    "viewCount": 9748,
+    "viewCount": 9755,
     "season": 1,
     "sides": [
       {
@@ -32947,7 +33507,7 @@
     "title": "MARVEL TOKON ▰ PHON (Phoenix Cyclops/Storm) vs CHANKLA (Magik/Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-11-05T06:00:36Z",
     "durationSec": 515,
-    "viewCount": 4621,
+    "viewCount": 4634,
     "season": 1,
     "sides": [
       {
@@ -33047,7 +33607,7 @@
     "title": "MARVEL TOKON ▰ BURNO (#1 Ranked Champion) vs FURIOUS (#2 Ranked Champion) ▰ High Level Gameplay",
     "publishedAt": "2026-11-05T02:00:07Z",
     "durationSec": 693,
-    "viewCount": 943,
+    "viewCount": 953,
     "season": 1,
     "sides": [
       {
@@ -33243,7 +33803,7 @@
     "title": "TOKON ▰ MAJIN BURNO (Champion) vs (Danger) LOVEROF 👊[MARVEL TŌKON: Fighting Souls]",
     "publishedAt": "2026-11-04T21:03:06Z",
     "durationSec": 796,
-    "viewCount": 557,
+    "viewCount": 558,
     "season": 1,
     "sides": [
       {
@@ -33585,7 +34145,7 @@
     "title": "MARVEL TOKON ▰ RODA (#2 Ranked Wolverine) vs CHINO (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-04T14:00:18Z",
     "durationSec": 881,
-    "viewCount": 808,
+    "viewCount": 811,
     "season": 1,
     "sides": [
       {
@@ -33697,7 +34257,7 @@
     "title": "MARVEL Tokon ▰ Hyde (Phoenix Cyclops/Magik) vs Shiesty (Hulk/Doctor Doom) ▰ High Level Gameplay",
     "publishedAt": "2026-11-04T12:46:56Z",
     "durationSec": 671,
-    "viewCount": 7104,
+    "viewCount": 7106,
     "season": 1,
     "sides": [
       {
@@ -33769,7 +34329,7 @@
     "title": "MARVEL TOKON ▰ HOOKGANG (#1 Ranked Phoenix Cyclops) vs K7 (Doctor Doom) ▰ High Level Gameplay",
     "publishedAt": "2026-11-04T10:00:15Z",
     "durationSec": 822,
-    "viewCount": 8745,
+    "viewCount": 8793,
     "season": 1,
     "sides": [
       {
@@ -33913,7 +34473,7 @@
     "title": "MARVEL TOKON ▰ PERFECT LEGEND (Magneto) vs KYRMZON (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-04T06:00:00Z",
     "durationSec": 631,
-    "viewCount": 854,
+    "viewCount": 865,
     "season": 1,
     "sides": [
       {
@@ -34023,7 +34583,7 @@
     "title": "MARVEL TOKON ▰ GROPIS (#1 Ranked Carnage) vs ZANDO (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-04T02:00:02Z",
     "durationSec": 777,
-    "viewCount": 823,
+    "viewCount": 827,
     "season": 1,
     "sides": [
       {
@@ -34121,7 +34681,7 @@
     "title": "MARVEL Tokon ▰ Lemon (Phoenix Cyclops/Storm) vs Yosep (Peni Parker/Loki) ▰ High Level Gameplay",
     "publishedAt": "2026-11-03T22:00:19Z",
     "durationSec": 798,
-    "viewCount": 3439,
+    "viewCount": 3442,
     "season": 1,
     "sides": [
       {
@@ -34193,7 +34753,7 @@
     "title": "MARVEL TOKON ▰ DIAPHONE (Phoenix Cyclops) vs HAMMA (Dead Pool) ▰ High Level Gameplay",
     "publishedAt": "2026-11-03T22:00:08Z",
     "durationSec": 691,
-    "viewCount": 687,
+    "viewCount": 688,
     "season": 1,
     "sides": [
       {
@@ -34411,7 +34971,7 @@
     "title": "TOKON ▰ MAJIN BURNO (Champion) vs (Phoenix Cyclops) NEOSOUL 👊[MARVEL TŌKON: Fighting Souls]",
     "publishedAt": "2026-11-03T19:10:10Z",
     "durationSec": 566,
-    "viewCount": 2843,
+    "viewCount": 2845,
     "season": 1,
     "sides": [
       {
@@ -34591,7 +35151,7 @@
     "title": "MARVEL TOKON ▰ PUNS (#3 Ranked Ghost Rider) vs LUCKY (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-03T18:00:27Z",
     "durationSec": 920,
-    "viewCount": 3345,
+    "viewCount": 3447,
     "season": 1,
     "sides": [
       {
@@ -34761,7 +35321,7 @@
     "title": "MARVEL TOKON ▰ HOOKGANG (#2 Ranked Phoenix Cyclops) vs FURIOUS (Champion) ▰ High Level Gameplay",
     "publishedAt": "2026-11-03T14:00:10Z",
     "durationSec": 701,
-    "viewCount": 4363,
+    "viewCount": 4370,
     "season": 1,
     "sides": [
       {
@@ -34923,7 +35483,7 @@
     "title": "MARVEL Tokon ▰ F. Champ (Phoenix Cyclops/B. Panther) vs Shiesty (Hulk/D. Doom) ▰ High Level Gameplay",
     "publishedAt": "2026-11-03T10:29:23Z",
     "durationSec": 851,
-    "viewCount": 6520,
+    "viewCount": 6521,
     "season": 1,
     "sides": [
       {
@@ -34995,7 +35555,7 @@
     "title": "MARVEL TOKON ▰ NYChrisG (Phoenix Cyclops) vs MjKURASE (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-03T10:04:38Z",
     "durationSec": 799,
-    "viewCount": 892,
+    "viewCount": 899,
     "season": 1,
     "sides": [
       {
@@ -35093,7 +35653,7 @@
     "title": "MARVEL TOKON ▰ BLUESKYGUY (Phoenix Cyclops) vs SHIESTY (#1 Ranked Hulk) ▰ High Level Gameplay",
     "publishedAt": "2026-11-03T06:00:03Z",
     "durationSec": 843,
-    "viewCount": 686,
+    "viewCount": 687,
     "season": 1,
     "sides": [
       {
@@ -35203,7 +35763,7 @@
     "title": "MARVEL TOKON ▰ FCHAMPRYAN (Black Panther) vs DIAPHONE (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-03T02:00:19Z",
     "durationSec": 688,
-    "viewCount": 627,
+    "viewCount": 631,
     "season": 1,
     "sides": [
       {
@@ -35301,7 +35861,7 @@
     "title": "MARVEL Tokon ▰ F. Champ (P. Cyclops/B. Panther) vs Diaphone (P. Cyclops/Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-11-02T23:27:37Z",
     "durationSec": 694,
-    "viewCount": 4352,
+    "viewCount": 4351,
     "season": 1,
     "sides": [
       {
@@ -35373,7 +35933,7 @@
     "title": "MARVEL TOKON ▰ ZANDO (Phoenix Cyclops) vs LGR (Danger) ▰ High Level Gameplay",
     "publishedAt": "2026-11-02T22:00:29Z",
     "durationSec": 878,
-    "viewCount": 499,
+    "viewCount": 500,
     "season": 1,
     "sides": [
       {
@@ -35486,7 +36046,7 @@
     "title": "MARVEL TOKON ▰ MjKURASE (Phoenix Cyclops) vs WINRAR (Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-11-02T18:00:35Z",
     "durationSec": 796,
-    "viewCount": 1109,
+    "viewCount": 1110,
     "season": 1,
     "sides": [
       {
@@ -36022,7 +36582,7 @@
     "title": "MARVEL TOKON ▰ KINGAFRICA (Captain America) vs LYRAGOON (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-02T13:15:28Z",
     "durationSec": 619,
-    "viewCount": 15024,
+    "viewCount": 15116,
     "season": 1,
     "sides": [
       {
@@ -36292,7 +36852,7 @@
     "title": "MARVEL Tokon ▰ Hyde (P. Cyclops/Magik) vs HookGangGod (Phoenix Cyclops/Deadpool) ▰ Tokon DLC day 1",
     "publishedAt": "2026-11-02T11:36:07Z",
     "durationSec": 590,
-    "viewCount": 1628,
+    "viewCount": 1629,
     "season": 1,
     "sides": [
       {
@@ -36364,7 +36924,7 @@
     "title": "MARVEL Tokon ▰ HookGangGod (P.Cyclops/Deadpool) vs Freejoeless (Ms. Marvel/D.Doom) ▰ Tokon DLC day 1",
     "publishedAt": "2026-11-02T10:48:48Z",
     "durationSec": 566,
-    "viewCount": 2042,
+    "viewCount": 2047,
     "season": 1,
     "sides": [
       {
@@ -36436,7 +36996,7 @@
     "title": "MARVEL TOKON ▰ LYRAGOON (Phoenix Cyclops) vs PoppyJan (Phoenix Cyclops) ▰ High Level Gameplay",
     "publishedAt": "2026-11-02T10:31:58Z",
     "durationSec": 775,
-    "viewCount": 7407,
+    "viewCount": 7411,
     "season": 1,
     "sides": [
       {
@@ -36534,7 +37094,7 @@
     "title": "MARVEL TOKON ▰ PUNS (Ghost Rider/Magneto) vs LUCKY (Star-Lord/Blade) ▰ High Level Gameplay",
     "publishedAt": "2026-11-01T22:00:12Z",
     "durationSec": 720,
-    "viewCount": 371,
+    "viewCount": 373,
     "season": 1,
     "sides": [
       {
@@ -36706,7 +37266,7 @@
     "title": "MARVEL TOKON ▰ KINGAFRICA (Captain America) vs QUEENKOA (Black Panther) ▰ High Level Gameplay",
     "publishedAt": "2026-11-01T14:00:12Z",
     "durationSec": 690,
-    "viewCount": 278,
+    "viewCount": 279,
     "season": 1,
     "sides": [
       {
@@ -36888,7 +37448,7 @@
     "title": "MARVEL TOKON ▰ SLASH (#2 Ranked DeadPool) vs SUIRUUYDAN (Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-10-31T18:00:21Z",
     "durationSec": 1186,
-    "viewCount": 539,
+    "viewCount": 541,
     "season": 1,
     "sides": [
       {
@@ -37095,7 +37655,7 @@
     "title": "MARVEL TOKON ▰ ADVANCED (#2 Ranked Iron Man) vs HOKAGE (Wolverine) ▰ High Level Gameplay",
     "publishedAt": "2026-10-31T10:00:04Z",
     "durationSec": 686,
-    "viewCount": 2154,
+    "viewCount": 2160,
     "season": 1,
     "sides": [
       {
@@ -37316,7 +37876,7 @@
     "title": "MARVEL TOKON ▰ FENRITTI (Magik/Magneto) vs SOLDIERS (Captain America/Magneto) ▰ High Level Gameplay",
     "publishedAt": "2026-10-30T18:00:34Z",
     "durationSec": 689,
-    "viewCount": 859,
+    "viewCount": 860,
     "season": 1,
     "sides": [
       {
@@ -37525,7 +38085,7 @@
     "title": "MARVEL TOKON ▰ MAJIN BURNO (#1 Ranked Champion) vs DR. MARVEL (Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-10-30T14:00:21Z",
     "durationSec": 761,
-    "viewCount": 323,
+    "viewCount": 327,
     "season": 1,
     "sides": [
       {
@@ -37633,7 +38193,7 @@
     "title": "MARVEL TOKON ▰ BLUESKYGUY (#1 Ranked Ghost Rider) vs HYDE (DeadPool Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-10-29T22:00:29Z",
     "durationSec": 720,
-    "viewCount": 611,
+    "viewCount": 617,
     "season": 1,
     "sides": [
       {
@@ -38357,7 +38917,7 @@
     "title": "MARVEL TOKON ▰ KINGAFRICA (#1 Ranked Captain America) vs PUNS (Star-Lord) ▰ High Level Gameplay",
     "publishedAt": "2026-10-28T14:00:30Z",
     "durationSec": 736,
-    "viewCount": 3064,
+    "viewCount": 3092,
     "season": 1,
     "sides": [
       {
@@ -38561,7 +39121,7 @@
     "title": "MARVEL TOKON ▰ TENMA (#2 Ranked Peni Parker) vs COLD (#4 Ranked Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-10-27T22:00:32Z",
     "durationSec": 851,
-    "viewCount": 392,
+    "viewCount": 393,
     "season": 1,
     "sides": [
       {
@@ -38653,7 +39213,7 @@
     "title": "MARVEL TOKON ▰ MAJIN BURNO (#1 Ranked Champion) vs LINCOIN (Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-10-27T18:06:05Z",
     "durationSec": 646,
-    "viewCount": 760,
+    "viewCount": 764,
     "season": 1,
     "sides": [
       {
@@ -38950,7 +39510,7 @@
     "title": "MARVEL TOKON ▰ K7 (#3 Ranked Doctor Doom) vs PHON (Black Panther) ▰ High Level Gameplay",
     "publishedAt": "2026-10-26T22:15:27Z",
     "durationSec": 789,
-    "viewCount": 1103,
+    "viewCount": 1106,
     "season": 1,
     "sides": [
       {
@@ -39118,7 +39678,7 @@
     "title": "MARVEL TOKON ▰ DANGER (Green Goblin Storm) vs PSALM (Peni Parker Loki) ▰ High Level Gameplay",
     "publishedAt": "2026-10-26T19:06:39Z",
     "durationSec": 792,
-    "viewCount": 575,
+    "viewCount": 580,
     "season": 1,
     "sides": [
       {
@@ -39428,7 +39988,7 @@
     "title": "MARVEL TOKON ▰ LEEK7 (#1 Ranked Doctor Doom) vs ELLIAGAH (Captain America) ▰ High Level Gameplay",
     "publishedAt": "2026-10-25T22:00:16Z",
     "durationSec": 794,
-    "viewCount": 567,
+    "viewCount": 568,
     "season": 1,
     "sides": [
       {
@@ -39634,7 +40194,7 @@
     "title": "MARVEL TOKON ▰ TENMA (#2 Ranked Peni Parker) vs NAIRE (Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-10-25T10:33:40Z",
     "durationSec": 740,
-    "viewCount": 432,
+    "viewCount": 433,
     "season": 1,
     "sides": [
       {
@@ -39843,7 +40403,7 @@
     "title": "MARVEL TOKON ▰ MAJIN BRUNO (#1 Ranked Champion) vs PINGUS (Wolverine) ▰ High Level Gameplay",
     "publishedAt": "2026-10-24T18:00:37Z",
     "durationSec": 651,
-    "viewCount": 599,
+    "viewCount": 604,
     "season": 1,
     "sides": [
       {
@@ -39953,7 +40513,7 @@
     "title": "MARVEL TOKON ▰ KINGAFRICA (Captain America) vs CLOVER (Captain America) ▰ High Level Gameplay",
     "publishedAt": "2026-10-24T14:33:36Z",
     "durationSec": 883,
-    "viewCount": 1380,
+    "viewCount": 1397,
     "season": 1,
     "sides": [
       {
@@ -40053,7 +40613,7 @@
     "title": "MARVEL TOKON ▰ ADVANCED (#1 Ranked Iron Man) vs CADDYLUKE (Ghost Rider) ▰ High Level Gameplay",
     "publishedAt": "2026-10-24T10:00:26Z",
     "durationSec": 656,
-    "viewCount": 499,
+    "viewCount": 502,
     "season": 1,
     "sides": [
       {
@@ -40145,7 +40705,7 @@
     "title": "MARVEL TOKON ▰ TENMA (#2 Ranked Peni Parker) vs MrCHUPY (#4 Ranked Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-10-23T22:00:12Z",
     "durationSec": 856,
-    "viewCount": 442,
+    "viewCount": 444,
     "season": 1,
     "sides": [
       {
@@ -40405,7 +40965,7 @@
     "title": "MARVEL TOKON ▰ TEMNA (#2 Ranked Peni Paker) vs SHIESTY (#1 Ranked Hulk) ▰ High Level Gameplay",
     "publishedAt": "2026-10-23T14:00:33Z",
     "durationSec": 702,
-    "viewCount": 343,
+    "viewCount": 345,
     "season": 1,
     "sides": [
       {
@@ -40613,7 +41173,7 @@
     "title": "MARVEL TOKON ▰ MrCHUPY (#3 Ranked Carnage) vs SonicXD (Iron Man) ▰ High Level Gameplay",
     "publishedAt": "2026-10-22T22:00:30Z",
     "durationSec": 681,
-    "viewCount": 1025,
+    "viewCount": 1028,
     "season": 1,
     "sides": [
       {
@@ -40725,7 +41285,7 @@
     "title": "MARVEL TOKON ▰ CLOVER (#1 Ranked Captain America) vs NAIRE (Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-10-22T18:00:04Z",
     "durationSec": 717,
-    "viewCount": 836,
+    "viewCount": 844,
     "season": 1,
     "sides": [
       {
@@ -41018,7 +41578,7 @@
     "title": "MARVEL TOKON ▰ NITRO (Magik/Black Panther) vs INZEM (Spider-Man/Green Goblin) ▰ High Level Gameplay",
     "publishedAt": "2026-10-21T22:00:38Z",
     "durationSec": 777,
-    "viewCount": 827,
+    "viewCount": 828,
     "season": 1,
     "sides": [
       {
@@ -41228,7 +41788,7 @@
     "title": "MARVEL TOKON ▰ TENMA (#2 Ranked Peni Parker) vs AJAXFIDELITY (Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-10-21T18:00:06Z",
     "durationSec": 728,
-    "viewCount": 405,
+    "viewCount": 406,
     "season": 1,
     "sides": [
       {
@@ -41339,7 +41899,7 @@
     "title": "MARVEL TOKON ▰ ADVANCED (#1 Ranked Iron Man) vs MARKTOKON (DeadPool) ▰ High Level Gameplay",
     "publishedAt": "2026-10-21T14:00:29Z",
     "durationSec": 823,
-    "viewCount": 1157,
+    "viewCount": 1158,
     "season": 1,
     "sides": [
       {
@@ -41437,7 +41997,7 @@
     "title": "MARVEL TOKON ▰ GROPIS (#1 Ranked Carnage) vs PROTO (Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-10-21T10:00:05Z",
     "durationSec": 823,
-    "viewCount": 334,
+    "viewCount": 335,
     "season": 1,
     "sides": [
       {
@@ -41713,7 +42273,7 @@
     "title": "MARVEL TOKON ▰ SHIESTY (#1 Ranked Hulk) vs GHOSTOFEVO (Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-10-20T18:00:36Z",
     "durationSec": 600,
-    "viewCount": 449,
+    "viewCount": 450,
     "season": 1,
     "sides": [
       {
@@ -41821,7 +42381,7 @@
     "title": "MARVEL TOKON ▰ PUNS (#1 Ranked Star-Lord) vs JONNIE (DeadPool) ▰ High Level Gameplay",
     "publishedAt": "2026-10-20T14:00:20Z",
     "durationSec": 723,
-    "viewCount": 324,
+    "viewCount": 325,
     "season": 1,
     "sides": [
       {
@@ -41912,7 +42472,7 @@
     "title": "MARVEL TOKON ▰ FCHAMPRYAN (Black Panther) vs KINGAFRICA (Captain America) ▰ High Level Gameplay",
     "publishedAt": "2026-10-20T10:00:39Z",
     "durationSec": 692,
-    "viewCount": 562,
+    "viewCount": 564,
     "season": 1,
     "sides": [
       {
@@ -42217,7 +42777,7 @@
     "title": "MARVEL TOKON ▰ HOOPLAH (#3 Ranked Carnage) vs RAYMONKEY (Wolverine) ▰ High Level Gameplay",
     "publishedAt": "2026-10-19T18:00:14Z",
     "durationSec": 903,
-    "viewCount": 358,
+    "viewCount": 360,
     "season": 1,
     "sides": [
       {
@@ -42604,7 +43164,7 @@
     "title": "MARVEL TOKON ▰ MAJIN BURNO (#1 Ranked Champion) vs MONSTA (Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-10-18T18:00:07Z",
     "durationSec": 814,
-    "viewCount": 1684,
+    "viewCount": 1712,
     "season": 1,
     "sides": [
       {
@@ -42825,7 +43385,7 @@
     "title": "MARVEL TOKON ▰ ADVANCED (#1 Ranked Iron Man) vs COLD (#4 Ranked Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-10-18T10:04:43Z",
     "durationSec": 873,
-    "viewCount": 980,
+    "viewCount": 984,
     "season": 1,
     "sides": [
       {
@@ -42923,7 +43483,7 @@
     "title": "MARVEL TOKON ▰ SHIESTY (#1 Ranked Hulk) vs BOYMANGUY (Wolverine) ▰ High Level Gameplay",
     "publishedAt": "2026-10-17T22:00:22Z",
     "durationSec": 813,
-    "viewCount": 1701,
+    "viewCount": 1702,
     "season": 1,
     "sides": [
       {
@@ -43241,7 +43801,7 @@
     "title": "MARVEL TOKON ▰ HYDE (#2 Ranked Magik) vs LUCKY (#4 Ranked Star-Lord) ▰ High Level Gameplay",
     "publishedAt": "2026-10-17T10:00:08Z",
     "durationSec": 873,
-    "viewCount": 916,
+    "viewCount": 917,
     "season": 1,
     "sides": [
       {
@@ -43967,7 +44527,7 @@
     "title": "TOKON ▰ FURIOUS (Champion) vs (Spider-Man) KIROZN 👊[MARVEL TŌKON: Fighting Souls]",
     "publishedAt": "2026-10-15T20:06:55Z",
     "durationSec": 574,
-    "viewCount": 495,
+    "viewCount": 497,
     "season": 1,
     "sides": [
       {
@@ -44075,7 +44635,7 @@
     "title": "MARVEL TOKON ▰ NITRO (Magik) vs KINGAFRICA (#3 Ranked Captain America) ▰ High Level Gameplay",
     "publishedAt": "2026-10-15T18:00:28Z",
     "durationSec": 731,
-    "viewCount": 995,
+    "viewCount": 997,
     "season": 1,
     "sides": [
       {
@@ -45070,7 +45630,7 @@
     "title": "MARVEL TOKON ▰ PHON (#1 Ranked Black Panther) vs SHIESTY (#1 Ranked Hulk) ▰ High Level Gameplay",
     "publishedAt": "2026-10-14T14:57:42Z",
     "durationSec": 689,
-    "viewCount": 550,
+    "viewCount": 553,
     "season": 1,
     "sides": [
       {
@@ -45160,7 +45720,7 @@
     "title": "MARVEL TOKON ▰ GR7 (Peni Parker/DeadPool) vs DADPOOL (Magik/StarLord) ▰ High Level Gameplay",
     "publishedAt": "2026-10-14T10:00:28Z",
     "durationSec": 481,
-    "viewCount": 303,
+    "viewCount": 304,
     "season": 1,
     "sides": [
       {
@@ -45273,7 +45833,7 @@
     "title": "MARVEL TOKON ▰ MAJIN BURNO (#1 Ranked Hulk) vs RAGER (Black Panther) ▰ High Level Gameplay",
     "publishedAt": "2026-10-13T22:00:00Z",
     "durationSec": 686,
-    "viewCount": 1112,
+    "viewCount": 1123,
     "season": 1,
     "sides": [
       {
@@ -45474,7 +46034,7 @@
     "title": "MARVEL TOKON ▰ HOOKGANG (#1 Ranked Blade) vs CLOVER (Captain America) ▰ High Level Gameplay",
     "publishedAt": "2026-10-13T18:02:38Z",
     "durationSec": 510,
-    "viewCount": 540,
+    "viewCount": 541,
     "season": 1,
     "sides": [
       {
@@ -45788,7 +46348,7 @@
     "title": "MARVEL TOKON ▰ DOSHI (Dead Pool/Magik) vs UZO (Peni Parker/Magneto) ▰ High Level Gameplay",
     "publishedAt": "2026-10-12T18:00:11Z",
     "durationSec": 697,
-    "viewCount": 511,
+    "viewCount": 512,
     "season": 1,
     "sides": [
       {
@@ -45999,7 +46559,7 @@
     "title": "MARVEL TOKON ▰ CLOVER (#1 Ranked Captain America) vs RODA (Wolverine) ▰ High Level Gameplay",
     "publishedAt": "2026-10-12T14:00:31Z",
     "durationSec": 555,
-    "viewCount": 499,
+    "viewCount": 500,
     "season": 1,
     "sides": [
       {
@@ -46405,7 +46965,7 @@
     "title": "MARVEL TOKON ▰ EKRAM (#2 Ranked Champion) vs PUMPER (Black Panther) ▰ High Level Gameplay",
     "publishedAt": "2026-10-11T18:00:13Z",
     "durationSec": 934,
-    "viewCount": 374,
+    "viewCount": 377,
     "season": 1,
     "sides": [
       {
@@ -46723,7 +47283,7 @@
     "title": "MARVEL TOKON ▰ HUEBERT (#2 Ranked Loki) vs RODA (#3 Ranked Wolverine) ▰ High Level Gameplay",
     "publishedAt": "2026-10-10T22:00:17Z",
     "durationSec": 605,
-    "viewCount": 600,
+    "viewCount": 603,
     "season": 1,
     "sides": [
       {
@@ -46930,7 +47490,7 @@
     "title": "MARVEL TOKON ▰ SONICFOX (Spider-Man) vs INZEM (Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-10-10T18:00:27Z",
     "durationSec": 755,
-    "viewCount": 348,
+    "viewCount": 349,
     "season": 1,
     "sides": [
       {
@@ -47124,7 +47684,7 @@
     "title": "MARVEL TOKON ▰ GR7 (#3 Ranked Peni Parker) vs GHOSTOFEVO (Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-10-10T14:00:04Z",
     "durationSec": 791,
-    "viewCount": 518,
+    "viewCount": 519,
     "season": 1,
     "sides": [
       {
@@ -47234,7 +47794,7 @@
     "title": "MARVEL TOKON ▰ KAX444 (#1 Ranked Danger) vs HAKANAKI (Ms. Marvel) ▰ High Level Gameplay",
     "publishedAt": "2026-10-10T10:00:16Z",
     "durationSec": 473,
-    "viewCount": 707,
+    "viewCount": 711,
     "season": 1,
     "sides": [
       {
@@ -48170,7 +48730,7 @@
     "title": "MARVEL TOKON ▰ TENMA (#2 Ranked Peni Parker) vs AENZI (Dead Pool) ▰ High Level Gameplay",
     "publishedAt": "2026-10-08T22:00:23Z",
     "durationSec": 674,
-    "viewCount": 406,
+    "viewCount": 408,
     "season": 1,
     "sides": [
       {
@@ -48663,7 +49223,7 @@
     "title": "MARVEL TOKON ▰ SONICFOX (Storm/Spider-Man) vs INZEM (Storm/Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-10-08T06:00:01Z",
     "durationSec": 982,
-    "viewCount": 402,
+    "viewCount": 403,
     "season": 1,
     "sides": [
       {
@@ -49183,7 +49743,7 @@
     "title": "MARVEL TOKON ▰ LUPRO (Ms. Marvel) vs D.A.C (Ms. Marvel) ▰ High Level Gameplay",
     "publishedAt": "2026-10-07T18:00:14Z",
     "durationSec": 906,
-    "viewCount": 441,
+    "viewCount": 442,
     "season": 1,
     "sides": [
       {
@@ -49281,7 +49841,7 @@
     "title": "MARVEL TOKON ▰ SCRATCH DRAGON (Danger) vs BOIJONAS (Champion) ▰ High Level Gameplay",
     "publishedAt": "2026-10-07T14:00:30Z",
     "durationSec": 740,
-    "viewCount": 841,
+    "viewCount": 847,
     "season": 1,
     "sides": [
       {
@@ -49523,7 +50083,7 @@
     "title": "MARVEL TOKON ▰ SHIESTY (#1 Ranked Hulk) vs MADLAX (Peni Parker) ▰ High Level Gameplay",
     "publishedAt": "2026-10-07T06:00:31Z",
     "durationSec": 689,
-    "viewCount": 270,
+    "viewCount": 271,
     "season": 1,
     "sides": [
       {
@@ -50218,7 +50778,7 @@
     "title": "MARVEL Tokon ▰ Opal (Magik/Storm) vs Acnologia (Carnage/Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-10-06T13:07:44Z",
     "durationSec": 754,
-    "viewCount": 1045,
+    "viewCount": 1049,
     "season": 1,
     "sides": [
       {
@@ -50380,7 +50940,7 @@
     "title": "MARVEL TOKON ▰ SHIESTY (#1 Ranked Hulk) vs DRAGONVONDOOM (Wolverine) ▰ High Level Gameplay",
     "publishedAt": "2026-10-06T02:00:02Z",
     "durationSec": 759,
-    "viewCount": 925,
+    "viewCount": 926,
     "season": 1,
     "sides": [
       {
@@ -50809,7 +51369,7 @@
     "title": "MARVEL TOKON ▰ ACNOLOGIC (#2 Ranked Carnage) vs FOX (Ms. Marvel) ▰ High Level Gameplay",
     "publishedAt": "2026-10-05T18:00:02Z",
     "durationSec": 925,
-    "viewCount": 336,
+    "viewCount": 338,
     "season": 1,
     "sides": [
       {
@@ -50907,7 +51467,7 @@
     "title": "MARVEL Tokon ▰ Zando (Magik/Storm) vs Slash (Deadpool/Magneto) ▰ High Level Gameplay",
     "publishedAt": "2026-10-05T15:00:16Z",
     "durationSec": 1090,
-    "viewCount": 989,
+    "viewCount": 988,
     "season": 1,
     "sides": [
       {
@@ -52010,7 +52570,7 @@
     "title": "MARVEL TOKON ▰ GROPIS (#1 Ranked Carnage) vs TOKON (Peni Parker) ▰ High Level Gameplay",
     "publishedAt": "2026-10-04T14:00:22Z",
     "durationSec": 683,
-    "viewCount": 901,
+    "viewCount": 904,
     "season": 1,
     "sides": [
       {
@@ -52265,7 +52825,7 @@
     "title": "MARVEL TOKON ▰ MRCHUPY (#3 Ranked Carnage) vs IRONZAZEN (Wolverine) ▰ High Level Gameplay",
     "publishedAt": "2026-10-04T10:00:02Z",
     "durationSec": 600,
-    "viewCount": 260,
+    "viewCount": 261,
     "season": 1,
     "sides": [
       {
@@ -53288,7 +53848,7 @@
     "title": "MARVEL TOKON ▰ ZANDO (#1 Ranked Magik) vs LORD VENOM (#3 Ranked Loki) ▰ High Level Gameplay",
     "publishedAt": "2026-10-03T06:00:28Z",
     "durationSec": 808,
-    "viewCount": 399,
+    "viewCount": 400,
     "season": 1,
     "sides": [
       {
@@ -53386,7 +53946,7 @@
     "title": "MARVEL TOKON ▰ CHRISG (Magik/Ghost Rider) vs CHINO (Champion/Hulk) ▰ High Level Gameplay",
     "publishedAt": "2026-10-03T02:00:15Z",
     "durationSec": 726,
-    "viewCount": 512,
+    "viewCount": 514,
     "season": 1,
     "sides": [
       {
@@ -53959,7 +54519,7 @@
     "title": "MARVEL TOKON ▰ MAJINBURNO (#1 Ranked Champion) vs MOKU (Loki/Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-10-02T14:00:15Z",
     "durationSec": 617,
-    "viewCount": 588,
+    "viewCount": 591,
     "season": 1,
     "sides": [
       {
@@ -54122,7 +54682,7 @@
     "title": "MARVEL TOKON ▰ TENMA (#3 Ranked Peni Parker) vs ADVANCED (#4 Ranked Iron Man) ▰ High Level Gameplay",
     "publishedAt": "2026-10-02T10:00:08Z",
     "durationSec": 921,
-    "viewCount": 494,
+    "viewCount": 496,
     "season": 1,
     "sides": [
       {
@@ -54286,7 +54846,7 @@
     "title": "MARVEL TOKON ▰ THE GIO (Magneto) vs QUAINTY (Black Panther) ▰ High Level Gameplay",
     "publishedAt": "2026-10-02T06:00:25Z",
     "durationSec": 592,
-    "viewCount": 581,
+    "viewCount": 582,
     "season": 1,
     "sides": [
       {
@@ -55413,7 +55973,7 @@
     "title": "MARVEL TOKON ▰ TENMA (#3 Ranked Peni Parker) vs TOTSUGEKI (Peni Parker) ▰ High Level Gameplay",
     "publishedAt": "2026-10-01T02:00:32Z",
     "durationSec": 725,
-    "viewCount": 418,
+    "viewCount": 421,
     "season": 1,
     "sides": [
       {
@@ -55620,7 +56180,7 @@
     "title": "MARVEL TOKON ▰ FENRITTI (Magik) vs TONOSAMA (Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-09-30T22:00:17Z",
     "durationSec": 870,
-    "viewCount": 378,
+    "viewCount": 379,
     "season": 1,
     "sides": [
       {
@@ -55916,7 +56476,7 @@
     "title": "MARVEL Tokon ▰ Roda (Wolverine/Doctor Doom) vs Clover (Captain America/Loki) ▰ High Level Gameplay",
     "publishedAt": "2026-09-30T16:30:21Z",
     "durationSec": 566,
-    "viewCount": 624,
+    "viewCount": 625,
     "season": 1,
     "sides": [
       {
@@ -55988,7 +56548,7 @@
     "title": "MARVEL TOKON ▰ ZANDO (#1 Ranked Magik) vs VERIX (#3 Ranked Ghost Rider) ▰ High Level Gameplay",
     "publishedAt": "2026-09-30T14:00:24Z",
     "durationSec": 681,
-    "viewCount": 394,
+    "viewCount": 393,
     "season": 1,
     "sides": [
       {
@@ -56628,7 +57188,7 @@
     "title": "TOKON ▰ KING AFRICA (Captain America) vs (Deadpool) GGS 👊[MARVEL TŌKON: Fighting Souls]",
     "publishedAt": "2026-09-29T21:00:25Z",
     "durationSec": 397,
-    "viewCount": 573,
+    "viewCount": 574,
     "season": 1,
     "sides": [
       {
@@ -56831,7 +57391,7 @@
     "title": "MARVEL TOKON ▰ CHINO (Champion) vs BATCHEE (Wolverine) ▰ High Level Gameplay",
     "publishedAt": "2026-09-29T18:05:34Z",
     "durationSec": 1035,
-    "viewCount": 4141,
+    "viewCount": 4161,
     "season": 1,
     "sides": [
       {
@@ -57105,7 +57665,7 @@
     "title": "MARVEL Tokon ▰ Dragon (Iron-Man/Storm) vs Lucky (Star-Lord/Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-09-29T12:23:48Z",
     "durationSec": 856,
-    "viewCount": 369,
+    "viewCount": 370,
     "season": 1,
     "sides": [
       {
@@ -57275,7 +57835,7 @@
     "title": "MARVEL Tokon ▰ Zando (Magik/Green Goblin) vs Slash (Deadpool/Magneto) ▰ High Level Gameplay",
     "publishedAt": "2026-09-29T09:41:30Z",
     "durationSec": 685,
-    "viewCount": 563,
+    "viewCount": 565,
     "season": 1,
     "sides": [
       {
@@ -57347,7 +57907,7 @@
     "title": "MARVEL TOKON ▰ LEFFEN (#1 Ranked Storm) vs MAJIN GOBLIN (Wolverine) ▰ High Level Gameplay",
     "publishedAt": "2026-09-29T06:00:11Z",
     "durationSec": 806,
-    "viewCount": 625,
+    "viewCount": 626,
     "season": 1,
     "sides": [
       {
@@ -57445,7 +58005,7 @@
     "title": "MARVEL TOKON ▰ LUPRO (#4 Ranked Ms. Marvel) vs DANDY (Ms. Marvel) ▰ High Level Gameplay",
     "publishedAt": "2026-09-29T02:00:30Z",
     "durationSec": 796,
-    "viewCount": 562,
+    "viewCount": 564,
     "season": 1,
     "sides": [
       {
@@ -57641,7 +58201,7 @@
     "title": "MARVEL TOKON ▰ KEAZER (#1 Ranked DANGER) vs CLOUD (Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-09-28T18:00:01Z",
     "durationSec": 638,
-    "viewCount": 549,
+    "viewCount": 550,
     "season": 1,
     "sides": [
       {
@@ -57949,7 +58509,7 @@
     "title": "MARVEL Tokon ▰ Yammini (Iron-Man/Loki) vs Lord Venom (Loki/Magneto) ▰ High Level Gameplay",
     "publishedAt": "2026-09-28T15:07:10Z",
     "durationSec": 785,
-    "viewCount": 350,
+    "viewCount": 351,
     "season": 1,
     "sides": [
       {
@@ -58131,7 +58691,7 @@
     "title": "MARVEL Tokon ▰ Senshi (Black Panther/Spider-Man) vs Zando (Magik/Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-09-28T11:56:17Z",
     "durationSec": 735,
-    "viewCount": 284,
+    "viewCount": 292,
     "season": 1,
     "sides": [
       {
@@ -58301,7 +58861,7 @@
     "title": "MARVEL Tokon ▰ Zando (Magik/Green Goblin) vs Lord Venom (Loki/Magneto) ▰ High Level Gameplay",
     "publishedAt": "2026-09-28T09:48:41Z",
     "durationSec": 595,
-    "viewCount": 305,
+    "viewCount": 309,
     "season": 1,
     "sides": [
       {
@@ -58648,7 +59208,7 @@
     "title": "MARVEL TOKON ▰ FENRITTI (Magik/Spider-Man) vs ZAPAPOYA (Dead Pool/Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-09-27T22:00:13Z",
     "durationSec": 951,
-    "viewCount": 376,
+    "viewCount": 377,
     "season": 1,
     "sides": [
       {
@@ -59116,7 +59676,7 @@
     "title": "MARVEL TOKON ▰ NITRO (Magik) vs FCHAMPRYAN (Black Panther) ▰ High Level Gameplay",
     "publishedAt": "2026-09-27T10:05:42Z",
     "durationSec": 556,
-    "viewCount": 267,
+    "viewCount": 268,
     "season": 1,
     "sides": [
       {
@@ -59298,7 +59858,7 @@
     "title": "MARVEL TOKON ▰ KEAZER (#2 Ranked Danger) vs LUCA (Doctor Doom) ▰ High Level Gameplay",
     "publishedAt": "2026-09-27T06:00:29Z",
     "durationSec": 764,
-    "viewCount": 726,
+    "viewCount": 727,
     "season": 1,
     "sides": [
       {
@@ -59396,7 +59956,7 @@
     "title": "MARVEL TOKON ▰ KAWAMATSU (#4 Ranked Star-Lord) vs TODEKI (Peni Parker) ▰ High Level Gameplay",
     "publishedAt": "2026-09-27T02:00:04Z",
     "durationSec": 808,
-    "viewCount": 455,
+    "viewCount": 456,
     "season": 1,
     "sides": [
       {
@@ -60112,7 +60672,7 @@
     "title": "MARVEL Tokon ▰ Dragon (Iron-Man/Storm) vs Filipino Champ (Black Panther/Blade) ▰ High Level Gameplay",
     "publishedAt": "2026-09-26T10:07:57Z",
     "durationSec": 861,
-    "viewCount": 538,
+    "viewCount": 539,
     "season": 1,
     "sides": [
       {
@@ -60184,7 +60744,7 @@
     "title": "MARVEL TOKON ▰ PERFECT LEGEND (Magneto) vs DEM TOES (Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-09-26T10:00:24Z",
     "durationSec": 704,
-    "viewCount": 2613,
+    "viewCount": 2616,
     "season": 1,
     "sides": [
       {
@@ -60480,7 +61040,7 @@
     "title": "MARVEL TOKON ▰ HOPE (#1 Ranked Black Panther) vs MIKE (Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-09-26T02:00:11Z",
     "durationSec": 887,
-    "viewCount": 368,
+    "viewCount": 369,
     "season": 1,
     "sides": [
       {
@@ -60891,7 +61451,7 @@
     "title": "MARVEL TOKON ▰ YAMMINI (#3 Ranked Iron Man) vs KINTARO (Doctor Doom) ▰ High Level Gameplay",
     "publishedAt": "2026-09-25T14:00:26Z",
     "durationSec": 753,
-    "viewCount": 757,
+    "viewCount": 758,
     "season": 1,
     "sides": [
       {
@@ -61225,7 +61785,7 @@
     "title": "MARVEL Tokon ▰ Clover (Captain America/Loki) vs Maggie (Blade/Black Panther) ▰ High Level Gameplay",
     "publishedAt": "2026-09-25T09:33:11Z",
     "durationSec": 687,
-    "viewCount": 221,
+    "viewCount": 222,
     "season": 1,
     "sides": [
       {
@@ -61498,7 +62058,7 @@
     "title": "TOKON ▰ SNAKE EYEZ (Champion) vs (Blade) JUST SAY 👊[MARVEL TŌKON: Fighting Souls]",
     "publishedAt": "2026-09-24T23:00:19Z",
     "durationSec": 525,
-    "viewCount": 2654,
+    "viewCount": 2659,
     "season": 1,
     "sides": [
       {
@@ -61605,7 +62165,7 @@
     "title": "MARVEL TOKON ▰ SHIESTY (#1 Ranked Hulk) vs TENMA (Peni Parker) ▰ High Level Gameplay",
     "publishedAt": "2026-09-24T22:00:19Z",
     "durationSec": 563,
-    "viewCount": 429,
+    "viewCount": 430,
     "season": 1,
     "sides": [
       {
@@ -61714,7 +62274,7 @@
     "title": "MARVEL TOKON ▰ Storm vs Ms. Marvel ▰ Rudes vs iOvrthk TTV ▰ High Level Gameplay",
     "publishedAt": "2026-09-24T21:15:23Z",
     "durationSec": 283,
-    "viewCount": 78,
+    "viewCount": 79,
     "season": 1,
     "sides": [
       {
@@ -62484,7 +63044,7 @@
     "title": "MARVEL Tokon ▰ Slash (Deadpool/Magneto) vs Zando (Magik/Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-09-24T09:14:51Z",
     "durationSec": 751,
-    "viewCount": 1194,
+    "viewCount": 1195,
     "season": 1,
     "sides": [
       {
@@ -63323,7 +63883,7 @@
     "title": "MARVEL Tokon ▰ HUEBERT (Loki/Spider-Man) vs Rudes (Storm/Star-Lord) ▰ High Level Gameplay",
     "publishedAt": "2026-09-23T16:00:31Z",
     "durationSec": 607,
-    "viewCount": 391,
+    "viewCount": 393,
     "season": 1,
     "sides": [
       {
@@ -63829,7 +64389,7 @@
     "title": "MARVEL TOKON ▰ GR7 (#2 Ranked Peni Parker) vs DADPOOL (Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-09-23T10:00:15Z",
     "durationSec": 1060,
-    "viewCount": 495,
+    "viewCount": 496,
     "season": 1,
     "sides": [
       {
@@ -63941,7 +64501,7 @@
     "title": "MARVEL TOKON ▰ SNAKE EYEZ (#1 Ranked Champion) vs WILDCARD (Dead Pool) ▰ High Level Gameplay",
     "publishedAt": "2026-09-23T06:00:14Z",
     "durationSec": 589,
-    "viewCount": 495,
+    "viewCount": 496,
     "season": 1,
     "sides": [
       {
@@ -64517,7 +65077,7 @@
     "title": "MARVEL Tokon ▰ Senshi (Black Panther/Spider-Man) vs Slash (Deadpool/Magneto) ▰ High Level Gameplay",
     "publishedAt": "2026-09-22T18:00:23Z",
     "durationSec": 589,
-    "viewCount": 386,
+    "viewCount": 387,
     "season": 1,
     "sides": [
       {
@@ -64917,7 +65477,7 @@
     "title": "MARVEL TOKON ▰ CIENTIFIKOF (Magik) vs MARBEN (Ghost Rider) ▰ High Level Gameplay",
     "publishedAt": "2026-09-22T10:00:20Z",
     "durationSec": 989,
-    "viewCount": 658,
+    "viewCount": 659,
     "season": 1,
     "sides": [
       {
@@ -65061,7 +65621,7 @@
     "title": "MARVEL TOKON ▰ Storm vs Iron Man ▰ HumbleGenius vs Giorgiss ▰ High Level Gameplay",
     "publishedAt": "2026-09-22T09:15:18Z",
     "durationSec": 226,
-    "viewCount": 119,
+    "viewCount": 120,
     "season": 1,
     "sides": [
       {
@@ -65764,7 +66324,7 @@
     "title": "MARVEL TOKON ▰ SLASH (#1 Ranked Dead Pool) vs GROPIS (Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-09-21T18:00:30Z",
     "durationSec": 673,
-    "viewCount": 1501,
+    "viewCount": 1502,
     "season": 1,
     "sides": [
       {
@@ -66606,7 +67166,7 @@
     "title": "MARVEL TOKON ▰ FCHAMPRYAN (Black Panther) vs HOOPLAH (Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-09-21T06:00:22Z",
     "durationSec": 782,
-    "viewCount": 389,
+    "viewCount": 390,
     "season": 1,
     "sides": [
       {
@@ -67639,7 +68199,7 @@
     "title": "MARVEL TOKON ▰ GR7 (#2 Ranked Peni Parker) vs TOTSUGEKI (Peni Parker) ▰ High Level Gameplay",
     "publishedAt": "2026-09-20T14:00:16Z",
     "durationSec": 938,
-    "viewCount": 348,
+    "viewCount": 349,
     "season": 1,
     "sides": [
       {
@@ -68582,7 +69142,7 @@
     "title": "MARVEL TOKON ▰ JOHN TOKON (Magneto) vs PERFECT LEGEND (Magneto) ▰ High Level Gameplay",
     "publishedAt": "2026-09-19T18:00:12Z",
     "durationSec": 791,
-    "viewCount": 1001,
+    "viewCount": 1003,
     "season": 1,
     "sides": [
       {
@@ -69208,7 +69768,7 @@
     "title": "MARVEL TOKON ▰ SLASH (#1 Ranked Dead Pool) vs YAMMINI (Iron Man) ▰ High Level Gameplay",
     "publishedAt": "2026-09-19T14:00:18Z",
     "durationSec": 652,
-    "viewCount": 457,
+    "viewCount": 458,
     "season": 1,
     "sides": [
       {
@@ -69767,7 +70327,7 @@
     "title": "MARVEL TOKON ▰ KEAZER (#1 Ranked Danger) vs VERTIX (Ghost Rider) ▰ High Level Gameplay",
     "publishedAt": "2026-09-19T02:00:37Z",
     "durationSec": 1026,
-    "viewCount": 2793,
+    "viewCount": 2794,
     "season": 1,
     "sides": [
       {
@@ -69955,7 +70515,7 @@
     "title": "MARVEL TOKON ▰ FENRITTI (Magik/Storm) vs K-JIRO (Star-Lord/Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-09-18T22:00:24Z",
     "durationSec": 1093,
-    "viewCount": 645,
+    "viewCount": 646,
     "season": 1,
     "sides": [
       {
@@ -71672,7 +72232,7 @@
     "title": "MARVEL TOKON ▰ CHRISG (#1 Ranked Iron Man) vs PIPEFOX (Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-09-17T18:00:33Z",
     "durationSec": 674,
-    "viewCount": 543,
+    "viewCount": 544,
     "season": 1,
     "sides": [
       {
@@ -72549,7 +73109,7 @@
     "title": "MARVEL TOKON ▰ YOSEN (#1 Ranked Peni Parker) vs GBX (Black Panther) ▰ High Level Gameplay",
     "publishedAt": "2026-09-17T06:08:31Z",
     "durationSec": 799,
-    "viewCount": 382,
+    "viewCount": 383,
     "season": 1,
     "sides": [
       {
@@ -73513,7 +74073,7 @@
     "title": "MARVEL TOKON ▰ SLASH (#1 Ranked Dead Pool) vs YAMMINI (Iron Man) ▰ High Level Gameplay",
     "publishedAt": "2026-09-16T14:00:03Z",
     "durationSec": 686,
-    "viewCount": 715,
+    "viewCount": 716,
     "season": 1,
     "sides": [
       {
@@ -75113,7 +75673,7 @@
     "title": "MARVEL Tokon ▰ Kingafrica (Captain America/Carnage) vs Un0Koa (Loki/Blade) ▰ High Level Gameplay",
     "publishedAt": "2026-09-15T14:30:04Z",
     "durationSec": 603,
-    "viewCount": 639,
+    "viewCount": 640,
     "season": 1,
     "sides": [
       {
@@ -76300,7 +76860,7 @@
     "title": "MARVEL TOKON ▰ GR7 (#1 Ranked Peni Parker) vs SAVE THE QUEEN (Star-Lord) ▰ High Level Gameplay",
     "publishedAt": "2026-09-14T18:00:10Z",
     "durationSec": 805,
-    "viewCount": 1575,
+    "viewCount": 1576,
     "season": 1,
     "sides": [
       {
@@ -76482,7 +77042,7 @@
     "title": "TOKON ▰ SNAKE EYEZ (Champion) vs (Spider-Man) KOA 👊[MARVEL TŌKON: Fighting Souls]",
     "publishedAt": "2026-09-14T17:00:27Z",
     "durationSec": 881,
-    "viewCount": 13468,
+    "viewCount": 13471,
     "season": 1,
     "sides": [
       {
@@ -77202,7 +77762,7 @@
     "title": "MARVEL TOKON ▰ SLASH (#1 Ranked Dead Pool) vs CLAW (Captain America) ▰ High Level Gameplay",
     "publishedAt": "2026-09-14T10:12:46Z",
     "durationSec": 774,
-    "viewCount": 1174,
+    "viewCount": 1176,
     "season": 1,
     "sides": [
       {
@@ -77573,7 +78133,7 @@
     "title": "MARVEL TOKON ▰ NOMORE2XKO (Iron Man) vs FCHAMPRYAN (Black Panther) ▰ High Level Gameplay",
     "publishedAt": "2026-09-14T02:00:16Z",
     "durationSec": 790,
-    "viewCount": 500,
+    "viewCount": 501,
     "season": 1,
     "sides": [
       {
@@ -78746,7 +79306,7 @@
     "title": "MARVEL TOKON ▰ NITRO (Magik) vs INZEM (Green Goblin) ▰ High Level Gameplay",
     "publishedAt": "2026-09-13T10:30:41Z",
     "durationSec": 1493,
-    "viewCount": 1147,
+    "viewCount": 1149,
     "season": 1,
     "sides": [
       {
@@ -78838,7 +79398,7 @@
     "title": "MARVEL TOKON ▰ Doctor Doom vs Spider-Man ▰ Pakka vs si ta 21 ▰ High Level Gameplay",
     "publishedAt": "2026-09-13T10:15:25Z",
     "durationSec": 296,
-    "viewCount": 84,
+    "viewCount": 85,
     "season": 1,
     "sides": [
       {
@@ -79215,7 +79775,7 @@
     "title": "MARVEL TOKON ▰ COLD (#3 Ranked Storm) vs ROCK (Captain America) ▰ High Level Gameplay",
     "publishedAt": "2026-09-13T02:00:27Z",
     "durationSec": 699,
-    "viewCount": 439,
+    "viewCount": 440,
     "season": 1,
     "sides": [
       {
@@ -79428,7 +79988,7 @@
     "title": "MARVEL TOKON ▰ SLASH (#1 Ranked Dead Pool) vs OPAL (Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-09-12T22:00:19Z",
     "durationSec": 755,
-    "viewCount": 1052,
+    "viewCount": 1054,
     "season": 1,
     "sides": [
       {
@@ -80676,7 +81236,7 @@
     "title": "MARVEL TOKON ▰ BLEED (#3 Ranked Magik) vs PHON (Black Panther) ▰ High Level Gameplay",
     "publishedAt": "2026-09-12T06:00:23Z",
     "durationSec": 861,
-    "viewCount": 545,
+    "viewCount": 546,
     "season": 1,
     "sides": [
       {
@@ -80881,7 +81441,7 @@
     "title": "MARVEL TOKON ▰ SHIESTY (#1 Ranked Hulk) vs VONDOOM (Wolverine) ▰ High Level Gameplay",
     "publishedAt": "2026-09-12T02:00:25Z",
     "durationSec": 817,
-    "viewCount": 1345,
+    "viewCount": 1347,
     "season": 1,
     "sides": [
       {
@@ -81562,7 +82122,7 @@
     "title": "MARVEL TOKON ▰ K7 (#2 Ranked Doctor Doom) vs HOOPLAH (Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-09-11T18:00:15Z",
     "durationSec": 767,
-    "viewCount": 428,
+    "viewCount": 429,
     "season": 1,
     "sides": [
       {
@@ -82643,7 +83203,7 @@
     "title": "MARVEL TOKON ▰ KEAZER (#1 Ranked Danger) vs HAKIIMASTU (Black Panther) ▰ High Level Gameplay",
     "publishedAt": "2026-09-11T02:00:02Z",
     "durationSec": 648,
-    "viewCount": 2110,
+    "viewCount": 2113,
     "season": 1,
     "sides": [
       {
@@ -82862,7 +83422,7 @@
     "title": "MARVEL TOKON ▰ LEFFEN (#1 Ranked Storm) vs ZANDO (#1 Ranked Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-09-10T22:00:34Z",
     "durationSec": 1014,
-    "viewCount": 491,
+    "viewCount": 492,
     "season": 1,
     "sides": [
       {
@@ -83403,7 +83963,7 @@
     "title": "MARVEL Tokon ▰ Skinhoff (Captain America/Iron-Man) vs Cucuy (Magik/Deadpool) ▰ High Level Gameplay",
     "publishedAt": "2026-09-10T15:45:28Z",
     "durationSec": 740,
-    "viewCount": 765,
+    "viewCount": 766,
     "season": 1,
     "sides": [
       {
@@ -84144,7 +84704,7 @@
     "title": "MARVEL TOKON ▰ SLASH (#1 Ranked Dead Pool) vs SONICSTARS (Star-Lord) ▰ High Level Gameplay",
     "publishedAt": "2026-09-10T06:00:20Z",
     "durationSec": 652,
-    "viewCount": 1919,
+    "viewCount": 1918,
     "season": 1,
     "sides": [
       {
@@ -84816,7 +85376,7 @@
     "title": "MARVEL TOKON ▰ LUPRO (#1 Ranked Ms. Marvel) vs KARI LOPEZ (Ms. Marvel) ▰ High Level Gameplay",
     "publishedAt": "2026-09-09T18:00:27Z",
     "durationSec": 709,
-    "viewCount": 1166,
+    "viewCount": 1167,
     "season": 1,
     "sides": [
       {
@@ -85010,7 +85570,7 @@
     "title": "MARVEL Tokon ▰ JaazzRap (Doctor Doom/Storm) vs HookGangGod (Blade/Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-09-09T16:00:18Z",
     "durationSec": 767,
-    "viewCount": 1217,
+    "viewCount": 1218,
     "season": 1,
     "sides": [
       {
@@ -86345,7 +86905,7 @@
     "title": "MARVEL TOKON ▰ BUSS (#3 Ranked Hulk) vs ZAYTOVEN (Magneto) ▰ High Level Gameplay",
     "publishedAt": "2026-09-08T18:00:24Z",
     "durationSec": 891,
-    "viewCount": 1558,
+    "viewCount": 1559,
     "season": 1,
     "sides": [
       {
@@ -87463,7 +88023,7 @@
     "title": "MARVEL TOKON ▰ GR7 (#1 Ranked Peni Parker) vs HUEBERT (#2 Ranked Loki) ▰ High Level Gameplay",
     "publishedAt": "2026-09-08T14:00:16Z",
     "durationSec": 692,
-    "viewCount": 8999,
+    "viewCount": 9000,
     "season": 1,
     "sides": [
       {
@@ -88009,7 +88569,7 @@
     "title": "MARVEL TOKON ▰ BUSS (#3 Ranked Hulk) vs CEIRNIAN (Danger) ▰ High Level Gameplay",
     "publishedAt": "2026-09-08T06:00:24Z",
     "durationSec": 859,
-    "viewCount": 630,
+    "viewCount": 635,
     "season": 1,
     "sides": [
       {
@@ -88588,7 +89148,7 @@
     "title": "MARVEL TOKON ▰ ZIPPY (#1 Ranked Magik) vs MARBEN (#3 Ranked Ghost Rider) ▰ High Level Gameplay",
     "publishedAt": "2026-09-07T22:00:18Z",
     "durationSec": 935,
-    "viewCount": 633,
+    "viewCount": 634,
     "season": 1,
     "sides": [
       {
@@ -88854,7 +89414,7 @@
     "title": "MARVEL TOKON ▰ OMNIDEAG (#1 Ranked Carnage) vs SUGONDESE (Magneto) ▰ High Level Gameplay",
     "publishedAt": "2026-09-07T18:00:40Z",
     "durationSec": 858,
-    "viewCount": 1603,
+    "viewCount": 1604,
     "season": 1,
     "sides": [
       {
@@ -88952,7 +89512,7 @@
     "title": "MARVEL Tokon ▰ Maggie (Blade/Magneto) vs Roda (Wolverine/Doctor Doom) ▰ High Level Gameplay",
     "publishedAt": "2026-09-07T17:00:12Z",
     "durationSec": 501,
-    "viewCount": 617,
+    "viewCount": 618,
     "season": 1,
     "sides": [
       {
@@ -89096,7 +89656,7 @@
     "title": "MARVEL TOKON ▰ LOVERSOFPUNS (#1 Ranked Hulk) vs BLOO (Ms. Marvel) ▰ High Level Gameplay",
     "publishedAt": "2026-09-07T14:00:15Z",
     "durationSec": 939,
-    "viewCount": 5247,
+    "viewCount": 5264,
     "season": 1,
     "sides": [
       {
@@ -89848,7 +90408,7 @@
     "title": "MARVEL TOKON ▰ CHRISG (#1 Ranked Iron Man) vs SKYHIGHBOY (Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-09-06T22:00:14Z",
     "durationSec": 734,
-    "viewCount": 1612,
+    "viewCount": 1613,
     "season": 1,
     "sides": [
       {
@@ -90055,7 +90615,7 @@
     "title": "MARVEL TOKON ▰ KEAZER (#1 Ranked Danger) vs THORTURATOR (Champion) ▰ High Level Gameplay",
     "publishedAt": "2026-09-06T18:00:08Z",
     "durationSec": 598,
-    "viewCount": 765,
+    "viewCount": 767,
     "season": 1,
     "sides": [
       {
@@ -90845,7 +91405,7 @@
     "title": "MARVEL Tokon ▰ Opal (Magik/Storm) vs Lord Venom (Loki/Magneto) ▰ High Level Gameplay",
     "publishedAt": "2026-09-06T16:00:10Z",
     "durationSec": 632,
-    "viewCount": 785,
+    "viewCount": 786,
     "season": 1,
     "sides": [
       {
@@ -91848,7 +92408,7 @@
     "title": "MARVEL TOKON ▰ BLUESKYGUY (#1 Ranked Ghost Rider) vs BINGLER (Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-09-06T06:00:18Z",
     "durationSec": 1114,
-    "viewCount": 4421,
+    "viewCount": 4425,
     "season": 1,
     "sides": [
       {
@@ -92267,7 +92827,7 @@
     "title": "TOKON ▰ YOSEP (Peni Parker) vs (Carnage) DAVID XP 👊[MARVEL TŌKON: Fighting Souls]",
     "publishedAt": "2026-09-05T22:31:52Z",
     "durationSec": 599,
-    "viewCount": 345,
+    "viewCount": 346,
     "season": 1,
     "sides": [
       {
@@ -92652,7 +93212,7 @@
     "title": "MARVEL TOKON ▰ ADVANCED (Iron Man) vs CIENTIFIKOF (Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-09-05T18:00:03Z",
     "durationSec": 724,
-    "viewCount": 874,
+    "viewCount": 875,
     "season": 1,
     "sides": [
       {
@@ -94171,7 +94731,7 @@
     "title": "MARVEL TOKON ▰ LEFFEN (#1 Ranked Storm) vs LUIGI (Danger) ▰ High Level Gameplay",
     "publishedAt": "2026-09-04T22:00:26Z",
     "durationSec": 904,
-    "viewCount": 1195,
+    "viewCount": 1196,
     "season": 1,
     "sides": [
       {
@@ -94612,7 +95172,7 @@
     "title": "TOKON ▰ KINGAFRICA (Captain America) vs (Carnage) SUARLITOS 👊[MARVEL TŌKON: Fighting Souls]",
     "publishedAt": "2026-09-04T16:00:09Z",
     "durationSec": 450,
-    "viewCount": 447,
+    "viewCount": 449,
     "season": 1,
     "sides": [
       {
@@ -95231,7 +95791,7 @@
     "title": "MARVEL TOKON ▰ LUPRO (#1 Ranked Ms. Marvel) vs CUCUY (#2 Ranked Dead Pool) ▰ High Level Gameplay",
     "publishedAt": "2026-09-04T10:10:00Z",
     "durationSec": 897,
-    "viewCount": 1106,
+    "viewCount": 1109,
     "season": 1,
     "sides": [
       {
@@ -95781,7 +96341,7 @@
     "title": "MARVEL TOKON ▰ MOKU (Magneto) vs MARBEN (Ghost Rider) ▰ High Level Gameplay",
     "publishedAt": "2026-09-03T22:00:34Z",
     "durationSec": 687,
-    "viewCount": 991,
+    "viewCount": 994,
     "season": 1,
     "sides": [
       {
@@ -96279,7 +96839,7 @@
     "title": "TOKON ▰ SNAKE EYEZ (Champion) vs (Hulk) BUSS 👊[MARVEL TŌKON: Fighting Souls]",
     "publishedAt": "2026-09-03T16:05:56Z",
     "durationSec": 671,
-    "viewCount": 16717,
+    "viewCount": 16723,
     "season": 1,
     "sides": [
       {
@@ -96553,7 +97113,7 @@
     "title": "MARVEL TOKON ▰ LUPRO (#1 Ranked Ms. Marvel) vs EKRAM (#1 Ranked Champion) ▰ High Level Gameplay",
     "publishedAt": "2026-09-03T14:00:02Z",
     "durationSec": 903,
-    "viewCount": 1180,
+    "viewCount": 1186,
     "season": 1,
     "sides": [
       {
@@ -96734,7 +97294,7 @@
     "title": "MARVEL Tokon ▰ ChrisG (Ghost Rider/Iron-Man) vs Cloud805 (Star-Lord/Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-09-03T11:30:13Z",
     "durationSec": 684,
-    "viewCount": 7138,
+    "viewCount": 7141,
     "season": 1,
     "sides": [
       {
@@ -96902,7 +97462,7 @@
     "title": "MARVEL TOKON ▰ FENRITTI (Magik) vs TOUKON (Captain America) ▰ High Level Gameplay",
     "publishedAt": "2026-09-03T10:00:07Z",
     "durationSec": 921,
-    "viewCount": 685,
+    "viewCount": 686,
     "season": 1,
     "sides": [
       {
@@ -97161,7 +97721,7 @@
     "title": "MARVEL TOKON ▰ KEAZER (#1 Ranked Danger) vs GURIHARU (#1 Ranked Dead Pool) ▰ High Level Gameplay",
     "publishedAt": "2026-09-03T06:00:04Z",
     "durationSec": 679,
-    "viewCount": 1334,
+    "viewCount": 1335,
     "season": 1,
     "sides": [
       {
@@ -97461,7 +98021,7 @@
     "title": "MARVEL TOKON ▰ CLOUD (#1 Ranked Star-Lord) vs GR7 (#1 Ranked Peni Parker) ▰ High Level Gameplay",
     "publishedAt": "2026-09-03T02:00:04Z",
     "durationSec": 870,
-    "viewCount": 1154,
+    "viewCount": 1155,
     "season": 1,
     "sides": [
       {
@@ -98570,7 +99130,7 @@
     "title": "MARVEL TOKON ▰ Senshii (Ranked #3 Black Panther) vs CANIX (Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-09-02T18:15:17Z",
     "durationSec": 335,
-    "viewCount": 101,
+    "viewCount": 102,
     "season": 1,
     "sides": [
       {
@@ -98666,7 +99226,7 @@
     "title": "MARVEL TOKON ▰ KINOKOMAN (#1 Ranked Green Goblin) vs ROSHIKA (Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-09-02T18:00:22Z",
     "durationSec": 975,
-    "viewCount": 2379,
+    "viewCount": 2389,
     "season": 1,
     "sides": [
       {
@@ -98935,7 +99495,7 @@
     "title": "TOKON ▰ ACNOLOGIA (Carnage) vs (Champion) EKRAM 👊[MARVEL TŌKON: Fighting Souls]",
     "publishedAt": "2026-09-02T15:45:20Z",
     "durationSec": 755,
-    "viewCount": 2857,
+    "viewCount": 2858,
     "season": 1,
     "sides": [
       {
@@ -99303,7 +99863,7 @@
     "title": "MARVEL Tokon ▰ Fame (Spider-Man/Magneto) vs K7 Showoff (Doctor Doom/Magneto) ▰ High Level Gameplay",
     "publishedAt": "2026-09-02T13:30:05Z",
     "durationSec": 799,
-    "viewCount": 2910,
+    "viewCount": 2914,
     "season": 1,
     "sides": [
       {
@@ -100141,7 +100701,7 @@
     "title": "MARVEL TOKON ▰ BLUESKYGUY (Ghost Rider) vs LOVERSOFPUNS (Star-Lord) ▰ High Level Gameplay",
     "publishedAt": "2026-09-02T02:00:18Z",
     "durationSec": 881,
-    "viewCount": 1043,
+    "viewCount": 1042,
     "season": 1,
     "sides": [
       {
@@ -101180,7 +101740,7 @@
     "title": "MARVEL TOKON ▰ KEAZER (#1 Ranked Danger) vs OPAL (#3 Ranked Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-09-01T18:00:21Z",
     "durationSec": 782,
-    "viewCount": 737,
+    "viewCount": 738,
     "season": 1,
     "sides": [
       {
@@ -101278,7 +101838,7 @@
     "title": "MARVEL Tokon ▰ Wawa (Magik/Storm) vs Keazer (Danger/Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-09-01T17:59:34Z",
     "durationSec": 944,
-    "viewCount": 4202,
+    "viewCount": 4204,
     "season": 1,
     "sides": [
       {
@@ -102028,7 +102588,7 @@
     "title": "MARVEL TOKON ▰ LUPRO (#1 Ranked Ms. Marvel) vs CUCUY (#2 Ranked Dead Pool) ▰ High Level Gameplay",
     "publishedAt": "2026-09-01T10:00:14Z",
     "durationSec": 1061,
-    "viewCount": 1023,
+    "viewCount": 1024,
     "season": 1,
     "sides": [
       {
@@ -104059,7 +104619,7 @@
     "title": "MARVEL TOKON ▰ SHIESTY (#1 Ranked Hulk) vs GHOSTOFEVO (Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-08-31T06:00:12Z",
     "durationSec": 756,
-    "viewCount": 680,
+    "viewCount": 681,
     "season": 1,
     "sides": [
       {
@@ -104327,7 +104887,7 @@
     "title": "MARVEL TOKON ▰ K7 (#1 Ranked Doctor Doom) vs MAJIN BURNO (Champion) ▰ High Level Gameplay",
     "publishedAt": "2026-08-31T02:00:20Z",
     "durationSec": 819,
-    "viewCount": 9889,
+    "viewCount": 9890,
     "season": 1,
     "sides": [
       {
@@ -104437,7 +104997,7 @@
     "title": "TOKON ▰ SNAKE EYEZ (Champion) vs (Loki) HOP ON 👊[MARVEL TŌKON: Fighting Souls]",
     "publishedAt": "2026-08-31T00:06:36Z",
     "durationSec": 590,
-    "viewCount": 6023,
+    "viewCount": 6025,
     "season": 1,
     "sides": [
       {
@@ -105745,7 +106305,7 @@
     "title": "MARVEL TOKON ▰ KARI LOPEZ (Ms. Marvel) vs MOCH (Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-08-30T10:00:12Z",
     "durationSec": 1035,
-    "viewCount": 1503,
+    "viewCount": 1509,
     "season": 1,
     "sides": [
       {
@@ -105902,7 +106462,7 @@
     "title": "TOKON ▰ SNAKE EYEZ (Champion) vs (Star-Lord) LUCKY 👊[MARVEL TŌKON: Fighting Souls]",
     "publishedAt": "2026-08-30T09:00:28Z",
     "durationSec": 644,
-    "viewCount": 8222,
+    "viewCount": 8223,
     "season": 1,
     "sides": [
       {
@@ -106786,7 +107346,7 @@
     "title": "MARVEL TOKON ▰ YAMMINI (#3 Ranked Iron Man) vs KINTARO (Doctor Doom) ▰ High Level Gameplay",
     "publishedAt": "2026-08-29T22:00:15Z",
     "durationSec": 1159,
-    "viewCount": 6295,
+    "viewCount": 6299,
     "season": 1,
     "sides": [
       {
@@ -107851,7 +108411,7 @@
     "title": "MARVEL TOKON ▰ SNAKE EYEZ (#1 Ranked Champion) vs TOKON (Iron Man) ▰ High Level Gameplay",
     "publishedAt": "2026-08-29T14:00:33Z",
     "durationSec": 786,
-    "viewCount": 82037,
+    "viewCount": 82038,
     "season": 1,
     "sides": [
       {
@@ -108422,7 +108982,7 @@
     "title": "MATVEL TOKON ▰ FENRITTI (Magik) vs YOSANO (Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-08-29T06:00:09Z",
     "durationSec": 1229,
-    "viewCount": 6068,
+    "viewCount": 6072,
     "season": 1,
     "sides": [
       {
@@ -108520,7 +109080,7 @@
     "title": "Marvel Tokon ▰ YIPES (Magneto) vs SENIST (Blade) ▰ High Level Gameplay",
     "publishedAt": "2026-08-29T05:00:08Z",
     "durationSec": 723,
-    "viewCount": 288,
+    "viewCount": 289,
     "season": 1,
     "sides": [
       {
@@ -108590,7 +109150,7 @@
     "title": "MARVEL TOKON ▰ K7 (#1 Ranked Doctor Doom) vs BLUESKYGUY (Ghost Rider) ▰ High Level Gameplay",
     "publishedAt": "2026-08-29T02:00:13Z",
     "durationSec": 1263,
-    "viewCount": 5921,
+    "viewCount": 5923,
     "season": 1,
     "sides": [
       {
@@ -108976,7 +109536,7 @@
     "title": "MARVEL Tokon ▰ Laws (Iron-Man/Ghost Rider) vs MFCR (Wolverine/Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-08-28T20:00:39Z",
     "durationSec": 817,
-    "viewCount": 3868,
+    "viewCount": 3869,
     "season": 1,
     "sides": [
       {
@@ -109831,7 +110391,7 @@
     "title": "MARVEL TOKON ▰ RODA (#1 Ranked Wolverine) vs LUPRO (#2 Ranked Ms. Marvel) ▰ High Level Gameplay",
     "publishedAt": "2026-08-28T14:00:15Z",
     "durationSec": 791,
-    "viewCount": 1455,
+    "viewCount": 1456,
     "season": 1,
     "sides": [
       {
@@ -110588,7 +111148,7 @@
     "title": "MARVEL TOKON ▰ GURIHARU (#1 Ranked Dead Pool) vs ACNOLOGIA (#2 Ranked Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-08-28T06:00:25Z",
     "durationSec": 977,
-    "viewCount": 3332,
+    "viewCount": 3336,
     "season": 1,
     "sides": [
       {
@@ -110769,7 +111329,7 @@
     "title": "MARVEL TOKON ▰ YAMMINI (#3 Ranked Iron Man) vs Lord Venom (Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-08-28T02:00:15Z",
     "durationSec": 1274,
-    "viewCount": 11600,
+    "viewCount": 11601,
     "season": 1,
     "sides": [
       {
@@ -111050,7 +111610,7 @@
     "title": "MARVEL TOKON ▰ PUNK ((#2 Ranked Spider-Man) vs MEAT (Dead Pool) ▰ High Level Gameplay",
     "publishedAt": "2026-08-27T22:00:08Z",
     "durationSec": 696,
-    "viewCount": 1045,
+    "viewCount": 1047,
     "season": 1,
     "sides": [
       {
@@ -111258,7 +111818,7 @@
     "title": "TOKON ▰  SNAKE EYEZ (Champion) vs (Ghost Rider) HONEY JACK 👊[MARVEL TŌKON: Fighting Souls]",
     "publishedAt": "2026-08-27T20:09:03Z",
     "durationSec": 635,
-    "viewCount": 10457,
+    "viewCount": 10458,
     "season": 1,
     "sides": [
       {
@@ -111360,7 +111920,7 @@
     "title": "MARVEL TOKON ▰ SONICFOX (Green Goblin) vs INZEM (#3 Ranked Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-08-27T18:45:29Z",
     "durationSec": 963,
-    "viewCount": 5462,
+    "viewCount": 5463,
     "season": 1,
     "sides": [
       {
@@ -112915,7 +113475,7 @@
     "title": "MARVEL TOKON ▰ FENRITTI (Storm) vs THANKYOU (Green Goblin) ▰ High Level Gameplay",
     "publishedAt": "2026-08-27T02:00:06Z",
     "durationSec": 1040,
-    "viewCount": 2613,
+    "viewCount": 2614,
     "season": 1,
     "sides": [
       {
@@ -114298,7 +114858,7 @@
     "title": "MARVEL TOKON ▰ KEAZER (#1 Ranked Danger) vs PROTO (Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-08-26T10:00:18Z",
     "durationSec": 735,
-    "viewCount": 8841,
+    "viewCount": 8843,
     "season": 1,
     "sides": [
       {
@@ -114833,7 +115393,7 @@
     "title": "MARVEL TOKON ▰ TOKON (#2 Ranked Peni Parker) vs LUPRO (Ms. Marvel) ▰ High Level Gameplay",
     "publishedAt": "2026-08-26T02:00:32Z",
     "durationSec": 743,
-    "viewCount": 14069,
+    "viewCount": 14074,
     "season": 1,
     "sides": [
       {
@@ -115027,7 +115587,7 @@
     "title": "MARVEL TOKON ▰ BLEED (#1 Ranked Black Panther) vs SNAKE EYEZ (Champion) ▰ High Level Gameplay",
     "publishedAt": "2026-08-25T21:59:48Z",
     "durationSec": 844,
-    "viewCount": 2332,
+    "viewCount": 2333,
     "season": 1,
     "sides": [
       {
@@ -116681,7 +117241,7 @@
     "title": "MARVEL Tokon ▰ F. Champ (B. Panther/Green Goblin) vs Cold (Storm/G. Rider) ▰ High Level Gameplay",
     "publishedAt": "2026-08-25T11:30:37Z",
     "durationSec": 860,
-    "viewCount": 2873,
+    "viewCount": 2874,
     "season": 1,
     "sides": [
       {
@@ -117089,7 +117649,7 @@
     "title": "MARVEL TOKON ▰ KEAZER (#1 Ranked Danger) vs GURIHARU (#1 Ranked Dead Pool) ▰ High Level Gameplay",
     "publishedAt": "2026-08-25T06:00:39Z",
     "durationSec": 700,
-    "viewCount": 31431,
+    "viewCount": 31434,
     "season": 1,
     "sides": [
       {
@@ -117353,7 +117913,7 @@
     "title": "MARVEL TOKON ▰ GR7 (#1 Ranked Peni Parker) vs DEADPOOL (Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-08-25T02:00:27Z",
     "durationSec": 661,
-    "viewCount": 11874,
+    "viewCount": 11875,
     "season": 1,
     "sides": [
       {
@@ -117895,7 +118455,7 @@
     "title": "MARVEL TOKON ▰ BLEED (#1 Ranked Black Panther) vs ARMPITS (Dead Pool) ▰ High Level Gameplay",
     "publishedAt": "2026-08-24T18:03:16Z",
     "durationSec": 947,
-    "viewCount": 1946,
+    "viewCount": 1947,
     "season": 1,
     "sides": [
       {
@@ -119073,7 +119633,7 @@
     "title": "MARVEL TOKON ▰ KEAZER (#1 Ranked Danger) vs JERRES (Iron Man) ▰ High Level Gameplay",
     "publishedAt": "2026-08-24T06:00:14Z",
     "durationSec": 896,
-    "viewCount": 13198,
+    "viewCount": 13200,
     "season": 1,
     "sides": [
       {
@@ -119171,7 +119731,7 @@
     "title": "TOKON ▰  SNAKE EYEZ (Champion) vs (Doctor Doom) K7 👊[MARVEL TŌKON: Fighting Souls]",
     "publishedAt": "2026-08-24T03:50:40Z",
     "durationSec": 571,
-    "viewCount": 6188,
+    "viewCount": 6191,
     "season": 1,
     "sides": [
       {
@@ -119267,7 +119827,7 @@
     "title": "MARVEL TOKON ▰ TryKeazer (Danger) vs TTV les doseurs (Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-08-24T03:15:13Z",
     "durationSec": 446,
-    "viewCount": 90,
+    "viewCount": 91,
     "season": 1,
     "sides": [
       {
@@ -120515,7 +121075,7 @@
     "title": "MARVEL TOKON ▰ GR7 (#1 Ranked Peni Parker) vs SHIESTY (Hulk) ▰ High Level Gameplay",
     "publishedAt": "2026-08-23T18:00:22Z",
     "durationSec": 725,
-    "viewCount": 23558,
+    "viewCount": 23559,
     "season": 1,
     "sides": [
       {
@@ -120853,7 +121413,7 @@
     "title": "MARVEL TOKON ▰ SNAKE EYEZ (#1 Ranked Champion) vs NOHS (Doctor Doom) ▰ High Level Gameplay",
     "publishedAt": "2026-08-23T14:00:32Z",
     "durationSec": 705,
-    "viewCount": 38914,
+    "viewCount": 38918,
     "season": 1,
     "sides": [
       {
@@ -121359,7 +121919,7 @@
     "title": "MARVEL TOKON ▰ K7 (#1 Ranked Doctor Doom) vs SENDO (Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-08-23T06:00:26Z",
     "durationSec": 956,
-    "viewCount": 1229,
+    "viewCount": 1247,
     "season": 1,
     "sides": [
       {
@@ -121637,7 +122197,7 @@
     "title": "MARVEL TOKON ▰ FENRITTI (Spider-Man) vs SUSUMU (Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-08-23T02:00:15Z",
     "durationSec": 807,
-    "viewCount": 5692,
+    "viewCount": 5698,
     "season": 1,
     "sides": [
       {
@@ -122195,7 +122755,7 @@
     "title": "MARVEL TOKON ▰ Loverofpuns (Hulk) vs Eduardo Hook (Ranked #1 Blade) ▰ High Level Gameplay",
     "publishedAt": "2026-08-22T18:15:10Z",
     "durationSec": 318,
-    "viewCount": 318,
+    "viewCount": 319,
     "season": 1,
     "sides": [
       {
@@ -122725,7 +123285,7 @@
     "title": "MARVEL TOKON ▰ UNOKOA (#1 Ranked Loki) vs NENE (Black Panther) ▰ High Level Gameplay",
     "publishedAt": "2026-08-22T14:00:29Z",
     "durationSec": 826,
-    "viewCount": 1754,
+    "viewCount": 1756,
     "season": 1,
     "sides": [
       {
@@ -122895,7 +123455,7 @@
     "title": "MARVEL Tokon ▰ Hikari (Magik/Storm) vs K7 showoff (Doctor Doom/Magneto) ▰ High Level Gameplay",
     "publishedAt": "2026-08-22T10:01:02Z",
     "durationSec": 664,
-    "viewCount": 8066,
+    "viewCount": 8070,
     "season": 1,
     "sides": [
       {
@@ -122967,7 +123527,7 @@
     "title": "MARVEL TOKON ▰ PERFECT LEGEND (Magneto) vs SHYLEE (Hulk) ▰ High Level Gameplay",
     "publishedAt": "2026-08-22T10:00:37Z",
     "durationSec": 762,
-    "viewCount": 9447,
+    "viewCount": 9468,
     "season": 1,
     "sides": [
       {
@@ -123065,7 +123625,7 @@
     "title": "MARVEL TOKON ▰ SNAKE EYEZ (#3 Ranked Champion) vs WEDGE MCV (Dead Pool) ▰ High Level Gameplay",
     "publishedAt": "2026-08-22T06:00:08Z",
     "durationSec": 781,
-    "viewCount": 802,
+    "viewCount": 803,
     "season": 1,
     "sides": [
       {
@@ -123337,7 +123897,7 @@
     "title": "TOKON ▰  SNAKE EYEZ (Champion) vs (Star-Lord) BLUE SKY GUY 👊[MARVEL TŌKON: Fighting Souls]",
     "publishedAt": "2026-08-21T22:56:29Z",
     "durationSec": 602,
-    "viewCount": 3231,
+    "viewCount": 3232,
     "season": 1,
     "sides": [
       {
@@ -123433,7 +123993,7 @@
     "title": "MARVEL TOKON ▰ GUESSING (#2 Ranked Ms. Marvel) vs SCHIACCI (Green Goblin) ▰ High Level Gameplay",
     "publishedAt": "2026-08-21T22:00:22Z",
     "durationSec": 713,
-    "viewCount": 6932,
+    "viewCount": 6935,
     "season": 1,
     "sides": [
       {
@@ -124229,7 +124789,7 @@
     "title": "MARVEL TOKON ▰ HOOKGANG (#1 Ranked Blade) vs SUPERNOON (Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-08-21T14:02:40Z",
     "durationSec": 979,
-    "viewCount": 893,
+    "viewCount": 894,
     "season": 1,
     "sides": [
       {
@@ -124471,7 +125031,7 @@
     "title": "MARVEL TOKON ▰ JAZZRAP (#1 Ranked Storm) vs SAVE THE QUEEN (Star-Lord) ▰ High Level Gameplay",
     "publishedAt": "2026-08-21T10:00:01Z",
     "durationSec": 845,
-    "viewCount": 1544,
+    "viewCount": 1545,
     "season": 1,
     "sides": [
       {
@@ -124569,7 +125129,7 @@
     "title": "MARVEL Tokon ▰ HookGangGod (Blade/Spider-Man) vs Supernoon (Magik/Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-08-21T09:22:06Z",
     "durationSec": 815,
-    "viewCount": 849,
+    "viewCount": 851,
     "season": 1,
     "sides": [
       {
@@ -124641,7 +125201,7 @@
     "title": "MARVEL TOKON ▰ POPOXC (#1 Ranked Hulk) vs TITAN (Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-08-21T06:00:34Z",
     "durationSec": 777,
-    "viewCount": 15708,
+    "viewCount": 15724,
     "season": 1,
     "sides": [
       {
@@ -125125,7 +125685,7 @@
     "title": "MARVEL TOKON ▰ TIO (Ms. Marvel) vs ADISAN (Blade) ▰ High Level Gameplay",
     "publishedAt": "2026-08-20T22:00:22Z",
     "durationSec": 649,
-    "viewCount": 3193,
+    "viewCount": 3195,
     "season": 1,
     "sides": [
       {
@@ -125223,7 +125783,7 @@
     "title": "MARVEL TOKON ▰ KoriLeeOMG (Spider-Man) vs Darkdezzy (Ranked #5 Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-08-20T21:15:16Z",
     "durationSec": 254,
-    "viewCount": 123,
+    "viewCount": 124,
     "season": 1,
     "sides": [
       {
@@ -125487,7 +126047,7 @@
     "title": "MARVEL TOKON ▰ SNAKE EYEZ (Champion) vs TOKON J (Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-08-20T18:00:35Z",
     "durationSec": 703,
-    "viewCount": 19221,
+    "viewCount": 19226,
     "season": 1,
     "sides": [
       {
@@ -125585,7 +126145,7 @@
     "title": "TOKON ▰ SNAKE EYEZ (Champion) vs (Carnage) TOKON 👊[MARVEL TŌKON: Fighting Souls]",
     "publishedAt": "2026-08-20T16:30:05Z",
     "durationSec": 559,
-    "viewCount": 4085,
+    "viewCount": 4087,
     "season": 1,
     "sides": [
       {
@@ -126191,7 +126751,7 @@
     "title": "MARVEL Tokon ▰ Kingafrica (C. America/Carnage) vs Hook (Iron-Man/Deadpool) ▰ High Level Gameplay",
     "publishedAt": "2026-08-20T10:08:06Z",
     "durationSec": 820,
-    "viewCount": 1789,
+    "viewCount": 1790,
     "season": 1,
     "sides": [
       {
@@ -126543,7 +127103,7 @@
     "title": "MARVEL TOKON ▰ DIAPHONE (#2 Ranked Champion) vs HUEBERT (#1 Ranked Loki) ▰ High Level Gameplay",
     "publishedAt": "2026-08-20T02:00:21Z",
     "durationSec": 791,
-    "viewCount": 1057,
+    "viewCount": 1059,
     "season": 1,
     "sides": [
       {
@@ -126737,7 +127297,7 @@
     "title": "TOKON ▰ SNAKE EYEZ (Champion) vs (Captain America) ROCK 👊[MARVEL TŌKON: Fighting Souls]",
     "publishedAt": "2026-08-19T22:39:43Z",
     "durationSec": 557,
-    "viewCount": 1802,
+    "viewCount": 1804,
     "season": 1,
     "sides": [
       {
@@ -127813,7 +128373,7 @@
     "title": "MARVEL Tokon ▰ K7 showoff (Doctor Doom/Magneto) vs Yamii (Storm/Green Goblin) ▰ High Level Gameplay",
     "publishedAt": "2026-08-19T09:44:16Z",
     "durationSec": 904,
-    "viewCount": 3494,
+    "viewCount": 3498,
     "season": 1,
     "sides": [
       {
@@ -128263,7 +128823,7 @@
     "title": "MARVEL TOKON ▰ SNAKE EYEZ (Champion) vs GHOSTOFEVO (Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-08-18T22:00:34Z",
     "durationSec": 684,
-    "viewCount": 705,
+    "viewCount": 706,
     "season": 1,
     "sides": [
       {
@@ -128553,7 +129113,7 @@
     "title": "MARVEL TOKON ▰ KEAZER (#2 Ranked Danger) vs VERIX (Ghost Rider) ▰ High Level Gameplay",
     "publishedAt": "2026-08-18T18:00:24Z",
     "durationSec": 883,
-    "viewCount": 6914,
+    "viewCount": 6915,
     "season": 1,
     "sides": [
       {
@@ -128651,7 +129211,7 @@
     "title": "MARVEL Tokon ▰ Adisan (Blade/Spider-Man) vs Keazer (Danger/Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-08-18T18:00:14Z",
     "durationSec": 646,
-    "viewCount": 3413,
+    "viewCount": 3414,
     "season": 1,
     "sides": [
       {
@@ -128795,7 +129355,7 @@
     "title": "TOKON ▰  GRIMA (Champion) vs (Champion) BAZZOKA 👊[MARVEL TŌKON: Fighting Souls]",
     "publishedAt": "2026-08-18T15:57:11Z",
     "durationSec": 738,
-    "viewCount": 4687,
+    "viewCount": 4688,
     "season": 1,
     "sides": [
       {
@@ -129085,7 +129645,7 @@
     "title": "MARVEL TOKON ▰ BLEED (#1 Ranked Black Panther) vs PUNK (#2 Ranked Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-08-18T14:00:21Z",
     "durationSec": 1067,
-    "viewCount": 2036,
+    "viewCount": 2037,
     "season": 1,
     "sides": [
       {
@@ -129181,7 +129741,7 @@
     "title": "MARVEL Tokon ▰ Cucuy (Deadpool/Magik) vs HookGangGod (Iron-Man/Blade) ▰ High Level Gameplay",
     "publishedAt": "2026-08-18T13:42:13Z",
     "durationSec": 826,
-    "viewCount": 3211,
+    "viewCount": 3212,
     "season": 1,
     "sides": [
       {
@@ -129684,7 +130244,7 @@
     "title": "MARVEL TOKON ▰ FENRITTI (Ghsot Rider) vs YAYA (Black Panther) ▰ High Level Gameplay",
     "publishedAt": "2026-08-18T02:00:14Z",
     "durationSec": 1030,
-    "viewCount": 7442,
+    "viewCount": 7443,
     "season": 1,
     "sides": [
       {
@@ -129949,7 +130509,7 @@
     "title": "MARVEL TOKON ▰ HOOKGAND (#1 Ranked Iron Man) vs CUCUY (Dead Pool) ▰ High Level Gameplay",
     "publishedAt": "2026-08-17T22:00:07Z",
     "durationSec": 1064,
-    "viewCount": 9528,
+    "viewCount": 9544,
     "season": 1,
     "sides": [
       {
@@ -130301,7 +130861,7 @@
     "title": "MARVEL TOKON ▰ K7 (#1 Ranked Doctor Doom) vs HIKARI (Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-08-17T18:00:11Z",
     "durationSec": 648,
-    "viewCount": 1446,
+    "viewCount": 1448,
     "season": 1,
     "sides": [
       {
@@ -131067,7 +131627,7 @@
     "title": "MARVE TOKON ▰ TIO (#2 Ranked Ms. Marvel) vs DIZZY (Black Panther) ▰ High Level Gameplay",
     "publishedAt": "2026-08-17T06:00:04Z",
     "durationSec": 867,
-    "viewCount": 5878,
+    "viewCount": 5879,
     "season": 1,
     "sides": [
       {
@@ -131544,7 +132104,7 @@
     "title": "MARVEL TOKON ▰ WAWA (#3 Ranked Magik) vs KEAZER (#4 Ranked Danger) ▰ High Level Gameplay",
     "publishedAt": "2026-08-16T18:00:22Z",
     "durationSec": 747,
-    "viewCount": 3972,
+    "viewCount": 3975,
     "season": 1,
     "sides": [
       {
@@ -131807,7 +132367,7 @@
     "title": "TOKON ▰  SNAKE EYEZ (Champion) vs (Storm) LIGHT 👊【MARVEL TŌKON: Fighting Souls】",
     "publishedAt": "2026-08-16T15:36:23Z",
     "durationSec": 483,
-    "viewCount": 811,
+    "viewCount": 813,
     "season": 1,
     "sides": [
       {
@@ -131973,7 +132533,7 @@
     "title": "MARVEL TOKON ▰ ACNOLOGIC (#1 Ranked Carnage) vs TIRAF (Captain America) ▰ High Level Gameplay",
     "publishedAt": "2026-08-16T13:59:11Z",
     "durationSec": 977,
-    "viewCount": 2347,
+    "viewCount": 2348,
     "season": 1,
     "sides": [
       {
@@ -132312,7 +132872,7 @@
     "title": "MARVEL TOKON ▰ SNAKE EYEZ (#5 Ranked Champion) vs RODA (#1 Ranked Wolverine) ▰ High Level Gameplay",
     "publishedAt": "2026-08-16T06:00:03Z",
     "durationSec": 766,
-    "viewCount": 2693,
+    "viewCount": 2697,
     "season": 1,
     "sides": [
       {
@@ -132408,7 +132968,7 @@
     "title": "MARVEL TOKON ▰ EKRAM (#3 Ranked Champion) vs LIGHT (Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-08-16T02:00:22Z",
     "durationSec": 643,
-    "viewCount": 1129,
+    "viewCount": 1133,
     "season": 1,
     "sides": [
       {
@@ -132794,7 +133354,7 @@
     "title": "MARVEL TOKON ▰ FENRITTI (Ghost Rider) vs MOCHI (DeadPool) ▰ High Level Gameplay",
     "publishedAt": "2026-08-15T22:00:35Z",
     "durationSec": 1052,
-    "viewCount": 19886,
+    "viewCount": 19897,
     "season": 1,
     "sides": [
       {
@@ -133150,7 +133710,7 @@
     "title": "MARVEL TOKON ▰ RODA (#1 Ranked Wolverine) vs HADO (Green Goblin) ▰ High Level Gameplay",
     "publishedAt": "2026-08-15T18:00:04Z",
     "durationSec": 699,
-    "viewCount": 10409,
+    "viewCount": 10419,
     "season": 1,
     "sides": [
       {
@@ -133600,7 +134160,7 @@
     "title": "MARVEL TOKON ▰ CLOUD (#1 Ranked Star-Lord) vs CLAY (DeadPool) ▰ High Level Gameplay",
     "publishedAt": "2026-08-15T14:00:25Z",
     "durationSec": 1263,
-    "viewCount": 23231,
+    "viewCount": 23243,
     "season": 1,
     "sides": [
       {
@@ -134054,7 +134614,7 @@
     "title": "MARVEL TOKON ▰ PUNK (#5 Ranked Carnage) vs GIO (Magneto) ▰ High Level Gameplay",
     "publishedAt": "2026-08-15T10:00:18Z",
     "durationSec": 842,
-    "viewCount": 39932,
+    "viewCount": 39999,
     "season": 1,
     "sides": [
       {
@@ -134153,7 +134713,7 @@
     "title": "TOKON ▰  SNAKE EYEZ (Champion) vs (Storm) GHOST 👊【MARVEL TŌKON: Fighting Souls】",
     "publishedAt": "2026-08-15T10:00:11Z",
     "durationSec": 602,
-    "viewCount": 3612,
+    "viewCount": 3613,
     "season": 1,
     "sides": [
       {
@@ -134325,7 +134885,7 @@
     "title": "TOKON ▰  EKRAM (Champion) vs (Iron Man) HOOK 👊【MARVEL TŌKON: Fighting Souls】",
     "publishedAt": "2026-08-15T08:45:25Z",
     "durationSec": 804,
-    "viewCount": 6459,
+    "viewCount": 6462,
     "season": 1,
     "sides": [
       {
@@ -134419,7 +134979,7 @@
     "title": "MARVEL TOKON ▰ KAX444 (#1 Ranked Danger) vs BALDERBERG (#2 Ranked Champion) ▰ High Level Gameplay",
     "publishedAt": "2026-08-15T06:00:11Z",
     "durationSec": 856,
-    "viewCount": 16804,
+    "viewCount": 16826,
     "season": 1,
     "sides": [
       {
@@ -134493,7 +135053,7 @@
     "title": "MARVEL TOKON ▰ KINGAFRICA (#1 Ranked Captain America) vs SNAKE EYEZ (Champion) ▰ High Level Gameplay",
     "publishedAt": "2026-08-15T02:00:04Z",
     "durationSec": 1074,
-    "viewCount": 37708,
+    "viewCount": 37743,
     "season": 1,
     "sides": [
       {
@@ -134697,7 +135257,7 @@
     "title": "MARVEL TOKON ▰ SKIBUSTER (#1 Ranked Ms.Marvel) vs LUCAR (Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-08-14T22:00:18Z",
     "durationSec": 932,
-    "viewCount": 24423,
+    "viewCount": 24463,
     "season": 1,
     "sides": [
       {
@@ -134911,7 +135471,7 @@
     "title": "MARVEL TOKON ▰ DIAPHONE (Loki) vs LEFTY (Wolverine) ▰ High Level Gameplay",
     "publishedAt": "2026-08-14T18:00:26Z",
     "durationSec": 794,
-    "viewCount": 12151,
+    "viewCount": 12156,
     "season": 1,
     "sides": [
       {
@@ -135641,7 +136201,7 @@
     "title": "MARVEL Tōkon ▰ Kingafrica (Captain America/Carnage) vs Tire (Ms. Marvel/Storm) ▰ High Level Gameplay",
     "publishedAt": "2026-08-14T10:01:20Z",
     "durationSec": 681,
-    "viewCount": 4778,
+    "viewCount": 4779,
     "season": 1,
     "sides": [
       {
@@ -135713,7 +136273,7 @@
     "title": "MARVEL TOKON ▰ LORD VENOM (Loki) vs YAMMINI (Iron Man) ▰ High Level Gameplay",
     "publishedAt": "2026-08-14T10:00:40Z",
     "durationSec": 967,
-    "viewCount": 17138,
+    "viewCount": 17146,
     "season": 1,
     "sides": [
       {
@@ -135810,7 +136370,7 @@
     "title": "MARVEL TOKON ▰ KAZUNOKO (Magik) vs MAME SUPA (Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-08-14T06:00:04Z",
     "durationSec": 887,
-    "viewCount": 64875,
+    "viewCount": 64925,
     "season": 1,
     "sides": [
       {
@@ -136131,7 +136691,7 @@
     "title": "MARVEL TOKON ▰ BLEED (#1 Ranked Black Panther) vs SONICFOX (Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-08-14T02:00:15Z",
     "durationSec": 851,
-    "viewCount": 14591,
+    "viewCount": 14625,
     "season": 1,
     "sides": [
       {
@@ -136227,7 +136787,7 @@
     "title": "TOKON ▰  ADAM B. (Ghost Rider) vs (Champion) DIAPHONE 👊【MARVEL TŌKON: Fighting Souls】",
     "publishedAt": "2026-08-13T23:59:32Z",
     "durationSec": 687,
-    "viewCount": 5129,
+    "viewCount": 5130,
     "season": 1,
     "sides": [
       {
@@ -136646,7 +137206,7 @@
     "title": "MARVEL TOKON ▰ K7 (Doctor Doom) vs THE DARK KNIGHT (Magik)▰ High Level Gameplay",
     "publishedAt": "2026-08-13T18:11:45Z",
     "durationSec": 995,
-    "viewCount": 36620,
+    "viewCount": 36673,
     "season": 1,
     "sides": [
       {
@@ -137084,7 +137644,7 @@
     "title": "MARVEL TOKON ▰ DARKDEZZY (#2 Ranked Storm) vs FCHAMPRYAN (Black Panther) ▰ High Level Gameplay",
     "publishedAt": "2026-08-13T14:00:29Z",
     "durationSec": 660,
-    "viewCount": 4014,
+    "viewCount": 4016,
     "season": 1,
     "sides": [
       {
@@ -137263,7 +137823,7 @@
     "title": "TOKON ▰ SNAKE EYEZ (Champion) vs (Green Goblin) HADO 👊【MARVEL TŌKON: Fighting Souls】",
     "publishedAt": "2026-08-13T13:57:24Z",
     "durationSec": 831,
-    "viewCount": 3224,
+    "viewCount": 3225,
     "season": 1,
     "sides": [
       {
@@ -137369,7 +137929,7 @@
     "title": "MARVEL Tōkon ▰ K7 Showoff (Doctor Doom/Magneto) vs Hikari (Magik/Green Goblin) ▰ High Level Gameplay",
     "publishedAt": "2026-08-13T12:15:35Z",
     "durationSec": 671,
-    "viewCount": 2815,
+    "viewCount": 2817,
     "season": 1,
     "sides": [
       {
@@ -137513,7 +138073,7 @@
     "title": "MARVEL TOKON ▰ RAZAKU (Danger) vs CHIP FIEND (Wolverine) ▰ High Level Gameplay",
     "publishedAt": "2026-08-13T10:00:18Z",
     "durationSec": 867,
-    "viewCount": 7392,
+    "viewCount": 7393,
     "season": 1,
     "sides": [
       {
@@ -137620,7 +138180,7 @@
     "title": "MARVEL TOKON ▰ SNAKE EYEZ (Champion) vs DARKDEZZY (DeadPool) ▰ High Level Gameplay",
     "publishedAt": "2026-08-13T06:00:31Z",
     "durationSec": 660,
-    "viewCount": 51254,
+    "viewCount": 51270,
     "season": 1,
     "sides": [
       {
@@ -137781,7 +138341,7 @@
     "title": "MARVEL TOKON ▰ KAZUNOKO (Loki) vs POTENSU (Ghost Rider) ▰ High Level Gameplay",
     "publishedAt": "2026-08-13T02:00:20Z",
     "durationSec": 1012,
-    "viewCount": 17241,
+    "viewCount": 17247,
     "season": 1,
     "sides": [
       {
@@ -137862,7 +138422,7 @@
     "title": "MARVEL Tōkon ▰ Wawa (Magik/Storm) vs TryKeazer (Danger/Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-08-13T01:45:51Z",
     "durationSec": 797,
-    "viewCount": 19522,
+    "viewCount": 19530,
     "season": 1,
     "sides": [
       {
@@ -138146,7 +138706,7 @@
     "title": "MARVEL TOKON ▰ KEAZER (#2 Ranked Danger) vs TIRAF (Captain America) ▰ High Level Gameplay",
     "publishedAt": "2026-08-12T22:00:00Z",
     "durationSec": 989,
-    "viewCount": 26098,
+    "viewCount": 26110,
     "season": 1,
     "sides": [
       {
@@ -138349,7 +138909,7 @@
     "title": "MARVEL TOKON ▰ SONICFOX (Green Goblin) vs CLOUD (#1 Ranked Star-Lord) ▰ High Level Gameplay",
     "publishedAt": "2026-08-12T18:00:06Z",
     "durationSec": 830,
-    "viewCount": 27924,
+    "viewCount": 27937,
     "season": 1,
     "sides": [
       {
@@ -138445,7 +139005,7 @@
     "title": "TOKON ▰  BAZZOKA (Champion) vs (Black Panther) MIKEY 👊【MARVEL TŌKON: Fighting Souls】",
     "publishedAt": "2026-08-12T16:30:26Z",
     "durationSec": 713,
-    "viewCount": 5333,
+    "viewCount": 5334,
     "season": 1,
     "sides": [
       {
@@ -138715,7 +139275,7 @@
     "title": "MARVEL Tōkon ▰ SirPinky (Black Panther/Blade) vs EL MAZA (Blade/Deadpool) ▰ High Level Gameplay",
     "publishedAt": "2026-08-12T14:32:32Z",
     "durationSec": 1074,
-    "viewCount": 933,
+    "viewCount": 934,
     "season": 1,
     "sides": [
       {
@@ -138964,7 +139524,7 @@
     "title": "MARVEL Tōkon ▰ Hikari (Magik/Green Goblin) vs HookGangGod (Blade/Iron-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-08-12T11:38:17Z",
     "durationSec": 649,
-    "viewCount": 2440,
+    "viewCount": 2441,
     "season": 1,
     "sides": [
       {
@@ -139036,7 +139596,7 @@
     "title": "MARVEL TOKON ▰ PUNK (#5 Ranked Spider-Man) vs CLIM (Black Panther) ▰ High Level Gameplay",
     "publishedAt": "2026-08-12T10:00:39Z",
     "durationSec": 514,
-    "viewCount": 6855,
+    "viewCount": 6861,
     "season": 1,
     "sides": [
       {
@@ -139188,7 +139748,7 @@
     "title": "MARVEL TOKON ▰ NASHFAN (Star-Lord) vs MOCH (Carnage) ▰ High Level Gameplay",
     "publishedAt": "2026-08-12T06:00:06Z",
     "durationSec": 1004,
-    "viewCount": 30548,
+    "viewCount": 30609,
     "season": 1,
     "sides": [
       {
@@ -139260,7 +139820,7 @@
     "title": "MARVEL TOKON ▰ BLUESKYGUY (Magneto) vs DIAPHONE (Strom) ▰ High Level Gameplay",
     "publishedAt": "2026-08-12T02:00:27Z",
     "durationSec": 893,
-    "viewCount": 14489,
+    "viewCount": 14512,
     "season": 1,
     "sides": [
       {
@@ -139640,7 +140200,7 @@
     "title": "MARVEL TOKON ▰ PUNK (#5 Ranked Magik) vs SONICFOX (Green Goblin) ▰ High Level Gameplay",
     "publishedAt": "2026-08-11T22:00:03Z",
     "durationSec": 607,
-    "viewCount": 9105,
+    "viewCount": 9109,
     "season": 1,
     "sides": [
       {
@@ -139910,7 +140470,7 @@
     "title": "MARVEL TOKON ▰ HOOKGANG (#1 Ranked Blade) vs PUNK (#5 Ranked Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-08-11T18:00:25Z",
     "durationSec": 884,
-    "viewCount": 12761,
+    "viewCount": 12764,
     "season": 1,
     "sides": [
       {
@@ -140095,7 +140655,7 @@
     "title": "TOKON ▰  NEONMECK (Wolverine) vs (Champion) SNAKE EYEZ 👊【MARVEL TŌKON: Fighting Souls】",
     "publishedAt": "2026-08-11T16:00:17Z",
     "durationSec": 654,
-    "viewCount": 5645,
+    "viewCount": 5647,
     "season": 1,
     "sides": [
       {
@@ -140309,7 +140869,7 @@
     "title": "MARVEL Tōkon ▰ Senshii (Spider-Man/B. Panther) vs HaramPool (Deadpool/Magneto) ▰ High Level Gameplay",
     "publishedAt": "2026-08-11T15:03:23Z",
     "durationSec": 959,
-    "viewCount": 4573,
+    "viewCount": 4574,
     "season": 1,
     "sides": [
       {
@@ -140381,7 +140941,7 @@
     "title": "MARVEL TOKON ▰ KEAZER (Danger) vs SENSHI (Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-08-11T14:00:23Z",
     "durationSec": 1214,
-    "viewCount": 14829,
+    "viewCount": 14836,
     "season": 1,
     "sides": [
       {
@@ -140646,7 +141206,7 @@
     "title": "MARVEL TOKON ▰ FENRITTI (Ghost Rider) vs KEI TENDO (Loki) ▰ High Level Gameplay",
     "publishedAt": "2026-08-11T10:00:07Z",
     "durationSec": 881,
-    "viewCount": 36135,
+    "viewCount": 36144,
     "season": 1,
     "sides": [
       {
@@ -140814,7 +141374,7 @@
     "title": "MARVEL TOKON ▰ SNAKE EYEZ (Champion) vs FUEGO (Hulk) ▰ High Level Gameplay",
     "publishedAt": "2026-08-11T06:00:21Z",
     "durationSec": 637,
-    "viewCount": 15954,
+    "viewCount": 15972,
     "season": 1,
     "sides": [
       {
@@ -140910,7 +141470,7 @@
     "title": "MARVEL Tōkon ▰ Cloud805 (Star-Lord/Blade) vs SonicFox (Spider-Man/Green Goblin) ▰High Level Gameplay",
     "publishedAt": "2026-08-11T06:00:02Z",
     "durationSec": 950,
-    "viewCount": 5469,
+    "viewCount": 5473,
     "season": 1,
     "sides": [
       {
@@ -141161,7 +141721,7 @@
     "title": "MARVEL TOKON ▰ KEAZER (Danger) vs SONICSTARS (Star-Lord) ▰ High Level Gameplay",
     "publishedAt": "2026-08-11T02:00:04Z",
     "durationSec": 852,
-    "viewCount": 41117,
+    "viewCount": 41157,
     "season": 1,
     "sides": [
       {
@@ -141518,7 +142078,7 @@
     "title": "TOKON ▰  HIKARI (Storm) vs (Champion) GR7 👊【MARVEL TŌKON: Fighting Souls】",
     "publishedAt": "2026-08-10T22:00:15Z",
     "durationSec": 470,
-    "viewCount": 1388,
+    "viewCount": 1390,
     "season": 1,
     "sides": [
       {
@@ -141593,7 +142153,7 @@
     "title": "TOKON ▰  SNAKE EYEZ (Champion) vs (Captain America) MONK 👊【MARVEL TŌKON: Fighting Souls】",
     "publishedAt": "2026-08-10T21:06:42Z",
     "durationSec": 543,
-    "viewCount": 23568,
+    "viewCount": 23576,
     "season": 1,
     "sides": [
       {
@@ -141759,7 +142319,7 @@
     "title": "MARVEL TOKON ▰ BAZOOKA (Champion) vs DIGGEN (Hulk) ▰ High Level Gameplay",
     "publishedAt": "2026-08-10T18:00:03Z",
     "durationSec": 594,
-    "viewCount": 84234,
+    "viewCount": 84240,
     "season": 1,
     "sides": [
       {
@@ -141865,7 +142425,7 @@
     "title": "Ms. Marvel vs Black Panther ▰ High Level Gameplay ▰ VGA SB vs Galliant13Star ▰ Marvel Tokon Fighting",
     "publishedAt": "2026-08-10T14:15:39Z",
     "durationSec": 237,
-    "viewCount": 815,
+    "viewCount": 816,
     "season": 1,
     "sides": [
       {
@@ -142077,7 +142637,7 @@
     "title": "TOKON ▰  LOVEROFPUNS (Champion) vs (Blade) DIAPHONE 👊【MARVEL TŌKON: Fighting Souls】",
     "publishedAt": "2026-08-10T14:14:25Z",
     "durationSec": 767,
-    "viewCount": 2321,
+    "viewCount": 2328,
     "season": 1,
     "sides": [
       {
@@ -142340,7 +142900,7 @@
     "title": "MARVEL Tōkon ▰ Hikari (Magik/Storm) vs SonicFox (Spider-Man/Green Goblin) ▰ High Level Gameplay",
     "publishedAt": "2026-08-10T10:51:01Z",
     "durationSec": 684,
-    "viewCount": 4055,
+    "viewCount": 4057,
     "season": 1,
     "sides": [
       {
@@ -142488,7 +143048,7 @@
     "title": "MARVEL TOKON ▰ BOYMANGUY (Wolverine) vs LOVEROFPUNS (Hulk) ▰ High Level Gameplay",
     "publishedAt": "2026-08-10T10:00:09Z",
     "durationSec": 886,
-    "viewCount": 22050,
+    "viewCount": 22053,
     "season": 1,
     "sides": [
       {
@@ -142664,7 +143224,7 @@
     "title": "MARVEL TOKON ▰ BLUESKYGUY (Magneto) vs HYDE (Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-08-10T06:00:20Z",
     "durationSec": 876,
-    "viewCount": 19538,
+    "viewCount": 19543,
     "season": 1,
     "sides": [
       {
@@ -142755,7 +143315,7 @@
     "title": "Star Lord vs Wolverine ▰ High Level Gameplay ▰ Robocuzz99 vs Lefty ▰ Marvel Tokon Fighting Souls",
     "publishedAt": "2026-08-10T04:15:22Z",
     "durationSec": 187,
-    "viewCount": 290,
+    "viewCount": 291,
     "season": 1,
     "sides": [
       {
@@ -142860,7 +143420,7 @@
     "title": "MARVEL TOKON ▰ PUNK (#2 Ranked Carnage) vs NIEVE (Doctor Doom) ▰ High Level Gameplay",
     "publishedAt": "2026-08-10T02:00:20Z",
     "durationSec": 876,
-    "viewCount": 85514,
+    "viewCount": 85541,
     "season": 1,
     "sides": [
       {
@@ -142950,7 +143510,7 @@
     "title": "Peni Parker vs Carnage ▰ High Level Gameplay ▰ Flash vs Insalatona ▰ Marvel Tokon Fighting Souls",
     "publishedAt": "2026-08-10T00:15:22Z",
     "durationSec": 358,
-    "viewCount": 4639,
+    "viewCount": 4648,
     "season": 1,
     "sides": [
       {
@@ -143055,7 +143615,7 @@
     "title": "Marvel Tokon ▰ KAZUNOKO (Loki) vs RAMNOCHA (Blade) ▰ MARVEL TOKON Pro level replays",
     "publishedAt": "2026-08-10T00:00:04Z",
     "durationSec": 853,
-    "viewCount": 1280,
+    "viewCount": 1283,
     "season": 1,
     "sides": [
       {
@@ -143231,7 +143791,7 @@
     "title": "MARVEL TOKON ▰ SONICFOX (Green Goblin) vs GIGANI33 (Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-08-09T22:00:03Z",
     "durationSec": 1198,
-    "viewCount": 135907,
+    "viewCount": 135937,
     "season": 1,
     "sides": [
       {
@@ -144621,7 +145181,7 @@
     "title": "TOKON ▰  SNAKE EYEZ (Champion) vs (Carnage) TUDRA 👊【MARVEL TŌKON: Fighting Souls】",
     "publishedAt": "2026-08-09T15:50:17Z",
     "durationSec": 510,
-    "viewCount": 2677,
+    "viewCount": 2679,
     "season": 1,
     "sides": [
       {
@@ -144727,7 +145287,7 @@
     "title": "MARVEL Tōkon ▰ ACNOLOGIA (Carnage/Magik) vs Hyde (Magik/Spider-Man) ▰ High Level Gameplay",
     "publishedAt": "2026-08-09T15:30:16Z",
     "durationSec": 619,
-    "viewCount": 5106,
+    "viewCount": 5107,
     "season": 1,
     "sides": [
       {
@@ -144799,7 +145359,7 @@
     "title": "MARVEL TOKON ▰ DIAPHONE (Loki) vs LOVEROFPUNS (#3 Ranked Champion) ▰ High Level Gameplay",
     "publishedAt": "2026-08-09T14:14:00Z",
     "durationSec": 726,
-    "viewCount": 22460,
+    "viewCount": 22461,
     "season": 1,
     "sides": [
       {
@@ -145249,7 +145809,7 @@
     "title": "MARVEL TOKON ▰ K7 SHOWOFF (Doctor Doom) vs NITRO (Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-08-09T06:00:05Z",
     "durationSec": 991,
-    "viewCount": 14984,
+    "viewCount": 14988,
     "season": 1,
     "sides": [
       {
@@ -145359,7 +145919,7 @@
     "title": "TOKON ▰  GIGA (Spider-Man) vs (Spider-Man) SONIC FOX 👊【MARVEL TŌKON: Fighting Souls】",
     "publishedAt": "2026-08-09T03:38:26Z",
     "durationSec": 509,
-    "viewCount": 2836,
+    "viewCount": 2838,
     "season": 1,
     "sides": [
       {
@@ -145455,7 +146015,7 @@
     "title": "MARVEL TOKON ▰ PUNK (Carnage) vs LEFTY (Wolverine) ▰ High Level Gameplay",
     "publishedAt": "2026-08-09T02:00:04Z",
     "durationSec": 941,
-    "viewCount": 94203,
+    "viewCount": 94226,
     "season": 1,
     "sides": [
       {
@@ -145536,7 +146096,7 @@
     "title": "Wolverine vs Black Panther ▰ High Level Gameplay ▰ Nar0 vs Maelis ▰ Marvel Tokon Fighting Souls",
     "publishedAt": "2026-08-09T00:15:27Z",
     "durationSec": 317,
-    "viewCount": 179,
+    "viewCount": 180,
     "season": 1,
     "sides": [
       {
@@ -145640,7 +146200,7 @@
     "title": "TOKON ▰  ZIPPY (Loki) vs (Deadpool) BLUE SKY GUY 👊【MARVEL TŌKON: Fighting Souls】",
     "publishedAt": "2026-08-09T00:00:29Z",
     "durationSec": 785,
-    "viewCount": 4325,
+    "viewCount": 4326,
     "season": 1,
     "sides": [
       {
@@ -145728,7 +146288,7 @@
     "title": "Marvel Tokon ▰ K7 SHOWOFF (Doctor Doom) vs CLOUD805 (Star Lord) ▰ MARVEL TOKON Pro level replays",
     "publishedAt": "2026-08-09T00:00:17Z",
     "durationSec": 841,
-    "viewCount": 779,
+    "viewCount": 781,
     "season": 1,
     "sides": [
       {
@@ -145798,7 +146358,7 @@
     "title": "TOKON ▰  TOKON (Spider-Man) vs (Loki) KAZUNOKO👊 【MARVEL TŌKON: Fighting Souls】",
     "publishedAt": "2026-08-08T22:29:31Z",
     "durationSec": 567,
-    "viewCount": 2430,
+    "viewCount": 2431,
     "season": 1,
     "sides": [
       {
@@ -146004,7 +146564,7 @@
     "title": "MARVEL TOKON ▰ HOOKGANG (#1 Ranked Blade) vs SONICFOX (Green Goblin) ▰ High Level Gameplay",
     "publishedAt": "2026-08-08T22:00:02Z",
     "durationSec": 1000,
-    "viewCount": 32308,
+    "viewCount": 32319,
     "season": 1,
     "sides": [
       {
@@ -146271,7 +146831,7 @@
     "title": "MARVEL TOKON ▰ SNAKE EYEZ (Champion) vs GUARDIAN (Dead Pool) ▰ High Level Gameplay",
     "publishedAt": "2026-08-08T18:03:58Z",
     "durationSec": 896,
-    "viewCount": 77815,
+    "viewCount": 77828,
     "season": 1,
     "sides": [
       {
@@ -146360,7 +146920,7 @@
     "title": "TOKON ▰  SONIC FOX (Spider-Man) vs (Magik) HOURGLASS 👊 【MARVEL TŌKON: Fighting Souls】",
     "publishedAt": "2026-08-08T15:16:25Z",
     "durationSec": 887,
-    "viewCount": 11658,
+    "viewCount": 11662,
     "season": 1,
     "sides": [
       {
@@ -146530,7 +147090,7 @@
     "title": "Deadpool vs Wolverine ▰ High Level Gameplay ▰ MannyBlaze vs Thanos ▰ Marvel Tokon Fighting Souls",
     "publishedAt": "2026-08-08T14:15:20Z",
     "durationSec": 243,
-    "viewCount": 1655,
+    "viewCount": 1658,
     "season": 1,
     "sides": [
       {
@@ -146630,7 +147190,7 @@
     "title": "MARVEL TOKON ▰ K2 (Doctor Doom) vs THE DARK KNIGHT (Magik) ▰ High Level Gameplay",
     "publishedAt": "2026-08-08T14:01:23Z",
     "durationSec": 975,
-    "viewCount": 20858,
+    "viewCount": 20860,
     "season": 1,
     "sides": [
       {
@@ -146902,7 +147462,7 @@
     "title": "MARVEL Tōkon ▰ ChrisG (Ghost Rider/Black Panther) vs Punk (Carnage/Magneto) ▰ High Level Gameplay",
     "publishedAt": "2026-08-08T11:21:32Z",
     "durationSec": 556,
-    "viewCount": 31310,
+    "viewCount": 31311,
     "season": 1,
     "sides": [
       {
@@ -147447,7 +148007,7 @@
     "title": "Marvel Tokon ▰ THE DARK NIGHT (Magik) vs SUPERNOON (Magik) ▰ MARVEL TOKON Pro level replays",
     "publishedAt": "2026-08-08T05:00:15Z",
     "durationSec": 847,
-    "viewCount": 1132,
+    "viewCount": 1134,
     "season": 1,
     "sides": [
       {
@@ -148104,7 +148664,7 @@
     "title": "MARVEL Tōkon ▰ Hikari ( Magik ) vs BlueSkyGuyBSG ( Magneto ) ▰ High Level Gameplay",
     "publishedAt": "2026-08-07T19:04:25Z",
     "durationSec": 685,
-    "viewCount": 12111,
+    "viewCount": 12112,
     "season": 1,
     "sides": [
       {
@@ -148261,7 +148821,7 @@
     "title": "Ghost Rider vs Carnage ▰ High Level Gameplay ▰ Kyrmzon vs SirPinky ▰ Marvel Tokon Fighting Souls",
     "publishedAt": "2026-08-07T18:15:25Z",
     "durationSec": 250,
-    "viewCount": 1979,
+    "viewCount": 1981,
     "season": 1,
     "sides": [
       {
@@ -148433,7 +148993,7 @@
     "title": "Marvel Tokon ▰ INDIGO (Ghost Rider) vs PUNK (Carnage) ▰ MARVEL TOKON Pro level replays",
     "publishedAt": "2026-08-07T17:06:36Z",
     "durationSec": 775,
-    "viewCount": 11806,
+    "viewCount": 11815,
     "season": 1,
     "sides": [
       {
@@ -148590,7 +149150,7 @@
     "title": "MARVEL Tōkon ▰ Zippy ( Loki ) vs Hyde ( Magik ) ▰ High Level Gameplay",
     "publishedAt": "2026-08-07T15:05:07Z",
     "durationSec": 887,
-    "viewCount": 4940,
+    "viewCount": 4942,
     "season": 1,
     "sides": [
       {
@@ -148872,7 +149432,7 @@
     "title": "FENRITTI (Hulk) vs CHIKAWA (Loki) ▰ MARVEL TOKON: High Level Gameplay",
     "publishedAt": "2026-08-07T14:00:08Z",
     "durationSec": 447,
-    "viewCount": 18798,
+    "viewCount": 18799,
     "season": 1,
     "sides": [
       {
@@ -149199,7 +149759,7 @@
     "title": "MARVEL Tōkon ▰ Hookganggod ( Blade ) vs Darkdezzy ( Storm ) ▰ High Level Gameplay",
     "publishedAt": "2026-08-07T10:38:18Z",
     "durationSec": 588,
-    "viewCount": 10306,
+    "viewCount": 10308,
     "season": 1,
     "sides": [
       {
@@ -149269,7 +149829,7 @@
     "title": "ZIPPY (Black Panther) vs LAWS (Ghost Rider) ▰ MARVEL TOKON: High Level Gameplay",
     "publishedAt": "2026-08-07T10:00:35Z",
     "durationSec": 338,
-    "viewCount": 3128,
+    "viewCount": 3138,
     "season": 1,
     "sides": [
       {
@@ -149473,7 +150033,7 @@
     "title": "Carnage vs Captain America ▰ High Level Gameplay ▰ Proto vs Klonoa ▰ Marvel Tokon Fighting Souls",
     "publishedAt": "2026-08-07T04:15:21Z",
     "durationSec": 243,
-    "viewCount": 3072,
+    "viewCount": 3074,
     "season": 1,
     "sides": [
       {
@@ -149571,7 +150131,7 @@
     "title": "SAIKKA (Star Lord) vs KING JON (Doctor Doom) ▰ MARVEL TOKON: High Level Gameplay",
     "publishedAt": "2026-08-07T04:00:37Z",
     "durationSec": 557,
-    "viewCount": 5398,
+    "viewCount": 5399,
     "season": 1,
     "sides": [
       {
@@ -149989,7 +150549,7 @@
     "title": "MARVEL Tōkon ▰ Zippy ( Black Panther ) vs K7 Showoff ( Doctor Doom ) ▰ High Level Gameplay",
     "publishedAt": "2026-08-07T01:28:24Z",
     "durationSec": 681,
-    "viewCount": 12532,
+    "viewCount": 12534,
     "season": 1,
     "sides": [
       {
@@ -150059,7 +150619,7 @@
     "title": "Hulk vs Black Panther ▰ High Level Gameplay ▰ DragonSolidSnake vs KxP ▰ Marvel Tokon Fighting Souls",
     "publishedAt": "2026-08-07T00:45:30Z",
     "durationSec": 268,
-    "viewCount": 8058,
+    "viewCount": 8060,
     "season": 1,
     "sides": [
       {
@@ -150159,7 +150719,7 @@
     "title": "Carnage vs Captain America ▰ High Level Gameplay ▰ Proto vs Klonoa ▰ Marvel Tokon Fighting Souls",
     "publishedAt": "2026-08-06T22:45:22Z",
     "durationSec": 244,
-    "viewCount": 8814,
+    "viewCount": 8829,
     "season": 1,
     "sides": [
       {
@@ -150268,7 +150828,7 @@
     "title": "MARVEL Tōkon ▰ Zippy ( Spider-Man ) vs Diaphone ( Champion ) ▰ Tokon: Day 1 online matches",
     "publishedAt": "2026-08-06T22:31:58Z",
     "durationSec": 569,
-    "viewCount": 19526,
+    "viewCount": 19561,
     "season": 1,
     "sides": [
       {
@@ -150442,7 +151002,7 @@
     "title": "Loki vs Champion ▰ High Level Gameplay ▰ Aeroga vs Diaphone ▰ Marvel Tokon Fighting Souls",
     "publishedAt": "2026-08-06T21:15:05Z",
     "durationSec": 305,
-    "viewCount": 3817,
+    "viewCount": 3820,
     "season": 1,
     "sides": [
       {
@@ -150548,7 +151108,7 @@
     "title": "MARVEL Tōkon ▰ HiAmJoy ( Magik ) vs LeviShoto ( Carnage ) ▰ Tokon: Day 1 online matches",
     "publishedAt": "2026-08-06T19:38:14Z",
     "durationSec": 689,
-    "viewCount": 23378,
+    "viewCount": 23437,
     "season": 1,
     "sides": [
       {
@@ -150618,7 +151178,7 @@
     "title": "Marvel Tokon ▰ KYRMZON (Ghost Rider) vs DIAPHONE (Loki) ▰ MARVEL TOKON Pro level replays",
     "publishedAt": "2026-08-06T19:23:34Z",
     "durationSec": 659,
-    "viewCount": 7089,
+    "viewCount": 7091,
     "season": 1,
     "sides": [
       {
@@ -152396,7 +152956,7 @@
     "title": "Marvel Tokon ➤ Nerdjosh VS Diaphone ➤ EVO 2026 Exhibitions",
     "publishedAt": "2026-06-27T02:15:13Z",
     "durationSec": 706,
-    "viewCount": 165,
+    "viewCount": 166,
     "season": 0,
     "sides": [
       {
