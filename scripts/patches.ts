@@ -160,6 +160,23 @@ export const PATCHES: PatchBoundary[] = [
     announcedOn: 'steam',
     note: 'Patch Update - 2 November 2026',
   },
+  {
+    // Fixes only (online stability, crash fixes): no balance change, no content.
+    version: '2026-11-18',
+    start: '2026-11-18',
+    announcedOn: 'steam',
+    note: 'Patch Update - 18 November 2026',
+  },
+  {
+    // Balance (mechanics and per-character), Carnage and Doctor Doom costumes,
+    // Room Customization. No new fighter, stage or season. Like 11-18's, the
+    // post went up at 07:59Z (23:59 PT the evening before); the title's date is
+    // the row's date, as for every steam-announced row.
+    version: '2026-12-14',
+    start: '2026-12-14',
+    announcedOn: 'steam',
+    note: 'Patch Update - 14 December 2026',
+  },
 ];
 
 /**
