@@ -1,27 +1,20 @@
 # Tōkon pipeline report
 
-## ⚠ ACTION REQUIRED
-
-1 self-expiring gate(s) are due:
-
-- **patch-table** (stale-patch-table, due 2026-11-16)
-  The newest patch in scripts/patches.ts is 2026-11-02, and the feed was last confirmed quiet 2026-11-16, 29 days ago. Run `npm run data:patch-check` against the vendor's news feed. If a patch shipped and is not in the table, every replay since is filed under the previous token — silently wrong. If genuinely nothing shipped, run it as `npm run data:patch-check -- --confirm-quiet` and commit scripts/patches.ts: that records today and quiets this alarm for 10 days.
-
-_Generated 2026-12-15T04:03:38.090Z_
+_Generated 2026-12-16T03:14:00.080Z_
 
 ## Coverage
 
 | channel | uploads | parsed | share |
 | --- | ---: | ---: | ---: |
-| highLevelReplays | 479 | 479 | 100.0% |
+| highLevelReplays | 484 | 484 | 100.0% |
 | proReplays | 14 | 13 | 92.9% |
-| hadoukenReplays | 905 | 206 | 22.8% |
-| replaysHub | 726 | 713 | 98.2% |
-| fightingStationX | 3776 | 224 | 5.9% |
-| fgcReplaysHub | 3019 | 41 | 1.4% |
+| hadoukenReplays | 906 | 207 | 22.8% |
+| replaysHub | 732 | 719 | 98.2% |
+| fightingStationX | 3789 | 224 | 5.9% |
+| fgcReplaysHub | 3023 | 41 | 1.4% |
 | marvelTokonYT _(events only)_ | 46 | 11 | 23.9% |
 | replayTheater _(carried)_ | — | 93 | — |
-| **total** | | **1780** | |
+| **total** | | **1792** | |
 
 ## Index intakes
 
@@ -43,21 +36,21 @@ _Entries skipped as already-known: **0** — this pull carried no tagged rows to
 
 ## Character provenance
 
-How every one of the 3560 sides got its characters.
+How every one of the 3584 sides got its characters.
 
 | tier | sides | share |
 | --- | ---: | ---: |
-| title | 104 | 2.9% |
-| description | 1044 | 29.3% |
+| title | 118 | 3.3% |
+| description | 1054 | 29.4% |
 | index | 186 | 5.2% |
-| footage | 308 | 8.7% |
-| human | 1887 | 53.0% |
+| footage | 308 | 8.6% |
+| human | 1887 | 52.7% |
 | review | 31 | 0.9% |
 
-- complete (4/4): **3375/3560** (94.8%)
+- complete (4/4): **3383/3584** (94.4%)
 - oversize (>4, mid-set team change): **14** — counted in usage, excluded from pairing
-- bench alignment: handle 1188 · character-subset 40 · ambiguous 13
-- title slot order: handle-first 2893 · chars-first 203 · parallel-lists 244
+- bench alignment: handle 1199 · character-subset 40 · ambiguous 13
+- title slot order: handle-first 2916 · chars-first 204 · parallel-lists 244
 - tier conflicts (queued for review): 1
 - title refutations (a person ruled the title wrong): **13** side(s) — named, with their evidence, by `npm run test:e2e`
 - decomposed-Ō titles seen: 0
@@ -66,24 +59,24 @@ How every one of the 3560 sides got its characters.
 
 | fighters on a side | sides | share |
 | --- | ---: | ---: |
-| 1 | 126 | 3.5% |
-| 2 | 26 | 0.7% |
-| 3 | 33 | 0.9% |
-| 4 | 3361 | 94.4% |
+| 1 | 139 | 3.9% |
+| 2 | 27 | 0.8% |
+| 3 | 35 | 1.0% |
+| 4 | 3369 | 94.0% |
 | 5 _(mid-set change)_ | 11 | 0.3% |
 | 6 _(mid-set change)_ | 2 | 0.1% |
 | 7 _(mid-set change)_ | 1 | 0.0% |
 
-- **185 side(s) awaiting a drain** across 104 record(s) — oldest published **22 day(s)** ago
+- **201 side(s) awaiting a drain** across 113 record(s) — oldest published **23 day(s)** ago
 
-> The bench queue is at 104 (nudge threshold 40).
+> The bench queue is at 113 (nudge threshold 40).
 > Run `npm run data:catchup` locally — the cron cannot do this: extraction
 > needs a logged-in YouTube session from a residential address.
 
 ## Queues
 
 - review queue (never published): **2** — character-completion 2
-- bench queue (published, incomplete): **104**
+- bench queue (published, incomplete): **113**
 
 ## Player identity
 
@@ -154,10 +147,10 @@ No data/tournaments.json — Tōkon has no Liquipedia page yet (scripts/tourname
 
 | reason | count |
 | --- | ---: |
-| other-game | 4520 |
-| not-tokon | 1613 |
+| other-game | 4524 |
+| not-tokon | 1620 |
 | pre-launch | 663 |
-| not-a-match | 315 |
+| not-a-match | 321 |
 | short-duration | 103 |
 | not-an-event | 35 |
 | char-unresolved | 23 |
