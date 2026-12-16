@@ -1,20 +1,20 @@
 # Tōkon pipeline report
 
-_Generated 2026-12-16T03:14:00.080Z_
+_Generated 2026-12-16T18:24:23.156Z_
 
 ## Coverage
 
 | channel | uploads | parsed | share |
 | --- | ---: | ---: | ---: |
-| highLevelReplays | 484 | 484 | 100.0% |
+| highLevelReplays | 487 | 487 | 100.0% |
 | proReplays | 14 | 13 | 92.9% |
 | hadoukenReplays | 906 | 207 | 22.8% |
-| replaysHub | 732 | 719 | 98.2% |
-| fightingStationX | 3789 | 224 | 5.9% |
-| fgcReplaysHub | 3023 | 41 | 1.4% |
+| replaysHub | 736 | 723 | 98.2% |
+| fightingStationX | 3795 | 224 | 5.9% |
+| fgcReplaysHub | 3025 | 41 | 1.4% |
 | marvelTokonYT _(events only)_ | 46 | 11 | 23.9% |
 | replayTheater _(carried)_ | — | 93 | — |
-| **total** | | **1792** | |
+| **total** | | **1799** | |
 
 ## Index intakes
 
@@ -29,28 +29,28 @@ the committed records are carried, and the run stays green.
 
 _The pull ran and found no new tournament entries, so the committed catalogue_
 _was carried unchanged._
-_The cursor still advanced — a quiet day is the ordinary case here, not a_
-_failed one._
+_The cursor did not move: the catalogue has taken no new Tōkon entry since_
+_the last pull — quieter still, and equally ordinary._
 
 _Entries skipped as already-known: **0** — this pull carried no tagged rows to check._
 
 ## Character provenance
 
-How every one of the 3584 sides got its characters.
+How every one of the 3598 sides got its characters.
 
 | tier | sides | share |
 | --- | ---: | ---: |
-| title | 118 | 3.3% |
-| description | 1054 | 29.4% |
+| title | 126 | 3.5% |
+| description | 1060 | 29.5% |
 | index | 186 | 5.2% |
 | footage | 308 | 8.6% |
-| human | 1887 | 52.7% |
+| human | 1887 | 52.4% |
 | review | 31 | 0.9% |
 
-- complete (4/4): **3383/3584** (94.4%)
+- complete (4/4): **3389/3598** (94.2%)
 - oversize (>4, mid-set team change): **14** — counted in usage, excluded from pairing
-- bench alignment: handle 1199 · character-subset 40 · ambiguous 13
-- title slot order: handle-first 2916 · chars-first 204 · parallel-lists 244
+- bench alignment: handle 1205 · character-subset 41 · ambiguous 13
+- title slot order: handle-first 2930 · chars-first 204 · parallel-lists 244
 - tier conflicts (queued for review): 1
 - title refutations (a person ruled the title wrong): **13** side(s) — named, with their evidence, by `npm run test:e2e`
 - decomposed-Ō titles seen: 0
@@ -59,28 +59,28 @@ How every one of the 3584 sides got its characters.
 
 | fighters on a side | sides | share |
 | --- | ---: | ---: |
-| 1 | 139 | 3.9% |
+| 1 | 147 | 4.1% |
 | 2 | 27 | 0.8% |
 | 3 | 35 | 1.0% |
-| 4 | 3369 | 94.0% |
+| 4 | 3375 | 93.8% |
 | 5 _(mid-set change)_ | 11 | 0.3% |
 | 6 _(mid-set change)_ | 2 | 0.1% |
 | 7 _(mid-set change)_ | 1 | 0.0% |
 
-- **201 side(s) awaiting a drain** across 113 record(s) — oldest published **23 day(s)** ago
+- **209 side(s) awaiting a drain** across 117 record(s) — oldest published **24 day(s)** ago
 
-> The bench queue is at 113 (nudge threshold 40).
+> The bench queue is at 117 (nudge threshold 40).
 > Run `npm run data:catchup` locally — the cron cannot do this: extraction
 > needs a logged-in YouTube session from a residential address.
 
 ## Queues
 
 - review queue (never published): **2** — character-completion 2
-- bench queue (published, incomplete): **113**
+- bench queue (published, incomplete): **117**
 
 ## Player identity
 
-22 identity(s) resolved from more than one spelling. The
+23 identity(s) resolved from more than one spelling. The
 retired ids are 301-redirected from vercel.json — run `npm run data:redirects`
 after changing scripts/players.ts, or the old URLs 404.
 
@@ -98,6 +98,7 @@ after changing scripts/players.ts, or the old URLs 404.
 | `jonnie-a` | `jonniea` |
 | `kingcreed` | `king-creed` |
 | `master-of-reaper` | `masterofreaper` |
+| `mr-cool-guy` | `mrcoolguy` |
 | `mr-marben` | `mrmarben` |
 | `mrchupy` | `mr-chupy` |
 | `nychrisg` | `nychris-g` |
@@ -147,11 +148,11 @@ No data/tournaments.json — Tōkon has no Liquipedia page yet (scripts/tourname
 
 | reason | count |
 | --- | ---: |
-| other-game | 4524 |
-| not-tokon | 1620 |
+| other-game | 4526 |
+| not-tokon | 1621 |
 | pre-launch | 663 |
-| not-a-match | 321 |
-| short-duration | 103 |
+| not-a-match | 324 |
+| short-duration | 105 |
 | not-an-event | 35 |
 | char-unresolved | 23 |
 | no-vs-title | 13 |
