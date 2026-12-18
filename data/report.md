@@ -1,20 +1,20 @@
 # Tōkon pipeline report
 
-_Generated 2026-12-17T14:38:47.907Z_
+_Generated 2026-12-18T14:25:59.409Z_
 
 ## Coverage
 
 | channel | uploads | parsed | share |
 | --- | ---: | ---: | ---: |
-| highLevelReplays | 491 | 491 | 100.0% |
+| highLevelReplays | 496 | 496 | 100.0% |
 | proReplays | 14 | 13 | 92.9% |
 | hadoukenReplays | 906 | 207 | 22.8% |
-| replaysHub | 741 | 728 | 98.2% |
-| fightingStationX | 3801 | 224 | 5.9% |
-| fgcReplaysHub | 3028 | 41 | 1.4% |
+| replaysHub | 747 | 734 | 98.3% |
+| fightingStationX | 3809 | 224 | 5.9% |
+| fgcReplaysHub | 3032 | 41 | 1.4% |
 | marvelTokonYT _(events only)_ | 46 | 11 | 23.9% |
 | replayTheater _(carried)_ | — | 93 | — |
-| **total** | | **1808** | |
+| **total** | | **1819** | |
 
 ## Index intakes
 
@@ -36,21 +36,21 @@ _Entries skipped as already-known: **0** — this pull carried no tagged rows to
 
 ## Character provenance
 
-How every one of the 3616 sides got its characters.
+How every one of the 3638 sides got its characters.
 
 | tier | sides | share |
 | --- | ---: | ---: |
-| title | 136 | 3.8% |
-| description | 1068 | 29.5% |
+| title | 148 | 4.1% |
+| description | 1078 | 29.6% |
 | index | 186 | 5.1% |
 | footage | 308 | 8.5% |
-| human | 1887 | 52.2% |
+| human | 1887 | 51.9% |
 | review | 31 | 0.9% |
 
-- complete (4/4): **3397/3616** (93.9%)
+- complete (4/4): **3407/3638** (93.7%)
 - oversize (>4, mid-set team change): **14** — counted in usage, excluded from pairing
-- bench alignment: handle 1213 · character-subset 42 · ambiguous 13
-- title slot order: handle-first 2948 · chars-first 204 · parallel-lists 244
+- bench alignment: handle 1224 · character-subset 42 · ambiguous 13
+- title slot order: handle-first 2970 · chars-first 204 · parallel-lists 244
 - tier conflicts (queued for review): 1
 - title refutations (a person ruled the title wrong): **13** side(s) — named, with their evidence, by `npm run test:e2e`
 - decomposed-Ō titles seen: 0
@@ -59,24 +59,24 @@ How every one of the 3616 sides got its characters.
 
 | fighters on a side | sides | share |
 | --- | ---: | ---: |
-| 1 | 157 | 4.3% |
-| 2 | 27 | 0.7% |
+| 1 | 168 | 4.6% |
+| 2 | 28 | 0.8% |
 | 3 | 35 | 1.0% |
-| 4 | 3383 | 93.6% |
+| 4 | 3393 | 93.3% |
 | 5 _(mid-set change)_ | 11 | 0.3% |
 | 6 _(mid-set change)_ | 2 | 0.1% |
 | 7 _(mid-set change)_ | 1 | 0.0% |
 
-- **219 side(s) awaiting a drain** across 122 record(s) — oldest published **24 day(s)** ago
+- **231 side(s) awaiting a drain** across 128 record(s) — oldest published **25 day(s)** ago
 
-> The bench queue is at 122 (nudge threshold 40).
+> The bench queue is at 128 (nudge threshold 40).
 > Run `npm run data:catchup` locally — the cron cannot do this: extraction
 > needs a logged-in YouTube session from a residential address.
 
 ## Queues
 
 - review queue (never published): **2** — character-completion 2
-- bench queue (published, incomplete): **122**
+- bench queue (published, incomplete): **128**
 
 ## Player identity
 
@@ -148,11 +148,11 @@ No data/tournaments.json — Tōkon has no Liquipedia page yet (scripts/tourname
 
 | reason | count |
 | --- | ---: |
-| other-game | 4529 |
-| not-tokon | 1623 |
+| other-game | 4536 |
+| not-tokon | 1627 |
 | pre-launch | 663 |
 | not-a-match | 327 |
-| short-duration | 106 |
+| short-duration | 107 |
 | not-an-event | 35 |
 | char-unresolved | 23 |
 | no-vs-title | 13 |
@@ -206,7 +206,7 @@ garbled game name gets a human verdict instead of a quiet player page.
 | handle | records | example |
 | --- | ---: | --- |
 | `TOKON` | 9 | 1_WCacg-NBs |
-| `HTokon` | 7 | SLu8hZfYr90 |
+| `HTokon` | 8 | AftaOykCIiA |
 | `TOKON PLAYER` | 6 | 9G-yCsKqlDI |
 | `JOHN TOKON` | 4 | fy_q-s3C8m8 |
 | `DR. MARVEL` | 2 | P1UvhORYCpM |
