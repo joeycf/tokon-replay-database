@@ -1,20 +1,20 @@
 # Tōkon pipeline report
 
-_Generated 2026-12-18T14:25:59.409Z_
+_Generated 2026-12-19T13:36:42.350Z_
 
 ## Coverage
 
 | channel | uploads | parsed | share |
 | --- | ---: | ---: | ---: |
-| highLevelReplays | 496 | 496 | 100.0% |
+| highLevelReplays | 500 | 500 | 100.0% |
 | proReplays | 14 | 13 | 92.9% |
 | hadoukenReplays | 906 | 207 | 22.8% |
-| replaysHub | 747 | 734 | 98.3% |
-| fightingStationX | 3809 | 224 | 5.9% |
-| fgcReplaysHub | 3032 | 41 | 1.4% |
+| replaysHub | 752 | 739 | 98.3% |
+| fightingStationX | 3816 | 224 | 5.9% |
+| fgcReplaysHub | 3036 | 41 | 1.4% |
 | marvelTokonYT _(events only)_ | 46 | 11 | 23.9% |
 | replayTheater _(carried)_ | — | 93 | — |
-| **total** | | **1819** | |
+| **total** | | **1828** | |
 
 ## Index intakes
 
@@ -36,21 +36,21 @@ _Entries skipped as already-known: **0** — this pull carried no tagged rows to
 
 ## Character provenance
 
-How every one of the 3638 sides got its characters.
+How every one of the 3656 sides got its characters.
 
 | tier | sides | share |
 | --- | ---: | ---: |
-| title | 148 | 4.1% |
-| description | 1078 | 29.6% |
+| title | 158 | 4.3% |
+| description | 1086 | 29.7% |
 | index | 186 | 5.1% |
-| footage | 308 | 8.5% |
-| human | 1887 | 51.9% |
-| review | 31 | 0.9% |
+| footage | 308 | 8.4% |
+| human | 1887 | 51.6% |
+| review | 31 | 0.8% |
 
-- complete (4/4): **3407/3638** (93.7%)
+- complete (4/4): **3415/3656** (93.4%)
 - oversize (>4, mid-set team change): **14** — counted in usage, excluded from pairing
-- bench alignment: handle 1224 · character-subset 42 · ambiguous 13
-- title slot order: handle-first 2970 · chars-first 204 · parallel-lists 244
+- bench alignment: handle 1233 · character-subset 42 · ambiguous 13
+- title slot order: handle-first 2988 · chars-first 204 · parallel-lists 244
 - tier conflicts (queued for review): 1
 - title refutations (a person ruled the title wrong): **13** side(s) — named, with their evidence, by `npm run test:e2e`
 - decomposed-Ō titles seen: 0
@@ -59,28 +59,28 @@ How every one of the 3638 sides got its characters.
 
 | fighters on a side | sides | share |
 | --- | ---: | ---: |
-| 1 | 168 | 4.6% |
+| 1 | 178 | 4.9% |
 | 2 | 28 | 0.8% |
 | 3 | 35 | 1.0% |
-| 4 | 3393 | 93.3% |
+| 4 | 3401 | 93.0% |
 | 5 _(mid-set change)_ | 11 | 0.3% |
 | 6 _(mid-set change)_ | 2 | 0.1% |
 | 7 _(mid-set change)_ | 1 | 0.0% |
 
-- **231 side(s) awaiting a drain** across 128 record(s) — oldest published **25 day(s)** ago
+- **241 side(s) awaiting a drain** across 133 record(s) — oldest published **26 day(s)** ago
 
-> The bench queue is at 128 (nudge threshold 40).
+> The bench queue is at 133 (nudge threshold 40).
 > Run `npm run data:catchup` locally — the cron cannot do this: extraction
 > needs a logged-in YouTube session from a residential address.
 
 ## Queues
 
 - review queue (never published): **2** — character-completion 2
-- bench queue (published, incomplete): **128**
+- bench queue (published, incomplete): **133**
 
 ## Player identity
 
-23 identity(s) resolved from more than one spelling. The
+24 identity(s) resolved from more than one spelling. The
 retired ids are 301-redirected from vercel.json — run `npm run data:redirects`
 after changing scripts/players.ts, or the old URLs 404.
 
@@ -90,6 +90,7 @@ after changing scripts/players.ts, or the old URLs 404.
 | `blueskyguy` | `blue-sky-guy` |
 | `boymanguy` | `boy-man-guy` |
 | `dragon-von-doom` | `dragonvondoom` |
+| `f-champ` | `fchamp` |
 | `galefwq` | `gale-fwq` |
 | `ghost-of-evo` | `ghostofevo` |
 | `gotham-paladin` | `gothampaladin` |
@@ -148,11 +149,11 @@ No data/tournaments.json — Tōkon has no Liquipedia page yet (scripts/tourname
 
 | reason | count |
 | --- | ---: |
-| other-game | 4536 |
-| not-tokon | 1627 |
+| other-game | 4543 |
+| not-tokon | 1628 |
 | pre-launch | 663 |
-| not-a-match | 327 |
-| short-duration | 107 |
+| not-a-match | 329 |
+| short-duration | 108 |
 | not-an-event | 35 |
 | char-unresolved | 23 |
 | no-vs-title | 13 |
@@ -205,8 +206,8 @@ garbled game name gets a human verdict instead of a quiet player page.
 
 | handle | records | example |
 | --- | ---: | --- |
+| `HTokon` | 9 | A2DvqJhK64c |
 | `TOKON` | 9 | 1_WCacg-NBs |
-| `HTokon` | 8 | AftaOykCIiA |
 | `TOKON PLAYER` | 6 | 9G-yCsKqlDI |
 | `JOHN TOKON` | 4 | fy_q-s3C8m8 |
 | `DR. MARVEL` | 2 | P1UvhORYCpM |
