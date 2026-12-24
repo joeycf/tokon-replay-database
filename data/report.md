@@ -1,20 +1,20 @@
 # Tōkon pipeline report
 
-_Generated 2026-12-23T15:13:18.239Z_
+_Generated 2026-12-24T15:08:43.927Z_
 
 ## Coverage
 
 | channel | uploads | parsed | share |
 | --- | ---: | ---: | ---: |
-| highLevelReplays | 520 | 520 | 100.0% |
+| highLevelReplays | 525 | 525 | 100.0% |
 | proReplays | 14 | 13 | 92.9% |
 | hadoukenReplays | 907 | 207 | 22.8% |
-| replaysHub | 777 | 764 | 98.3% |
-| fightingStationX | 3840 | 224 | 5.8% |
-| fgcReplaysHub | 3052 | 41 | 1.3% |
+| replaysHub | 783 | 770 | 98.3% |
+| fightingStationX | 3850 | 224 | 5.8% |
+| fgcReplaysHub | 3056 | 41 | 1.3% |
 | marvelTokonYT _(events only)_ | 46 | 11 | 23.9% |
 | replayTheater _(carried)_ | — | 93 | — |
-| **total** | | **1873** | |
+| **total** | | **1884** | |
 
 ## Index intakes
 
@@ -36,21 +36,21 @@ _Entries skipped as already-known: **0** — this pull carried no tagged rows to
 
 ## Character provenance
 
-How every one of the 3746 sides got its characters.
+How every one of the 3768 sides got its characters.
 
 | tier | sides | share |
 | --- | ---: | ---: |
-| title | 208 | 5.6% |
-| description | 1126 | 30.1% |
-| index | 186 | 5.0% |
+| title | 220 | 5.8% |
+| description | 1136 | 30.1% |
+| index | 186 | 4.9% |
 | footage | 308 | 8.2% |
-| human | 1887 | 50.4% |
+| human | 1887 | 50.1% |
 | review | 31 | 0.8% |
 
-- complete (4/4): **3455/3746** (92.2%)
+- complete (4/4): **3465/3768** (92.0%)
 - oversize (>4, mid-set team change): **14** — counted in usage, excluded from pairing
-- bench alignment: handle 1277 · character-subset 43 · ambiguous 13
-- title slot order: handle-first 3078 · chars-first 204 · parallel-lists 244
+- bench alignment: handle 1288 · character-subset 43 · ambiguous 13
+- title slot order: handle-first 3100 · chars-first 204 · parallel-lists 244
 - tier conflicts (queued for review): 1
 - title refutations (a person ruled the title wrong): **13** side(s) — named, with their evidence, by `npm run test:e2e`
 - decomposed-Ō titles seen: 0
@@ -59,24 +59,24 @@ How every one of the 3746 sides got its characters.
 
 | fighters on a side | sides | share |
 | --- | ---: | ---: |
-| 1 | 225 | 6.0% |
-| 2 | 31 | 0.8% |
+| 1 | 235 | 6.2% |
+| 2 | 33 | 0.9% |
 | 3 | 35 | 0.9% |
-| 4 | 3441 | 91.9% |
+| 4 | 3451 | 91.6% |
 | 5 _(mid-set change)_ | 11 | 0.3% |
 | 6 _(mid-set change)_ | 2 | 0.1% |
 | 7 _(mid-set change)_ | 1 | 0.0% |
 
-- **291 side(s) awaiting a drain** across 158 record(s) — oldest published **30 day(s)** ago
+- **303 side(s) awaiting a drain** across 164 record(s) — oldest published **31 day(s)** ago
 
-> The bench queue is at 158 (nudge threshold 40).
+> The bench queue is at 164 (nudge threshold 40).
 > Run `npm run data:catchup` locally — the cron cannot do this: extraction
 > needs a logged-in YouTube session from a residential address.
 
 ## Queues
 
 - review queue (never published): **3** — character-completion 3
-- bench queue (published, incomplete): **158**
+- bench queue (published, incomplete): **164**
 
 ## Player identity
 
@@ -150,8 +150,8 @@ No data/tournaments.json — Tōkon has no Liquipedia page yet (scripts/tourname
 
 | reason | count |
 | --- | ---: |
-| other-game | 4563 |
-| not-tokon | 1636 |
+| other-game | 4568 |
+| not-tokon | 1645 |
 | pre-launch | 663 |
 | not-a-match | 336 |
 | short-duration | 113 |
@@ -191,11 +191,11 @@ Text no roster alias covered. A new fighter, a new nickname, or a typo —
 | text | count | example |
 | --- | ---: | --- |
 | `D.` | 2 | HYJ7FPVIMo4 |
+| `Paker` | 2 | 6FaAyCt7Ork |
 | `Raked` | 2 | 8YIAqBNiMhU |
 | `M.Marvel` | 1 | dlsJgPdctWI |
 | `M.MarvelD.` | 1 | KU7BPzGBOr8 |
 | `B.Penther` | 1 | tKpnZ4wyuPg |
-| `Paker` | 1 | lvIsJvSRS5o |
 | `SipderMan` | 1 | 7Muj4Ha1FyI |
 | `GreenGoblin` | 1 | gy5Cd9rpbng |
 
@@ -207,8 +207,8 @@ garbled game name gets a human verdict instead of a quiet player page.
 
 | handle | records | example |
 | --- | ---: | --- |
+| `TOKON` | 10 | uFpPg6XKN74 |
 | `HTokon` | 10 | bneBVfsYAQQ |
-| `TOKON` | 9 | 1_WCacg-NBs |
 | `TOKON PLAYER` | 6 | 9G-yCsKqlDI |
 | `JOHN TOKON` | 4 | fy_q-s3C8m8 |
 | `DR. MARVEL` | 2 | P1UvhORYCpM |
