@@ -7,21 +7,21 @@
 - **patch-table** (stale-patch-table, due 2026-12-14)
   The newest patch in scripts/patches.ts is 2026-12-14, 13 days old. Run `npm run data:patch-check` against the vendor's news feed. If a patch shipped and is not in the table, every replay since is filed under the previous token — silently wrong. If genuinely nothing shipped, run it as `npm run data:patch-check -- --confirm-quiet` and commit scripts/patches.ts: that records today and quiets this alarm for 10 days.
 
-_Generated 2026-12-27T14:54:59.321Z_
+_Generated 2026-12-27T18:10:37.224Z_
 
 ## Coverage
 
 | channel | uploads | parsed | share |
 | --- | ---: | ---: | ---: |
-| highLevelReplays | 539 | 539 | 100.0% |
+| highLevelReplays | 540 | 540 | 100.0% |
 | proReplays | 14 | 13 | 92.9% |
 | hadoukenReplays | 907 | 207 | 22.8% |
-| replaysHub | 798 | 785 | 98.4% |
-| fightingStationX | 3879 | 224 | 5.8% |
-| fgcReplaysHub | 3067 | 41 | 1.3% |
+| replaysHub | 799 | 786 | 98.4% |
+| fightingStationX | 3880 | 224 | 5.8% |
+| fgcReplaysHub | 3068 | 41 | 1.3% |
 | marvelTokonYT _(events only)_ | 46 | 11 | 23.9% |
 | replayTheater _(carried)_ | — | 93 | — |
-| **total** | | **1913** | |
+| **total** | | **1915** | |
 
 ## Index intakes
 
@@ -36,28 +36,28 @@ the committed records are carried, and the run stays green.
 
 _The pull ran and found no new tournament entries, so the committed catalogue_
 _was carried unchanged._
-_The cursor still advanced — a quiet day is the ordinary case here, not a_
-_failed one._
+_The cursor did not move: the catalogue has taken no new Tōkon entry since_
+_the last pull — quieter still, and equally ordinary._
 
 _Entries skipped as already-known: **0** — this pull carried no tagged rows to check._
 
 ## Character provenance
 
-How every one of the 3826 sides got its characters.
+How every one of the 3830 sides got its characters.
 
 | tier | sides | share |
 | --- | ---: | ---: |
-| title | 250 | 6.5% |
-| description | 1164 | 30.4% |
+| title | 246 | 6.4% |
+| description | 1166 | 30.4% |
 | index | 186 | 4.9% |
-| footage | 308 | 8.1% |
-| human | 1887 | 49.3% |
+| footage | 297 | 7.8% |
+| human | 1904 | 49.7% |
 | review | 31 | 0.8% |
 
-- complete (4/4): **3493/3826** (91.3%)
+- complete (4/4): **3512/3830** (91.7%)
 - oversize (>4, mid-set team change): **14** — counted in usage, excluded from pairing
-- bench alignment: handle 1317 · character-subset 43 · ambiguous 13
-- title slot order: handle-first 3158 · chars-first 204 · parallel-lists 244
+- bench alignment: character-subset 44 · handle 1318 · ambiguous 13
+- title slot order: handle-first 3162 · chars-first 204 · parallel-lists 244
 - tier conflicts (queued for review): 1
 - title refutations (a person ruled the title wrong): **13** side(s) — named, with their evidence, by `npm run test:e2e`
 - decomposed-Ō titles seen: 0
@@ -66,24 +66,24 @@ How every one of the 3826 sides got its characters.
 
 | fighters on a side | sides | share |
 | --- | ---: | ---: |
-| 1 | 265 | 6.9% |
-| 2 | 33 | 0.9% |
-| 3 | 35 | 0.9% |
-| 4 | 3479 | 90.9% |
+| 1 | 259 | 6.8% |
+| 2 | 31 | 0.8% |
+| 3 | 28 | 0.7% |
+| 4 | 3498 | 91.3% |
 | 5 _(mid-set change)_ | 11 | 0.3% |
 | 6 _(mid-set change)_ | 2 | 0.1% |
 | 7 _(mid-set change)_ | 1 | 0.0% |
 
-- **333 side(s) awaiting a drain** across 179 record(s) — oldest published **34 day(s)** ago
+- **318 side(s) awaiting a drain** across 170 record(s) — oldest published **35 day(s)** ago
 
-> The bench queue is at 179 (nudge threshold 40).
+> The bench queue is at 170 (nudge threshold 40).
 > Run `npm run data:catchup` locally — the cron cannot do this: extraction
 > needs a logged-in YouTube session from a residential address.
 
 ## Queues
 
 - review queue (never published): **3** — character-completion 3
-- bench queue (published, incomplete): **179**
+- bench queue (published, incomplete): **170**
 
 ## Player identity
 
@@ -157,8 +157,8 @@ No data/tournaments.json — Tōkon has no Liquipedia page yet (scripts/tourname
 
 | reason | count |
 | --- | ---: |
-| other-game | 4582 |
-| not-tokon | 1666 |
+| other-game | 4583 |
+| not-tokon | 1667 |
 | pre-launch | 663 |
 | not-a-match | 339 |
 | short-duration | 115 |
