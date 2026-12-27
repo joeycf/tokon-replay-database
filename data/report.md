@@ -5,23 +5,23 @@
 1 self-expiring gate(s) are due:
 
 - **patch-table** (stale-patch-table, due 2026-12-14)
-  The newest patch in scripts/patches.ts is 2026-12-14, 12 days old. Run `npm run data:patch-check` against the vendor's news feed. If a patch shipped and is not in the table, every replay since is filed under the previous token — silently wrong. If genuinely nothing shipped, run it as `npm run data:patch-check -- --confirm-quiet` and commit scripts/patches.ts: that records today and quiets this alarm for 10 days.
+  The newest patch in scripts/patches.ts is 2026-12-14, 13 days old. Run `npm run data:patch-check` against the vendor's news feed. If a patch shipped and is not in the table, every replay since is filed under the previous token — silently wrong. If genuinely nothing shipped, run it as `npm run data:patch-check -- --confirm-quiet` and commit scripts/patches.ts: that records today and quiets this alarm for 10 days.
 
-_Generated 2026-12-26T14:28:49.905Z_
+_Generated 2026-12-27T14:54:59.321Z_
 
 ## Coverage
 
 | channel | uploads | parsed | share |
 | --- | ---: | ---: | ---: |
-| highLevelReplays | 533 | 533 | 100.0% |
+| highLevelReplays | 539 | 539 | 100.0% |
 | proReplays | 14 | 13 | 92.9% |
 | hadoukenReplays | 907 | 207 | 22.8% |
-| replaysHub | 792 | 779 | 98.4% |
-| fightingStationX | 3870 | 224 | 5.8% |
-| fgcReplaysHub | 3064 | 41 | 1.3% |
+| replaysHub | 798 | 785 | 98.4% |
+| fightingStationX | 3879 | 224 | 5.8% |
+| fgcReplaysHub | 3067 | 41 | 1.3% |
 | marvelTokonYT _(events only)_ | 46 | 11 | 23.9% |
 | replayTheater _(carried)_ | — | 93 | — |
-| **total** | | **1901** | |
+| **total** | | **1913** | |
 
 ## Index intakes
 
@@ -43,21 +43,21 @@ _Entries skipped as already-known: **0** — this pull carried no tagged rows to
 
 ## Character provenance
 
-How every one of the 3802 sides got its characters.
+How every one of the 3826 sides got its characters.
 
 | tier | sides | share |
 | --- | ---: | ---: |
-| title | 238 | 6.3% |
-| description | 1152 | 30.3% |
+| title | 250 | 6.5% |
+| description | 1164 | 30.4% |
 | index | 186 | 4.9% |
 | footage | 308 | 8.1% |
-| human | 1887 | 49.6% |
+| human | 1887 | 49.3% |
 | review | 31 | 0.8% |
 
-- complete (4/4): **3481/3802** (91.6%)
+- complete (4/4): **3493/3826** (91.3%)
 - oversize (>4, mid-set team change): **14** — counted in usage, excluded from pairing
-- bench alignment: handle 1305 · character-subset 43 · ambiguous 13
-- title slot order: handle-first 3134 · chars-first 204 · parallel-lists 244
+- bench alignment: handle 1317 · character-subset 43 · ambiguous 13
+- title slot order: handle-first 3158 · chars-first 204 · parallel-lists 244
 - tier conflicts (queued for review): 1
 - title refutations (a person ruled the title wrong): **13** side(s) — named, with their evidence, by `npm run test:e2e`
 - decomposed-Ō titles seen: 0
@@ -66,24 +66,24 @@ How every one of the 3802 sides got its characters.
 
 | fighters on a side | sides | share |
 | --- | ---: | ---: |
-| 1 | 253 | 6.7% |
+| 1 | 265 | 6.9% |
 | 2 | 33 | 0.9% |
 | 3 | 35 | 0.9% |
-| 4 | 3467 | 91.2% |
+| 4 | 3479 | 90.9% |
 | 5 _(mid-set change)_ | 11 | 0.3% |
 | 6 _(mid-set change)_ | 2 | 0.1% |
 | 7 _(mid-set change)_ | 1 | 0.0% |
 
-- **321 side(s) awaiting a drain** across 173 record(s) — oldest published **33 day(s)** ago
+- **333 side(s) awaiting a drain** across 179 record(s) — oldest published **34 day(s)** ago
 
-> The bench queue is at 173 (nudge threshold 40).
+> The bench queue is at 179 (nudge threshold 40).
 > Run `npm run data:catchup` locally — the cron cannot do this: extraction
 > needs a logged-in YouTube session from a residential address.
 
 ## Queues
 
 - review queue (never published): **3** — character-completion 3
-- bench queue (published, incomplete): **173**
+- bench queue (published, incomplete): **179**
 
 ## Player identity
 
@@ -157,10 +157,10 @@ No data/tournaments.json — Tōkon has no Liquipedia page yet (scripts/tourname
 
 | reason | count |
 | --- | ---: |
-| other-game | 4579 |
-| not-tokon | 1658 |
+| other-game | 4582 |
+| not-tokon | 1666 |
 | pre-launch | 663 |
-| not-a-match | 338 |
+| not-a-match | 339 |
 | short-duration | 115 |
 | not-an-event | 35 |
 | char-unresolved | 24 |
@@ -214,7 +214,7 @@ garbled game name gets a human verdict instead of a quiet player page.
 
 | handle | records | example |
 | --- | ---: | --- |
-| `HTokon` | 11 | xQCWXfdrstY |
+| `HTokon` | 13 | 9HgncxfU4Hw |
 | `TOKON` | 10 | uFpPg6XKN74 |
 | `TOKON PLAYER` | 6 | 9G-yCsKqlDI |
 | `JOHN TOKON` | 4 | fy_q-s3C8m8 |
