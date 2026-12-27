@@ -1,20 +1,27 @@
 # Tōkon pipeline report
 
-_Generated 2026-12-17T14:16:11.534Z_
+## ⚠ ACTION REQUIRED
+
+1 self-expiring gate(s) are due:
+
+- **patch-table** (stale-patch-table, due 2026-12-14)
+  The newest patch in scripts/patches.ts is 2026-12-14, 13 days old. Run `npm run data:patch-check` against the vendor's news feed. If a patch shipped and is not in the table, every replay since is filed under the previous token — silently wrong. If genuinely nothing shipped, run it as `npm run data:patch-check -- --confirm-quiet` and commit scripts/patches.ts: that records today and quiets this alarm for 10 days.
+
+_Generated 2026-12-27T14:54:59.321Z_
 
 ## Coverage
 
 | channel | uploads | parsed | share |
 | --- | ---: | ---: | ---: |
-| highLevelReplays | 491 | 491 | 100.0% |
+| highLevelReplays | 539 | 539 | 100.0% |
 | proReplays | 14 | 13 | 92.9% |
-| hadoukenReplays | 906 | 207 | 22.8% |
-| replaysHub | 741 | 728 | 98.2% |
-| fightingStationX | 3800 | 224 | 5.9% |
-| fgcReplaysHub | 3028 | 41 | 1.4% |
+| hadoukenReplays | 907 | 207 | 22.8% |
+| replaysHub | 798 | 785 | 98.4% |
+| fightingStationX | 3879 | 224 | 5.8% |
+| fgcReplaysHub | 3067 | 41 | 1.3% |
 | marvelTokonYT _(events only)_ | 46 | 11 | 23.9% |
 | replayTheater _(carried)_ | — | 93 | — |
-| **total** | | **1808** | |
+| **total** | | **1913** | |
 
 ## Index intakes
 
@@ -29,28 +36,28 @@ the committed records are carried, and the run stays green.
 
 _The pull ran and found no new tournament entries, so the committed catalogue_
 _was carried unchanged._
-_The cursor did not move: the catalogue has taken no new Tōkon entry since_
-_the last pull — quieter still, and equally ordinary._
+_The cursor still advanced — a quiet day is the ordinary case here, not a_
+_failed one._
 
 _Entries skipped as already-known: **0** — this pull carried no tagged rows to check._
 
 ## Character provenance
 
-How every one of the 3616 sides got its characters.
+How every one of the 3826 sides got its characters.
 
 | tier | sides | share |
 | --- | ---: | ---: |
-| title | 136 | 3.8% |
-| description | 1068 | 29.5% |
-| index | 186 | 5.1% |
-| footage | 308 | 8.5% |
-| human | 1887 | 52.2% |
-| review | 31 | 0.9% |
+| title | 250 | 6.5% |
+| description | 1164 | 30.4% |
+| index | 186 | 4.9% |
+| footage | 308 | 8.1% |
+| human | 1887 | 49.3% |
+| review | 31 | 0.8% |
 
-- complete (4/4): **3397/3616** (93.9%)
+- complete (4/4): **3493/3826** (91.3%)
 - oversize (>4, mid-set team change): **14** — counted in usage, excluded from pairing
-- bench alignment: handle 1213 · character-subset 42 · ambiguous 13
-- title slot order: handle-first 2948 · chars-first 204 · parallel-lists 244
+- bench alignment: handle 1317 · character-subset 43 · ambiguous 13
+- title slot order: handle-first 3158 · chars-first 204 · parallel-lists 244
 - tier conflicts (queued for review): 1
 - title refutations (a person ruled the title wrong): **13** side(s) — named, with their evidence, by `npm run test:e2e`
 - decomposed-Ō titles seen: 0
@@ -59,28 +66,28 @@ How every one of the 3616 sides got its characters.
 
 | fighters on a side | sides | share |
 | --- | ---: | ---: |
-| 1 | 157 | 4.3% |
-| 2 | 27 | 0.7% |
-| 3 | 35 | 1.0% |
-| 4 | 3383 | 93.6% |
+| 1 | 265 | 6.9% |
+| 2 | 33 | 0.9% |
+| 3 | 35 | 0.9% |
+| 4 | 3479 | 90.9% |
 | 5 _(mid-set change)_ | 11 | 0.3% |
 | 6 _(mid-set change)_ | 2 | 0.1% |
 | 7 _(mid-set change)_ | 1 | 0.0% |
 
-- **219 side(s) awaiting a drain** across 122 record(s) — oldest published **24 day(s)** ago
+- **333 side(s) awaiting a drain** across 179 record(s) — oldest published **34 day(s)** ago
 
-> The bench queue is at 122 (nudge threshold 40).
+> The bench queue is at 179 (nudge threshold 40).
 > Run `npm run data:catchup` locally — the cron cannot do this: extraction
 > needs a logged-in YouTube session from a residential address.
 
 ## Queues
 
-- review queue (never published): **2** — character-completion 2
-- bench queue (published, incomplete): **122**
+- review queue (never published): **3** — character-completion 3
+- bench queue (published, incomplete): **179**
 
 ## Player identity
 
-23 identity(s) resolved from more than one spelling. The
+25 identity(s) resolved from more than one spelling. The
 retired ids are 301-redirected from vercel.json — run `npm run data:redirects`
 after changing scripts/players.ts, or the old URLs 404.
 
@@ -90,6 +97,7 @@ after changing scripts/players.ts, or the old URLs 404.
 | `blueskyguy` | `blue-sky-guy` |
 | `boymanguy` | `boy-man-guy` |
 | `dragon-von-doom` | `dragonvondoom` |
+| `f-champ` | `fchamp` |
 | `galefwq` | `gale-fwq` |
 | `ghost-of-evo` | `ghostofevo` |
 | `gotham-paladin` | `gothampaladin` |
@@ -97,6 +105,7 @@ after changing scripts/players.ts, or the old URLs 404.
 | `jaazzrap` | `jaazz-rap` |
 | `jonnie-a` | `jonniea` |
 | `kingcreed` | `king-creed` |
+| `majin-burno` | `majinburno` |
 | `master-of-reaper` | `masterofreaper` |
 | `mr-cool-guy` | `mrcoolguy` |
 | `mr-marben` | `mrmarben` |
@@ -148,13 +157,13 @@ No data/tournaments.json — Tōkon has no Liquipedia page yet (scripts/tourname
 
 | reason | count |
 | --- | ---: |
-| other-game | 4529 |
-| not-tokon | 1623 |
+| other-game | 4582 |
+| not-tokon | 1666 |
 | pre-launch | 663 |
-| not-a-match | 326 |
-| short-duration | 106 |
+| not-a-match | 339 |
+| short-duration | 115 |
 | not-an-event | 35 |
-| char-unresolved | 23 |
+| char-unresolved | 24 |
 | no-vs-title | 13 |
 | no-handle | 13 |
 | bad-handle | 1 |
@@ -189,11 +198,11 @@ Text no roster alias covered. A new fighter, a new nickname, or a typo —
 | text | count | example |
 | --- | ---: | --- |
 | `D.` | 2 | HYJ7FPVIMo4 |
+| `Paker` | 2 | 6FaAyCt7Ork |
 | `Raked` | 2 | 8YIAqBNiMhU |
 | `M.Marvel` | 1 | dlsJgPdctWI |
 | `M.MarvelD.` | 1 | KU7BPzGBOr8 |
 | `B.Penther` | 1 | tKpnZ4wyuPg |
-| `Paker` | 1 | lvIsJvSRS5o |
 | `SipderMan` | 1 | 7Muj4Ha1FyI |
 | `GreenGoblin` | 1 | gy5Cd9rpbng |
 
@@ -205,8 +214,8 @@ garbled game name gets a human verdict instead of a quiet player page.
 
 | handle | records | example |
 | --- | ---: | --- |
-| `TOKON` | 9 | 1_WCacg-NBs |
-| `HTokon` | 7 | SLu8hZfYr90 |
+| `HTokon` | 13 | 9HgncxfU4Hw |
+| `TOKON` | 10 | uFpPg6XKN74 |
 | `TOKON PLAYER` | 6 | 9G-yCsKqlDI |
 | `JOHN TOKON` | 4 | fy_q-s3C8m8 |
 | `DR. MARVEL` | 2 | P1UvhORYCpM |
